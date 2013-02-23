@@ -1,6 +1,6 @@
 Release checklist.
 
-# Pi 1.0
+##  Pi 1.0
 * Domain
 * Logo and mascot
 * Release notes
@@ -12,7 +12,7 @@ Release checklist.
   * widget
   * tag
   
-# Pi 1.1
+## Pi 1.1
 * Modules
   * article
   * discourse
