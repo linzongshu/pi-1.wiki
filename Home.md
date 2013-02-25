@@ -2,6 +2,7 @@
 
 # Introduction
 * [Readme](https://github.com/taiwen/pi/wiki/Pi-Readme)
+* [First public release](https://github.com/taiwen/pi/wiki/Pi-Release)
 
 # Setup
 * [Deployment](https://github.com/taiwen/pi/wiki/Pi-Deployment)
