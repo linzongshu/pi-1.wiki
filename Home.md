@@ -4,7 +4,7 @@
 * [Readme](Pi-Readme)
 
 # Setup
-* [Deployment](Pi-Deployment)
+* [Deployment](https://github.com/taiwen/pi/wiki/Pi-Deployment)
 
 # Development
 * [User system](Pi-User-System)
