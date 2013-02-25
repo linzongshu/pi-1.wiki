@@ -1,18 +1,18 @@
 .
 
 # Introduction
-* [Readme](Pi-Readme)
+* [Readme](https://github.com/taiwen/pi/wiki/Pi-Readme)
 
 # Setup
 * [Deployment](https://github.com/taiwen/pi/wiki/Pi-Deployment)
 
 # Development
-* [User system](Pi-User-System)
-* [Tag module](Pi-Tag-Module)
+* [User system](https://github.com/taiwen/pi/wiki/Pi-User-System)
+* [Tag module](https://github.com/taiwen/pi/wiki/Pi-Tag-Module)
 
 # Training
-* [Training Checklist](Pi-Training)
-* [Pi Framework](Pi-Framework)
-* [Module development](Pi-Module)
-* [Theme design](Pi-Theme)
-* [Open documents](Pi-Docs)
+* [Training Checklist](https://github.com/taiwen/pi/wiki/Pi-Training)
+* [Pi Framework](https://github.com/taiwen/pi/wiki/Pi-Framework)
+* [Module development](https://github.com/taiwen/pi/wiki/Pi-Module)
+* [Theme design](https://github.com/taiwen/pi/wiki/Pi-Theme)
+* [Open documents](https://github.com/taiwen/pi/wiki/Pi-Docs)
