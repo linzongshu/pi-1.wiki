@@ -30,7 +30,7 @@ Checklist for Pi Engine training.
   * 参考资料：
       * http://dev.local.eefocus.com/svn/xe/Developers/Zongshu/documents/xoops docs/build/html
 
-== 模块设计 ==
+**模块设计**
 * 模块介绍：
   * 提供用户注册及登陆功能，后台提供管理员对用户的操作功能
 * 模块功能：
