@@ -1,25 +1,29 @@
 Pi module development.
 
+Pi Module Guide
+=========================
+
 Contents
 ------------
 
-* `module-introduction`
-* `components`
-* `module-structure`
-* `module-configure`
-* `controller`
-* `template`
-* `block`
-* `database`
-* `plugin`
-* `module-ajax`
-* `module-service-api`
+* `Introduction`
+* `Main components of module`
+* `Module folders structure`
+* `Configuration file`
+* `Module controller`
+* `Module template`
+* `Module forms`
+* `Module blocks`
+* `Module database`
+* `Controller plugin`
+* `Ajax`
+* `Module service api`
 
 
 Introduction
 ----------------
 
-A XoopsEngine system is made up of plenty of modules. A module is a re-usable piece of functionality that can be used to construct a more complex application. Modules in XoopsEngine also adopt MVC structure which contains controllers and templates, therefore, programmers of front end and back end can focus on their own tasks, respectively. In XoopsEngine, modules should be installed first if you want to take it into use, because of its two important features: module combination and multiple instances.
+A Pi system is made up of plenty of modules. A module is a re-usable piece of functionality that can be used to construct a more complex application. Modules in Pi also adopt MVC structure which contains controllers and templates, therefore, programmers of front end and back end can focus on their own tasks, respectively. In Pi, modules should be installed first if you want to take it into use, because of its two important features: module combination and multiple instances.
 
 **Module combination**
   
@@ -27,16 +31,17 @@ As we know, a Web application can be divided into several parts with special fun
 
 **Multiple instances**
 
-A XoopsEngine module could be used many times to realize special function, these means users can install a module more than once in the XoopsEngine application.
-  
+A Pi module could be used many times to realize special function, these means users can install a module more than once in the Pi application.
+
+
 Main components of module
 ----------------------------
 
-XoopsEngine module use several components to deal with a page's information, such as `controller`, `action` and `section`.
+Pi module use several components to deal with a page's information, such as `controller`, `action` and `section`.
   
 **Controller**
 
-Controller is the C in MVC, it is responsible for making sense of the request and producing the appropriate output. XoopsEngine will determine which controller to use for a request after routing.
+Controller is the C in MVC, it is responsible for making sense of the request and producing the appropriate output. Pi will determine which controller to use for a request after routing.
 
 **Action**
 
@@ -44,27 +49,28 @@ Action is along with controller, it is a actual method in controller class.
 
 **Section**
  
-XoopsEngine defines a section which have four parts of different usages. The four parts in section is `front`, `admin`, `feed` and `block`.
+Pi defines a section which have four parts of different usages. The four parts in section is `front`, `admin`, `feed` and `block`.
 
-  **Front**
+  * **Front**
    
   The front part is used to display pages of front end.
 
-  **Admin**
+  * **Admin**
 
   The admin part is used to display pages of admin end, users should login admin area to access it.
 
-  **Feed**
+  * **Feed**
 
-  **Block**
+  The feed part is used to operate RSS.
+
+  * **Block**
 
   The block part define blocks of module, these blocks can be used by other application to implement its function.
-
 
 Module folders structure
 --------------------------
 
-A module folder is a independent package and is kept in `usr/module` folder. Take the `demo` module in XoopsEngine for example, its folders are list as follows:
+A module folder is a independent package and is kept in `usr/module` folder. Take the `demo` module in Pi for example, its folders are list as follows:
 
     usr
         module
@@ -89,10 +95,10 @@ A module folder is a independent package and is kept in `usr/module` folder. Tak
 * `sql` - includes sql file that is used to create tables.
 * `src/Controller/Front` - includes controller files of front section.
 * `src/Controller/Admin` - includes controller files of admin section.
-* `src/Form` - can be ignored if you do not have form element in your page. The file included in this folder are used  to create, filter and validate form.
+* `src/Form` - can be ignored if you do not have form element in your page. The file included in this folder are used to create, filter and validate form.
 * `template/front` and `template/admin` - includes `.phtml` files that are used to display HTML tags.
 
-**NOTE**: the first letter of folder name in `src` folder must be uppercase.
+**Note:** the first letter of folder name in `src` folder must be uppercase.
 
 Configuration file
 -------------------
@@ -109,13 +115,13 @@ Configuration files allow user to define module navigation, route rules and basi
             'license'       => 'New BSD',
             'logo'          => 'image/logo.png',
             'readme'        => 'docs/readme.txt',
-            'demo'          => 'http://demo.xoopsengine.org/demo'
+            'demo'          => 'http://demo.Pi.org/demo'
         ),
         'author'    => array(
             'name'      => 'Taiwen Jiang',
             'email'     => 'taiwenjiang@tsinghua.org.cn',
-            'website'   => 'http://www.xoopsengine.org',
-            'credits'   => 'Zend Framework Team; Xoops Engine Team; EEFOCUS Team.'
+            'website'   => 'http://www.Pi.org',
+            'credits'   => 'Zend Framework Team; Pi Team; EEFOCUS Team.'
         ),
         'dependency'    => array(
         ),
@@ -147,45 +153,37 @@ Configuration files allow user to define module navigation, route rules and basi
 
 This array includes three parts: basic module information, author information and configuration file needed. 
 
-Basic module information is described by `meta` array, fields of `title`, `version` and `license` are 
-required, and fields of `description`, `logo`, `readme` and `demo` are optional. 
+Basic module information is described by `meta` array, fields of `title`, `version` and `license` are required, and fields of `description`, `logo`, `readme` and `demo` are optional. 
 
-Author information is described by `author` array which includes fields of `name`, `email`, `website` and
-`credits`. Among these fields, `name` field is required, and the others are optional.
+Author information is described by `author` array which includes fields of `name`, `email`, `website` and `credits`. Among these fields, `name` field is required, and the others are optional.
 
-The configuration information is mainly described by `maintenance` array which contains a `resource` array. 
-In this array, each configure file name is assign to a special field, for example,if you want to add a 
-configuration file to define the navigation of module, you can add a field such as `'navigation' => 'navigation.php'`. Files used to create database are defined in `database` array in `resource` array. The `database` array include `sqlfile` and `schema` two fields. The `sqlfile` field describes the file name of SQL schema or data and `schema` field describes tables to remove during uninstall.
+The configuration information is mainly described by `maintenance` array which contains a `resource` array. In this array, each configure file name is assign to a special field, for example,if you want to add a configuration file to define the navigation of module, you can add a field such as `'navigation' => 'navigation.php'`. Files used to create database are defined in `database` array in `resource` array. The `database` array include `sqlfile` and `schema` two fields. The `sqlfile` field describes the file name of SQL schema or data and `schema` field describes tables to remove during uninstall.
 
-**NOTE**: `schema` field is optional; in this field, name of key is table name, and value should be `table`.
+**Note:** `schema` field is optional; in this field, name of key is table name, and value should be `table`.
 
 Module controller
 --------------------
 
-As mentioned previous, we have a summary concept of controller. In this section we will introduce how to
-create a controller file. A controller is a class actual, so you should define its namespace first.
+As mentioned previous, we have a summary concept of controller. In this section we will introduce how to create a controller file. A controller is a class actual, so you should define its namespace first.
 
     namespace Module\Demo\Controller\Front;
 
-The namespace will help you to avoid conflict of classes with same name. Certainly, you should include the
-namespace of the class you want to use such as:
+The namespace will help you to avoid conflict of classes with same name. Certainly, you should include the namespace of the class you want to use such as:
 
-    use Xoops\Mvc\Controller\ActionController;
+    use Pi\Mvc\Controller\ActionController;
 
-A controller is a class inherits from `Xoops\Mvc\Controller\ActionController`, it has a standard name, which
-is `{controller name}Controller`, and the first letter of controller name must be uppercase.
+A controller is a class inherits from `Pi\Mvc\Controller\ActionController`, it has a standard name, which is `{controller name}Controller`, and the first letter of controller name must be uppercase.
 
-In a controller class, there are several actions, each action corresponding to a user request. The action 
-method must be public so it can be access by other classes. Action name a format such as `{action name}Action`, but the first letter of action name should be lowercase.
+In a controller class, there are several actions, each action corresponding to a user request. The action method must be public so it can be access by other classes. Action name a format such as `{action name}Action`, but the first letter of action name should be lowercase.
 
 Here is an example of controller file:
 
     module/demo/src/Controller/Front/IndexController.php
 
     namespace Module\Demo\Controller\Front;
-  
-    use Xoops\Mvc\Controller\ActionController;
-    use Xoops;
+
+    use Pi\Mvc\Controller\ActionController;
+    use Pi;
 
     class IndexController extends ActionController
     {    
@@ -193,7 +191,7 @@ Here is an example of controller file:
         {	
             // Assign multiple params
             $data = array(
-                'data'      => 'Xoops-Zend',
+                'data'      => 'Pi-Zend',
                 'module'    => $this->params('module'),
                 'title'     => __('Demo page'),
             );
@@ -217,17 +215,16 @@ Here is an example of controller file:
         ...
     }
 
-**NOTE**: we recommend you to create a `IndexController` and a `IndexAction` when create module, because there will route to `index` action of `index` controller if you do not set controller and action in your URL. 
+  **Note:** we recommend you to create a `IndexController` and a `IndexAction` when create module, because there will route to `index` action of `index` controller if you do not set controller and action in your URL. 
 
 Module template
 ---------------------
 
-A module template is actual a `phtml` file in XoopsEngine. This file mainly contains HTML elements for displaying pages. To use a template, you should set the template in controller file first.
+A module template is actual a `phtml` file in Pi. This file mainly contains HTML elements for displaying pages. To use a template, you should set the template in controller file first.
 
     $this->view()->setTemplate('blank');
 
-If you put this code in controller class of front folder, a template named `blank.phtml` in `template/front`
-folder will be used to display page for the action.
+If you put this code in controller class of front folder, a template named `blank.phtml` in `template/front` folder will be used to display page for the action.
 
 The `pthml` file also allows to use `PHP` scripts. For example:
 
@@ -241,12 +238,12 @@ The `pthml` file also allows to use `PHP` scripts. For example:
 
 You may find that there is a variable named `$title` in this code without define. Actural we have assign value to it in controller action method.
 
-    $this->view()->assign('title', 'Xoops-Zend');
+    $this->view()->assign('title', 'Pi-Zend');
 
 Module forms
 -----------------
 
-In XoopsEngine, there are extra files to operate forms, such as file to initialize form, file to validate form. Therefore, we should create some classes to implement them.
+In Pi, there are extra files to operate forms, such as file to initialize form, file to validate form. Therefore, we should create some classes to implement them.
 
 **Initializing forms**
 
@@ -256,8 +253,8 @@ Supposing we want to create a `login` form:
 
     namespace Module\Login\Form;
 
-    use Xoops;
-    use Xoops\Form\Form as BaseForm;
+    use Pi;
+    use Pi\Form\Form as BaseForm;
     use Zend\Form\Form;
     use Zend\Form\Element;
 
@@ -303,8 +300,7 @@ The value of `type` field can be changed to create different forms:
     // Adding a radio form
     $this->add(array(
         'name'          => 'gender',
-        'attributes'    => array(
-            'type'    => 'radio',
+        'attributes'    => array(         
             'value'   => 'male',
             'options' => array(
                 'male'   => __('Male'),
@@ -314,6 +310,7 @@ The value of `type` field can be changed to create different forms:
         'options'       => array(
             'label' => __('Gender'),
         ),
+        'type'    => 'radio',
     ));
 
     // Adding a file form
@@ -333,9 +330,9 @@ The value of `type` field can be changed to create different forms:
         'attributes'   => array(
             'type'    => 'select',               
             'options' => array(
-                'CHN'   => __('China'),
-                'USA'   => __('United States'),
-           ),
+                'CHN'     => __('China'),
+                'USA'     => __('United States'),
+            ),
         ),
         'options'      => array(
             'label' => 'Your country',
@@ -354,18 +351,18 @@ The value of `type` field can be changed to create different forms:
             'label' => __('Your details'),
         ),
     ));
-       
+
     // Adding a caotcha 
     $this->add(array(
         'name'          => 'captcha',
         'type'          => 'captcha',
     ));
 
-**NOTE**:
+**Note:**
 
    1. There should add an `options` field in `attributes` array if you want to create a group of `radio` or `checkbox` as well as `select`.
 
-   2. If you use `formElement()` or `formRow()` other than methods `FormCheckbox` to output `checkbox` form in template, you should move the `type` field out of `attributes` array. 
+   2. If you use `formElement()` or `formRow()` other than methods `FormCheckbox` to output `checkbox` and `radio` form in template, you should move the `type` field out of `attributes` array. 
 
 For exmple:
 
@@ -402,11 +399,11 @@ If you have create a form instance and assign it to a variable, suppose it is `f
 
 1. Displaying forms as well as `label`, for example: `echo $this->formRow($form);`
 2. Displaying more particularily, for example: 
-   * Displaying a `text`: `echo $this->formInput($form);`
-   * Displaying a `select`: `echo $this->formSelect($form);`
+  * Displaying a `text`: `echo $this->formInput($form);`
+  * Displaying a `select`: `echo $this->formSelect($form);`
 3. Displaying generally, for example: `echo $this->formElement($form);`
 
-For example:
+The code are:
 
     <?php echo $this->form()->openTag($form); ?>
 
@@ -440,12 +437,14 @@ For example:
 
     <?php echo $this->form()->closeTag(); ?>
 
-**NOTE**: if `formRow()` method is used, you do not need to call `formLabel()` to output label.
+**Note:** if `formRow()` method is used, you do not need to call `formLabel()` to output label.
+
 
 **Adding editor**
 
-XoopsEngine provides several types of editor for you to edit long text, the usage of editor is the same as other form elements, you should only change the `type` value, and add some attributes:
- 
+Pi provides several types of editor for you to edit long text, the usage of editor is the same as other form elements, you should only change the `type` value, and add some attributes:
+
+  
     $this->add(array(
         'name'          => 'editor',
         'attributes'    => array(
@@ -455,19 +454,19 @@ XoopsEngine provides several types of editor for you to edit long text, the usag
             'label'  => __('Editor'),
             'set'    => '',
             'editor' => 'html',
-       ),
+        ),
     ));
 
 In the array, the `type` field is assigned with a value `editor`, this helps add an editor; the `set` field and the `editor` is a group of attributes, their value and function are list as:
 
-|Type     |$editor   |$set       |Description                              |
-|:-------:|:--------:|:---------:|:---------------------------------------:|
-|html     | html     |''         |HTML syntax is allowed                   |
-|compound |markitup  |'html'     |Compound block                           |
-|markdown |markitup  |'markdown' |Markdown syntax is allowed               |
-|default  |textarea  |''         |Only plain text is allowed               |
+|   Type    |   $editor    |     $set      |                               Description                            |
+|:---------:|:------------:|:-------------:|:--------------------------------------------------------------------:|
+|   html    |     html     |      ''       | HTML syntax is allowed                                               |
+| compound  |   markitup   |    'html'     | Compound block, HTML and following syntx allowed: %block.name.title%, %block.name.content%, %block.name.link%, %block.name.class%          |
+| markdown  |   markitup   |   'markdown'  | Markdown syntax is allowed                                           |
+|  default  |   textarea   |      ''       | Only plain text is allowed                                           |
 
-After initialized the form instance, you can use `formElement()` to display the editor in template. 
+After initilized the form instance, you can use `formElement()` to display the editor in template. 
 
 **Creating form filter and validator**
 
@@ -475,6 +474,7 @@ This part we will introduce how to create a form filter and validator, it has th
 
 For example, initializing a filter and validator:
 
+  
     $this->add(array(
         'name'          => 'username',
         'required'      => true,
@@ -500,17 +500,18 @@ For example, initializing a filter and validator:
   
 In this code, the `required` field tells that whether the form needs an input data. The `StringTrim` in `filters` array tells that the form data will be trimmed. The `Regex` field in `validators` array allows you to standardize the input according to regular expression. If you want add another validator, you can instantiate an object, such as `new StringLength`, this object will restrict the input length by fields `min` and `max`.
 
-**NOTE**: you can also add yourselves validators by this way, but you should implement the codes of validator first.
+**Note:** you can also add yourselves validators by this way, but you should implement the codes of validator first.
 
 Now you can instantiate the filter object and add the validation code in controller:
+
   
     $post = $this->request->getPost();
     $form = new LoginForm('login');
-        
+
     $form->setData($post);
     $form->setInputFilter(new LoginFilter);
     if(!$form->isValid()) {
-         // do something     
+        // do something     
     }
     $values = $form->getData();
 
@@ -519,7 +520,7 @@ The `getPost()` method gets the form data by `POST` method. The `setData()` meth
 Module blocks
 ------------------
 
-XoopsEngine module provides blocks for application to use, these blocks are actual interfaces to actions in controllers.
+Pi module provides blocks for application to use, these blocks are actual interfaces to actions in controllers.
 
 **Configuring blocks**
 
@@ -553,6 +554,7 @@ Then you should add `block` field to `resource` array in `module.php`:
 
 It also allows users to add configuration data for configure blocks, this configuration data will be stored in application's database when module installs, users can change the configuration data if need. To allow users to configure blocks, the only thing you need to do is add a `config` field in block array:
 
+  
     'block-a'   => array(
         ...
         'config'        => array(
@@ -574,6 +576,7 @@ In the `config` array, the `edit` defines the form type for inputing data, and `
 Since we have configured the blocks, and we have two block for the module, now it time to create a block file to implement their function.
 
 You should create a `Block.php` that contain a block class in `src` folder.
+
 
     namespace Module\Demo;
 
@@ -630,8 +633,9 @@ Variables here are stored in $block array, this array is provided by system, you
 
 **Displaying block**
 
-The blocks' displaying codes are generally implement in phtml file of theme folder, XoopsEngine's helper `widget()` is used to realize it.
- 
+The blocks' displaying codes are generally implement in phtml file of theme folder, Pi's helper `widget()` is used to realize it.
+
+  
     <div style="float: right;">
         <?php echo $this->widget('login-details', array('cache_ttl' => 9999)); ?>
     </div>
@@ -639,11 +643,12 @@ The blocks' displaying codes are generally implement in phtml file of theme fold
     <div style="float: left;">
         <?php echo $this->widget('login-login', array('cache_ttl' => 9999)); ?>
     </div>
+ 
 
 Module database
 -------------------
 
-Before operates a database, we should create a database or a table first. In the previous section, we have introduced the configuration of sql file, XoopsEngine will automatically search this file and executes its code to create tables for us. So the only thing we need to do is create a `.sql` file in the `sql` folder and add codes to create table and its fields:
+Before operates a database, we should create a database or a table first. In the previous section, we have introduced the configuration of sql file, Pi will automatically search this file and executes its code to create tables for us. So the only thing we need to do is create a `.sql` file in the `sql` folder and add codes to create table and its fields:
 
     module/demo/sql/mysql.sql
 
@@ -655,21 +660,23 @@ Before operates a database, we should create a database or a table first. In the
         PRIMARY KEY  (`id`)
     );
 
-**NOTE**: all table names here must be quoted with '{' and '}', and all system tables must be prefixed with `core`.
+**Note:** all table names here must be quoted with '{' and '}', and all system tables must be prefixed with `core`.
 
 These creation codes will be executed automatically when the module installs. You can find a table named `{prefix}_{module name}_{table name}` in the installed database. Now we can operate the table by coding the action method.
 
-XoopsEngine have encapsulated a class for user to operate tables of the installed database. And the API is in `Xoops.php` file, so you should include its namespace:
+Pi have encapsulated a class for user to operate tables of the installed database. And the API is in `Pi.php` file, so you should include its namespace:
 
-    use Xoops;
+    use Pi;
 
 **Getting table instance**
 
-The Xoops class provides us a method named `model` to fetch a table instance, but this method can only operate database of XoopsEngine. This method takes two parameters, the first one is the name of table, and the second is the name of module which can be ignored. This method finally return a `Xoops\Application\Model\ModelAbstract` instance.
-
-    $model = Xoops::model('user');
-    $model = Xoops::model('login/user');
-    $model = Xoops::model('user', 'login');
+The Pi class provides us a method named `model` to fetch a table instance, but this method can only operate database
+of Pi. This method takes two parameters, the first one is the name of table, and the second is the name of module
+which can be ignored. This method finally return a `Pi\Application\Model\ModelAbstract` instance.
+ 
+    $model = Pi::model('user');
+    $model = Pi::model('login/user');
+    $model = Pi::model('user', 'login');
 
 Supposing the prefix of table is `xe`, and current module is `login`, hence, the first line will return an instance which relates to table `xe_core_user`. The `xe_core_user` table is a system table. The second line and third line will return same result, and its table operated is `xe_login_user`.
 
@@ -677,12 +684,13 @@ The other method to operate table is `getModel()`, but this method can not opera
 
     $model = $this->getModel('user');
 
-**NOTE**: we recommend you to use `getModel()` to fetch current module tables when codes, because the installed module name will change when the module is installed multi-times.
+**Note:** we recommend you to use `getModel()` to fetch current module tables when codes, because the installed module name will change when the module is installed multi-times.
 
 **Select**
 
-XoopsEngine provides us a `select()` method to fetch data from table, this method inherits from `select()` method of Zend.
- 
+Pi provides us a `select()` method to fetch data from table, this method inherits from `select()` method of Zend.
+
+  
     $select = $model->select();
     $rowset = $model->selectWith($select);
 
@@ -695,7 +703,8 @@ XoopsEngine provides us a `select()` method to fetch data from table, this metho
 In the code, `select()` method is used to select data from table. The parameter of it is the condition, which represent by array.
   
 The first block will return all data of table, the second and third block has the same effect, which will return rows that `username` equal to `root`. Here is some example of writing `where` array:
- 
+
+  
     // 'username' != 'root'
     $rowset = $model->select(array('username != ?' => 'root'));
     $rowset = $model->select(array('username <> ?' => 'root'));
@@ -714,27 +723,30 @@ This code will select the id equal to anyone in the `$ids` array.
 Using `order`, `limit`:
 
     $select = $model->select()->where(array('username' => 'root'))
-                              ->order(array('username ASC'));
+                            ->order(array('username ASC'));
     $rowset = $model->selectWith($select);
 
     $select = $model->select()->where(array('username' => 'root'))
-                              ->offset(1)
-                              ->limit(20);
+                            ->offset(1)
+                            ->limit(20);
     $rowset = $model->selectWith($select);
 
 Using `group`:
- 
+
+  
     $select = $model->select()->group(array('name', 'id'));
     $select = $model->select()->group('name');
 
 Selecting columns:
+
   
     $select = $model->select()->where(array('username' => 'root'))
                             ->columns(array('username', 'age', 'email'));
     $rowset = $model->selectWith($select);
 
 Removing the repeat data when selects:
- 
+
+  
     $select = $model->select()->where()->columns(array('username' => new \Zend\Db\Sql\Expression('distinct username')));
     $rowset = $model->selectWith($select);
 
@@ -749,10 +761,10 @@ For example, there is a table such as:
 
 If you use the following code to select data:
 
-     $select = $model->select()
-                     ->where()
-                     ->columns(array('username' => new \Zend\Db\Sql\Expression('distinct username'), 'id', 'gender'));
-     $rowset = $model->selectWith($select);
+    $select = $model->select()
+                    ->where()
+                    ->columns(array('username' => new \Zend\Db\Sql\Expression('distinct username'), 'id', 'gender'));
+    $rowset = $model->selectWith($select);
 
 It will return:
 
@@ -769,18 +781,19 @@ You may find there has repeat username `root`, if you want to remove the repeat 
                     ->group('username');
     $rowset = $model->selectWith($select);
 
+
 **Select from multi-table**
 
 Zend provides us a method call `join()` to join another table to compact.
- 
+
     $select = $select->join(array('abbreviation table name' => 'table full name'), 'where string');
 
-In XoopsEngine, we can use `$model->select()` object to call the method.
+In Pi, we can use `$model->select()` object to call the method.
 
     $model = $this->getModel('table1');
     $table1 = $model->getTable();
     $table2 = $this->getModel('table2')->getTable();
-  
+
     $select = $model->select()->join(array('table2' => $table2), 'table2.element = ' . $table1 . '.element');
     $rowset = $model->selectWith($select);
 
@@ -792,7 +805,7 @@ The third parameter of `join()` method is the columns of the joined table to sel
     $model = $this->getModel('userid');
     $userid = $model->getTable();
     $userinfo = $this->getModel('userinfo')->getTable();
-        
+
     $select = $model->select()->join(array('info' => $userinfo), 'info.username = ' . $userid . '.username', array('email'));
     $select->columns(array('id'));
     $rowset = $model->selectWith($select);  
@@ -826,25 +839,28 @@ The `save()` method also allow user to update data of tables. But something shou
 
 Supposing you create fields `id`, `username` and `password` in your table `userinfo`, you want to change the password according to `username` field.
 
+
     // fetching id from table by username
     $model = $this->getModel('userinfo');
     $rowset = $model->select(array('username' => 'root'));
     foreach ($rowset as $row) {
         $id = $row['id'];
     }
-            
+
     // updating password
     $row = $model->find($id);
     $row->password = $password;
     $row->save();
 
 Certainly you can also use a simple method `update()` to update data.
- 
+
+  
     $model->update(array('password' => $password), array('username' => 'root'));
 
 **Delete**
 
-In XoopsEngine, `delete()` method is used to delete data, this method also need you to call `find()` method.
+In Pi, `delete()` method is used to delete data, this method also need you to call `find()` method.
+
 
     $row = $this->getModel('userinfo')->find($id);
     $row->delete();
@@ -858,18 +874,17 @@ Controller plugin
 
 **acl**
 
-ACL is the abbreviation of Access Control List, it defines several roles and give them different authority to access resources. XoopsEngine also adopts this method to manage users. The `acl` plugin is used to fetch access controller list of current module.
+ACL is the abbreviation of Access Control List, it defines several roles and give them different authority to access resources. Pi also adopts this method to manage users. The `acl` plugin is used to fetch access controller list of current module.
 
 This plugin takes no parameter, and it should be used in `{Controller name}Controller.php` file like this:
   
     $this->acl();
 
-The return value is a `Xoops\Acl\Acl` instance contain list information.
+The return value is a `Pi\Acl\Acl` instance contain list information.
 
 **config**
 
-The `config` plugin is used to read configuration data from `config` table of application, if you set the 
-configuration data for your module, this plugin is recommended to fetch the value.
+The `config` plugin is used to read configuration data from `config` table of application, if you set the configuration data for your module, this plugin is recommended to fetch the value.
 
 This plugin takes only one parameter, and it indicates the name of the configuration data.
 
@@ -877,7 +892,8 @@ This plugin takes only one parameter, and it indicates the name of the configura
 
 **params**
 
-The `params` plugin helps you to get current module, controller and action information or parameters post by GET method. This plugin takes two parameters, the first parameter is a string describes the information want to fetch, it can be `module`, `controller`, `action` or parameter name, and the second parameter is optional, it will be set as return value if there is no value searched according to first parameter.
+The `params` plugin helps you to get current module, controller and action information or parameters post by GET method. 
+This plugin takes two parameters, the first parameter is a string describes the information want to fetch, it can be `module`, `controller`, `action` or parameter name, and the second parameter is optional, it will be set as return value if there is no value searched according to first parameter.
 
 For example, if you adding following code in module `login`, controller `index` and action `index` such as:
 
@@ -897,7 +913,7 @@ If the url is: `domain/url/login/login/param/default`, you should use the follow
 
     $this->params()->fromRoute('param');
 
-If the url is: `domain/url/login/login?param=default`, the code should be replaced as:
+If the url is: `domain/url/login/login/?param=default`, the code should be replaced as:
 
     $this->params()->fromQuery('param');
 
@@ -919,7 +935,7 @@ Route name describes how to generate a URL, its default value is `default`, para
  
 **url**
 
-XoopsEngine adopts a Module-Controller-Action model, you should set module name, controller name and action name in url to route to right page. The `url` plugin provides the function to generate a URL by given parameters. 
+Pi adopts a Module-Controller-Action model, you should set module name, controller name and action name in url to route to right page. The `url` plugin provides the function to generate a URL by given parameters. 
 
 The `url` plugin takes four parameters, the first is route name, it allows you to choose your route style, it will set to `default` if you set it to ''; the second parameter is an array which contain module name, controller name and action name, if you do not give the module name, current module will be used; the third parameter is an option parameter for route and the fourth parameter is a Boolean which decided whether to reuse matched parameters.
   
@@ -937,7 +953,7 @@ The `url` plugin takes four parameters, the first is route name, it allows you t
     ));
 
 Posting a user-defined parameter by GET method:
- 
+  
     $this->url('default', array(
         'controller'  => 'index',
         'action'      => 'index',
@@ -948,13 +964,14 @@ Posting a user-defined parameter by GET method:
 
 Generally, the `view` plugin do not use independently, it often call `assign()` or `setTemplate()` to assign value to phtml and set a phtml template.
   
-`assign()` -- this function takes two parameters, the first on can be array or string, if it is string, the second parameter must be the value assign to it, if it is array, it define the variable and its value for phtml file.
- 
+`assign()` -- this function takes two parameters, the first on can be array or string, if it is string, the second
+parameter must be the value assign to it, if it is array, it define the variable and its value for phtml file.
+
     $this->view()->assign('form', $form);
     $this->view()->assign(array(  
         'content'    => 'Hello, world!',
         'form'       => $form,
-    ));  
+    ));
 
 `setTemplate()` -- this function is used to set template for current action, it takes only one parameter, which is a string contain template name. If you set the parameter to false, a default template will be provided by system.
 
@@ -964,13 +981,13 @@ Generally, the `view` plugin do not use independently, it often call `assign()` 
 Ajax
 -------
 
-Ajax is used to request a page without reload the page. In XoopsEngine, it allow you to use Ajax to request a page by two ways:
+Ajax is used to request a page without reload the page. In Pi, it allow you to use Ajax to request a page by two ways:
 
 1. Reading from action method directly.
 2. Fetching data from template file.
 
 The first method is a bit simple, it only needs to create an action, and you can return the data in the action method:
-  
+
     public function ajaxAction()
     {
         ...
@@ -979,38 +996,38 @@ The first method is a bit simple, it only needs to create an action, and you can
     }
 
 The second method is more commonly, it request the whole template data, so you should create a template for action, and output the data in the template:
- 
+
     // in action
     public function ajaxAction()
     {
         ...
 
-       $this->view()->setTemplate('ajax');
-       return $this->view(array('requestData' => $requestData));
-       // This code can also be used
-       $this->view()->assign(array('requestData' => $requestData));
+        $this->view()->setTemplate('ajax');
+        return $this->view(array('requestData' => $requestData));
+        // This code can also be used
+        $this->view()->assign(array('requestData' => $requestData));
     }
 
     // in ajax.phtml template
-    <?php echo $requestData; ?>
+    <?php echo $requestData; ?> 
 
 Module Service API
 --------------------
 
-Although a module is a independent function package, it may fetch data from other module to implement its function. For example, an `article` module may add tags into a `tag` module, the `tag` module may also return tags to `article` module. XoopsEngine provides users a service API for module to fetch data from other modules. XoopsEngine encapsulates all the methods in the `Xoops\Application\Service\Api` class, this class only provides a interface for users to call the methods in the API class of target module.
+Although a module is a independent function package, it may fetch data from other module to implement its function. For example, an `article` module may add tags into a `tag` module, the `tag` module may also return tags to `article` module. Pi provides users a service API for module to fetch data from other modules. Pi encapsulates all the methods in the `Pi\Application\Service\Api` class, this class only provides a interface for users to call the methods in the API class of target module.
 
 We can use this API like this:
 
-    Xoops::service('api')->demo('method', $args);
-    Xoops::service('api')->demo->method($args);
+    Pi::service('api')->demo('method', $args);
+    Pi::service('api')->demo->method($args);
 
 This two line code has the same effect, they will call the `method` method in the `src/Api/Api` class of the `demo` module. The `$args` parameter is the parameter of the `method` method. 
 
-**NOTE**: the usage list above can only call the method in the `Api` class.
+**Note:** the usage list above can only call the method in the `Api` class.
 
 If users want to call the other classes in the `src/Api` directory, the following usage is recommended:
 
-    Xoops::service('api')->demo(array('check', 'method'), $args);
+    Pi::service('api')->demo(array('check', 'method'), $args);
 
 This code will call the `method` method of the `check` class in the `src/Api` directory.
 
@@ -1020,7 +1037,7 @@ This class only provides the interface to call a module's APIs, so users should 
 
     namespace Module\Demo\Api;
 
-    use Xoops\Application\AbstractApi;
+    use Pi\Application\AbstractApi;
 
     class Api extends AbstractApi
     {
@@ -1031,8 +1048,4 @@ This class only provides the interface to call a module's APIs, so users should 
             $result = sprintf('Method provider %s - %s: %s', $this->module, __METHOD__, json_encode($args));
             return $result;
         }
-    } 
-
-* [Configuration files of Module](configuration files of module)
-* [Xoops APIs](xoops apis)
-* [Paginator Guide](paginator guide)
+    }
