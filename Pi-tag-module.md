@@ -44,6 +44,34 @@ Design
 |:----:|:----:|:----:|:----:|:----:|
 |id    |int(10)     |unsigned not null auto increment| | | 
 |tag   |int(10)     |unsigned not null|0| tag's id  |
-|module|varchar(255)|not null|''|module name to which tags is belonged|
+|module|varchar(255)|not null|''|module name to which tag is belonged|
 |item|int(10)|not null|''|item's id|
 |time|int(10)|not null|0|correlation time|
+
+**Controller and action design**
+
+* Admin
+    * IndexController
+        * listAction
+        * viewAction
+        * deleteAction
+    * SearchController
+        * listAction
+    * Statistics
+        * topAction
+        * newestAction
+    * VerifyController
+        * listAction
+        * deleteAction
+* Block
+    * top
+    * newest
+* Form
+    * Admin
+        * SearchForm
+* Configuration
+    * config.php
+    * navigation.php
+    * route.php
+* Api
+  
