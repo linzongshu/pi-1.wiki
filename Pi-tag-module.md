@@ -118,3 +118,7 @@ topTag
     boll topTag([$module] [,$limit])
     topTag() return Top tags
 
+**Config design***
+
+* item_per_page
+    * display of items on list page default 10
