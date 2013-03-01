@@ -7,7 +7,7 @@ For user sytem:
 
 *** 
 **功能需求**
-* 前台
+* Front
  * Account:
      * register
      * active
@@ -20,6 +20,12 @@ For user sytem:
      * View own profile
      * View other's profile
      * Edit profile
-
-
+* Admin
+ * Account
+     * Search user
+     * Change user password
+     * Change user name
+     * Change user email
+     * Block user
+     * Sensitive admin
 
