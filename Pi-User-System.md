@@ -27,4 +27,4 @@ For user sytem:
      * Change user name
      * Change user email
      * Block user
-     * Sensitive admin
+     * Sensitive keyword admin
