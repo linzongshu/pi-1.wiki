@@ -19,8 +19,5 @@ Profile:
 * View other's profile
 * Edit profile
 
-Authentication
-Sso
-Oauth
 
 
