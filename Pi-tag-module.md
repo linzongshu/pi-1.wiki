@@ -29,3 +29,9 @@ Functional requirements
 
 Design
 ----------------
+**Database design**
+
+|name|type|property|default value|
+|:----:|:----:|:----:|:----:|
+|id    |int(10)|unsigned not null auto increment| |
+
