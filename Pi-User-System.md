@@ -6,7 +6,7 @@ For user sytem:
 * Oauth
 
 *** 
-**功能需求**
+**Functional requirements**
 * Front
  * Account:
      * register
@@ -28,4 +28,3 @@ For user sytem:
      * Change user email
      * Block user
      * Sensitive admin
-
