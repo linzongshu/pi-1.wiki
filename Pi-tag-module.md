@@ -74,4 +74,14 @@ Design
     * navigation.php
     * route.php
 * Api
-  
+
+Using
+
+    Pi::service('api')->tag->function();
+
+    ex: Pi::service('api')->tag->add('article', 10, array(tag1,tag2,tag3), time())
+
+add
+
+    boll add(string $module, int item, array $tags, int $time)
+    add() set item 
