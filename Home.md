@@ -1,5 +1,8 @@
 ## As marco suggested, let's make the Pi Day!
 
+
+* [Tips](https://github.com/taiwen/pi/wiki/Tips)
+
 # Introduction
 * [Readme](https://github.com/taiwen/pi/wiki/Pi-Readme)
 * [First public release](https://github.com/taiwen/pi/wiki/Pi-Release)
