@@ -30,8 +30,20 @@ Functional requirements
 Design
 ----------------
 **Database design**
+* tag
 
-|name|type|property|default value|
-|:----:|:----:|:----:|:----:|
-|id    |int(10)|unsigned not null auto increment| |
+|name|type|property|default value|description|
+|:----:|:----:|:----:|:----:|:----:|
+|id    |int(10)|unsigned not null auto increment| | | 
+|title |varchar(255)|not null auto increment|''|  |
+|count |int(10)|not null|0| relative item amount |
 
+* link
+
+|name|type|property|default value|description|
+|:----:|:----:|:----:|:----:|:----:|
+|id    |int(10)     |unsigned not null auto increment| | | 
+|tag   |int(10)     |unsigned not null|0| tag's id  |
+|module|varchar(255)|not null|''|module name to which tags is belonged|
+|item|int(10)|not null|''|item's id|
+|time|int(10)|not null|0|correlation time|
