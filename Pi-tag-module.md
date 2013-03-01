@@ -73,7 +73,8 @@ Design
     * config.php
     * navigation.php
     * route.php
-* Api
+
+**Api**
 
 Using
 
@@ -83,5 +84,37 @@ Using
 
 add
 
-    boll add(string $module, int item, array $tags, int $time)
-    add() set item 
+    boll add(string $module, int $item, array $tags, int $time)
+    add() set item related tags
+
+
+update
+
+    boll update(string $module, int $item, array $tags, int $time)
+    update item related tags
+
+delete
+
+    boll delete(string $module, int $item)
+    delete() delete link which item's tags. when delete a item , this function should be used
+
+getTags
+
+    boll getTags(string $module, int $item [,$limit])
+    getTags() return item's tags
+
+getCount
+
+    boll getCount(string $module, int $item)
+    getCount() return item's tags amount
+
+fuzzyMatch
+
+    boll fuzzyMatch(string $str [,$limit])
+    fuzzyMatch() return match str tags
+
+topTag
+
+    boll topTag([$module] [,$limit])
+    topTag() return Top tags
+
