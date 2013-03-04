@@ -11,6 +11,8 @@ Release checklist.
   * page
   * widget
   * tag
+* Documents
+  
   
 ## Pi 1.1
 * Modules
