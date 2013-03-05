@@ -45,7 +45,7 @@ Design
 |id    |int(10)     |unsigned not null auto increment| | | 
 |tag   |int(10)     |unsigned not null|0| tag's id  |
 |module|varchar(255)|not null|''|module name to which tag is belonged|
-|item|int(10)|not null|''|item's id|
+|item|int(10)|not null|0|item's id|
 |time|int(10)|not null|0|correlation time|
 
 **Controller and action design**
