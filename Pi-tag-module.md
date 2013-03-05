@@ -8,7 +8,7 @@ Functional requirements
 ----------------
 **Admin**
 * List tags
-* View tag related object list
+* View tag related items list
 * Search
 * Delete
 * Statistics
