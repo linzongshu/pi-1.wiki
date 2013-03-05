@@ -45,15 +45,15 @@ The default values of name parameter you can use are come from two resources:
 
 
 
-    $config = Pi::config('environment');
-    $config = Pi::config('sitename');
-    $config = Pi::config('theme');
+        $config = Pi::config('environment');
+        $config = Pi::config('sitename');
+        $config = Pi::config('theme');
 
 The value of `$config` will be:
 
-    'debug'
-    'Web Applications'
-    'default'
+        'debug'
+        'Web Applications'
+        'default'
 
 **Pi/Application/Config**
 
@@ -72,26 +72,26 @@ Methods in this class can help you to fetch configuration data from the file spe
 
 
 
-    $config = Pi::config()->loadDomain();
-    $configs = $config->get('sitename');
-    $configs = Pi::config()->loadDomain('meta')->get('author', 'meta');
+        $config = Pi::config()->loadDomain();
+        $configs = $config->get('sitename');
+        $configs = Pi::config()->loadDomain('meta')->get('author', 'meta');
 
   The `$configs` value of second line may be the following data as default:
 
-  'Pi'
+        'Pi'
 
   The `loadDomain()` method achieves loading data for later uses, so we can fetch the data indirectly:
 
-    $config = Pi::config()->loadDomain('meta');
-    ...
-    $configs = $config->get('author', 'meta');
+        $config = Pi::config()->loadDomain('meta');
+        ...
+        $configs = $config->get('author', 'meta');
 
 * *load()*
 
   This method is used to load configuration data in `var/config` directory by file name:
 
-    $configs = Pi::config()->load('host.php');
-    $configs = Pi::config()->load('service.database.php');
+        $configs = Pi::config()->load('host.php');
+        $configs = Pi::config()->load('service.database.php');
 
 
 Pi::service()
@@ -154,13 +154,13 @@ This class is used to operate the `asset` directory of Pi. Part of methods in th
 
 
 
-    echo Pi::service('asset')->getBasePath();
-    echo Pi::service('asset')->getBaseUrl();
+        echo Pi::service('asset')->getBasePath();
+        echo Pi::service('asset')->getBaseUrl();
 
   The output will list as follows if Pi is installed in `D:/wamp/www` directory:
 
-    'D:/wamp/www/Pi/www/asset'
-    'http://localhost/Pi/www/asset'
+        'D:/wamp/www/Pi/www/asset'
+        'http://localhost/Pi/www/asset'
 
 
 * *getPath()* and *getUrl()*
@@ -169,14 +169,14 @@ This class is used to operate the `asset` directory of Pi. Part of methods in th
 
 
 
-    echo Pi::service('asset')->getPath('theme/default');
-    echo Pi::service('asset')->getUrl('module/system');
+        echo Pi::service('asset')->getPath('theme/default');
+        echo Pi::service('asset')->getUrl('module/system');
 
 
   The output is:
 
-    'D:/wamp/www/Pi/www/asset/theme-default'
-    'http://localhost/Pi/www/asset/module-system'
+        'D:/wamp/www/Pi/www/asset/theme-default'
+        'http://localhost/Pi/www/asset/module-system'
 
 * *getAssetPath()* and *getAssetUrl()*
 
@@ -186,16 +186,16 @@ This class is used to operate the `asset` directory of Pi. Part of methods in th
 
 
 
-    echo Pi::service('asset')->getAssetPath('theme/default', 'image/logo.png');
-    echo Pi::service('asset')->getAssetUrl('theme/default', 'image/logo.png');
-    echo Pi::service('asset')->getAssetUrl('theme/default', 'image/logo.png', false);
+        echo Pi::service('asset')->getAssetPath('theme/default', 'image/logo.png');
+        echo Pi::service('asset')->getAssetUrl('theme/default', 'image/logo.png');
+        echo Pi::service('asset')->getAssetUrl('theme/default', 'image/logo.png', false);
 
 
   Output:
 
-    'D:/wamp/www/Pi/www/asset/theme-default/image/logo.png'
-    'http://localhost/Pi/www/asset/theme-default/image/logo.png?1353312883'
-    'http://localhost/Pi/www/asset/theme-default/image/logo.png'
+        'D:/wamp/www/Pi/www/asset/theme-default/image/logo.png'
+        'http://localhost/Pi/www/asset/theme-default/image/logo.png?1353312883'
+        'http://localhost/Pi/www/asset/theme-default/image/logo.png'
 
 * *getSourcePath()*
 
@@ -203,11 +203,11 @@ This class is used to operate the `asset` directory of Pi. Part of methods in th
 
 
 
-    echo Pi::service('asset')->getSourcePath('module/demo', 'image/logo.png');
+        echo Pi::service('asset')->getSourcePath('module/demo', 'image/logo.png');
 
   Output:
 
-    'D:/wamp/www/Pi/usr/module/demo\asset\image/logo.png'
+        'D:/wamp/www/Pi/usr/module/demo\asset\image/logo.png'
 
 * *versionStamp()*
 
@@ -217,13 +217,13 @@ This class is used to operate the `asset` directory of Pi. Part of methods in th
 
 
 
-    $path = Pi::service('asset')->getAssetPath('theme/default', 'image/logo.png');
-    $url  = Pi::service('asset')->getAssetUrl('theme/default', 'image/logo.png', false);
-    echo Pi::service('asset')->versionStamp($path, $url);
+        $path = Pi::service('asset')->getAssetPath('theme/default', 'image/logo.png');
+        $url  = Pi::service('asset')->getAssetUrl('theme/default', 'image/logo.png', false);
+        echo Pi::service('asset')->versionStamp($path, $url);
 
   Output:
 
-    'http://localhost/Pi/www/asset/theme-default/image/logo.png?1353312883'
+        'http://localhost/Pi/www/asset/theme-default/image/logo.png?1353312883'
 
 * *getModuleAsset()*
 
@@ -231,11 +231,11 @@ This class is used to operate the `asset` directory of Pi. Part of methods in th
 
 
 
-    echo Pi::service('asset')->getModuleAsset('image/logo.png', 'demo', false);
+        echo Pi::service('asset')->getModuleAsset('image/logo.png', 'demo', false);
 
   Output:
 
-    'http://localhost/Pi/www/asset/module-demo/image/logo.png'
+        'http://localhost/Pi/www/asset/module-demo/image/logo.png'
 
 * *getThemeAsset()*
 
@@ -243,11 +243,11 @@ This class is used to operate the `asset` directory of Pi. Part of methods in th
 
 
 
-    echo Pi::service('asset')->getThemeAsset('css/style.css', 'default', true);
+        echo Pi::service('asset')->getThemeAsset('css/style.css', 'default', true);
 
   Output:
 
-    'http://localhost/Pi/www/asset/theme-default/css/style.css?1353312883'
+        'http://localhost/Pi/www/asset/theme-default/css/style.css?1353312883'
 
 * *getCustomAsset()*
 
@@ -255,11 +255,11 @@ This class is used to operate the `asset` directory of Pi. Part of methods in th
 
 
 
-    echo Pi::service('asset')->getCustomAsset('script/test.css', 'demo', true);
+        echo Pi::service('asset')->getCustomAsset('script/test.css', 'demo', true);
 
   Output:
 
-    'http://localhost/Pi/www/asset/custom-default/demo/script/test.css?1353404046'
+        'http://localhost/Pi/www/asset/custom-default/demo/script/test.css?1353404046'
 
 * *publishFile()*
 
@@ -269,9 +269,9 @@ This class is used to operate the `asset` directory of Pi. Part of methods in th
 
 
 
-    $sourePath = 'D:/wamp/www/trunk/usr/theme/demo/asset';
-    $targetPath = 'D:/wamp/www/trunk/www/asset/theme-channel';
-    Pi::service('asset')->publishFile($sourcePath, $targetPath);
+        $sourePath = 'D:/wamp/www/trunk/usr/theme/demo/asset';
+        $targetPath = 'D:/wamp/www/trunk/www/asset/theme-channel';
+        Pi::service('asset')->publishFile($sourcePath, $targetPath);
 
 * *publish()*
 
@@ -281,8 +281,8 @@ This class is used to operate the `asset` directory of Pi. Part of methods in th
 
 
 
-    Pi::service('asset')->publish('module/demo');
-    Pi::service('asset')->publish('module/demo', 'module/demo');
+        Pi::service('asset')->publish('module/demo');
+        Pi::service('asset')->publish('module/demo', 'module/demo');
 
   This two line codes will publish the `asset` folder of `demo` module into the `www/asset` folder and set the published folder name as `module-demo`.
 
@@ -296,7 +296,7 @@ This class is used to operate the `asset` directory of Pi. Part of methods in th
 
 
 
-    Pi::service('asset')->publishCustom('demo');
+        Pi::service('asset')->publishCustom('demo');
 
   Then a package named `custom-demo` will be created.
 
@@ -306,15 +306,15 @@ This class is used to operate the `asset` directory of Pi. Part of methods in th
 
 
 
-    echo Pi::service('asset')->getStaticPath('css/style.css');
-    echo Pi::service('asset')->getStaticUrl('js/eefocus/login.js', false);
-    echo Pi::service('asset')->getStaticUrl('js/eefocus/login.js');
+        echo Pi::service('asset')->getStaticPath('css/style.css');
+        echo Pi::service('asset')->getStaticUrl('js/eefocus/login.js', false);
+        echo Pi::service('asset')->getStaticUrl('js/eefocus/login.js');
 
   Output:
 
-    'D:/wamp/www/trunk/www/static\css/style.css'
-    'http://localhost/trunk/www/static/js/eefocus/login.js'
-    'http://localhost/trunk/www/static/js/eefocus/login.js?1354250463'
+        'D:/wamp/www/trunk/www/static\css/style.css'
+        'http://localhost/trunk/www/static/js/eefocus/login.js'
+        'http://localhost/trunk/www/static/js/eefocus/login.js?1354250463'
   
 * *remove()*
   
@@ -322,8 +322,8 @@ This class is used to operate the `asset` directory of Pi. Part of methods in th
 
 
 
-    Pi::service('asset')->remove('module/demo');
-    Pi::service('asset')->remove('theme/default');
+        Pi::service('asset')->remove('module/demo');
+        Pi::service('asset')->remove('theme/default');
 
 * *removeCustom()*
 
@@ -331,7 +331,7 @@ This class is used to operate the `asset` directory of Pi. Part of methods in th
 
 
 
-    Pi::service('asset')->removeCustom('demo'); 
+        Pi::service('asset')->removeCustom('demo'); 
 
 **Pi/Application/Authentication**
 
@@ -353,25 +353,25 @@ This class is used for user identity authentication. Its methods are list as:
 
 
  
-    $identity = $post['identity'];
-    $credential = $post['credential'];
+        $identity = $post['identity'];
+        $credential = $post['credential'];
 
-    $result = Pi::service('authentication')->authenticate($identity, $credential);
-    if (!$result->isValid()) {
-        ...
-    }
+        $result = Pi::service('authentication')->authenticate($identity, $credential);
+        if (!$result->isValid()) {
+            ...
+        }
 
-    Pi::service('authentication')->wakeup($identity);
+        Pi::service('authentication')->wakeup($identity);
 
 * *hasIdentity()* and *getIdentity()*
 
   These two methods can be used to check and fetch the identity, for example:
 
   
-    if (Pi::service('authentication')->hasIdentity()) {
-        ...
-        $identity = Pi::service('authentication')->getIdentity();
-    }
+        if (Pi::service('authentication')->hasIdentity()) {
+            ...
+            $identity = Pi::service('authentication')->getIdentity();
+        }
 
 * *setStorage()* and *getStorage()*
 
@@ -396,7 +396,7 @@ Sometimes users may frequently access a same table to get needed data, these ope
 
 
 
-    $storage = Pi::service('cache')->storage();
+        $storage = Pi::service('cache')->storage();
 
 * *loadStorage()*
 
@@ -406,20 +406,20 @@ Sometimes users may frequently access a same table to get needed data, these ope
 
 
 
-    // load apc adapter if cache.apc.php file is exists
-    Pi::service('cache')->loadStorage('apc');
-    // load apc adapter by given cofiguration array
-    $config = array(
-        'adapter'   => array(
-            'name'  => 'apc',
-            'options' => array(
-                'namespace' => 'apc',
-        ),
-        'plugins'   => array(
-            'exception_handler' => array('throw_exceptions' => false),
-        ),
-    );
-    Pi::service('cache')->loadStorage($config);
+        // load apc adapter if cache.apc.php file is exists
+        Pi::service('cache')->loadStorage('apc');
+        // load apc adapter by given cofiguration array
+        $config = array(
+            'adapter'   => array(
+                'name'  => 'apc',
+                'options' => array(
+                    'namespace' => 'apc',
+            ),
+            'plugins'   => array(
+                'exception_handler' => array('throw_exceptions' => false),
+            ),
+        );
+        Pi::service('cache')->loadStorage($config);
 
   The code above will return `Zend\Cache\Storage\Adapter\Apc` handler that contain a `Zend\Cache\Storage\Plugin\ExceptionHandler` plugin handler.
 
@@ -429,11 +429,11 @@ Sometimes users may frequently access a same table to get needed data, these ope
 
 
 
-    // Set namespace of current storage
-    Pi::service('cache')->setNamespace('apc');
-    // Set namespace of 'filesystem' storage
-    $storage = Pi::service('cache')->loadStorage('filesystem');
-    Pi::service('cache')->('filesystem', $storage);
+        // Set namespace of current storage
+        Pi::service('cache')->setNamespace('apc');
+        // Set namespace of 'filesystem' storage
+        $storage = Pi::service('cache')->loadStorage('filesystem');
+        Pi::service('cache')->('filesystem', $storage);
 
 * *getNamespace()*
 
@@ -441,13 +441,13 @@ Sometimes users may frequently access a same table to get needed data, these ope
 
 
 
-    echo Pi::service('cache')->getNamespace();
-    echo Pi::service('cache')->getNamespace('test');
+        echo Pi::service('cache')->getNamespace();
+        echo Pi::service('cache')->getNamespace('test');
 
   If the value of identifier is set to `xob3ca` in the `var/config/engine.php`, the output are:
 
-    'xob3ca'
-    'xob3ca_test'
+        'xob3ca'
+        'xob3ca_test'
 
 * *clearByNamespace()*
 
@@ -455,7 +455,7 @@ Sometimes users may frequently access a same table to get needed data, these ope
 
 
 
-    Pi::service('cache')->clearByNamespace('apc');
+        Pi::service('cache')->clearByNamespace('apc');
 
 * *setItem()*
 
@@ -463,10 +463,10 @@ Sometimes users may frequently access a same table to get needed data, these ope
 
 
 
-    Pi::service('cache')->setItem('test', 'hello world', 'apc');
-    Pi::service('cache')->setItem('test', array('hello world'), array('namespace' => 'apc', 'ttl' => 3600));
-    $storage = Pi::service('cache')->loadStorage('apc');
-    Pi::service('cache')->setItem('test', 'hello world', 'apc', $storage);
+        Pi::service('cache')->setItem('test', 'hello world', 'apc');
+        Pi::service('cache')->setItem('test', array('hello world'), array('namespace' => 'apc', 'ttl' => 3600));
+        $storage = Pi::service('cache')->loadStorage('apc');
+        Pi::service('cache')->setItem('test', 'hello world', 'apc', $storage);
 
 * *getItem()*
 
@@ -474,9 +474,9 @@ Sometimes users may frequently access a same table to get needed data, these ope
 
 
 
-    $result = Pi::service('cache')->getItem('test', 'apc');
-    $storage = Pi::service('cache')->loadStorage('apc');
-    $result = Pi::service('cache')->getItem('test', array('namespace' => 'apc'), $storage);
+        $result = Pi::service('cache')->getItem('test', 'apc');
+        $storage = Pi::service('cache')->loadStorage('apc');
+        $result = Pi::service('cache')->getItem('test', array('namespace' => 'apc'), $storage);
 
 * *removeItem()*
 
@@ -484,9 +484,9 @@ Sometimes users may frequently access a same table to get needed data, these ope
 
 
 
-    Pi::service('cache')->getItem('test', 'apc');
-    $storage = Pi::service('cache')->loadStorage('apc');
-    Pi::service('cache')->getItem('test', array('namespace' => 'apc'), $storage);
+        Pi::service('cache')->getItem('test', 'apc');
+        $storage = Pi::service('cache')->loadStorage('apc');
+        Pi::service('cache')->getItem('test', array('namespace' => 'apc'), $storage);
 
 **Pi/Application/Service/Captcha**
 
@@ -500,7 +500,7 @@ This class mainly used to operate captcha. The methods are list as follows:
  
 
 
-    Pi::service('captcha')->load('image')->generate();
+        Pi::service('captcha')->load('image')->generate();
 
 **Pi/Application/Service/Database**
 
@@ -517,11 +517,11 @@ This class is used to operate database, it mainly load a database handler to ope
 
 
 
-    echo Pi::service('database')->db()->prefix('login', 'system');
+        echo Pi::service('database')->db()->prefix('login', 'system');
 
   If the prefix of Pi database is `xe`, this code will return:
 
-    'xe_system_login'
+        'xe_system_login'
 
 **Pi/Application/Service/I18n**
 
@@ -546,7 +546,7 @@ Methods provider by this class are:
 
 
   
-    Pi::service('i18n')->setTranslator(new \Pi\I18n\Translator\Translator);
+        Pi::service('i18n')->setTranslator(new \Pi\I18n\Translator\Translator);
 
 * *getTranslator()*
 
@@ -554,8 +554,8 @@ Methods provider by this class are:
 
 
 
-    $translator = Pi::service('i18n')->getTranslator();
-    $translator = Pi::service('i18n')->translator;
+        $translator = Pi::service('i18n')->getTranslator();
+        $translator = Pi::service('i18n')->translator;
 
 * *setLocale()* and *getLocale()*
 
@@ -563,13 +563,13 @@ Methods provider by this class are:
 
 
 
-    Pi::service('i18n')->setLocale('en');
-    $locale = Pi::service('i18n')->getLocale();
-    $locale = Pi::service('i18n')->locale;
+        Pi::service('i18n')->setLocale('en');
+        $locale = Pi::service('i18n')->getLocale();
+        $locale = Pi::service('i18n')->locale;
 
   Output:
   
-    'en'
+        'en'
 
   * *getPath()*
 
@@ -579,19 +579,19 @@ Methods provider by this class are:
 
 
 
-    echo Pi::service('i18n')->getPath(array('module/demo'));
-    echo Pi::service('i18n')->getPath(array('module/demo', 'block'), 'zh-CN');
-    echo Pi::service('i18n')->getPath(array('usr', 'mail/template'), 'en');
-    echo Pi::service('i18n')->getPath('date');
-    echo Pi::service('i18n')->getPath('module/demo:block');
+        echo Pi::service('i18n')->getPath(array('module/demo'));
+        echo Pi::service('i18n')->getPath(array('module/demo', 'block'), 'zh-CN');
+        echo Pi::service('i18n')->getPath(array('usr', 'mail/template'), 'en');
+        echo Pi::service('i18n')->getPath('date');
+        echo Pi::service('i18n')->getPath('module/demo:block');
 
   Output following data if system locale is `'en'`:
 
-    'D:/wamp/www/trunk/usr/module/demo/locale/en'
-    'D:/wamp/www/trunk/usr/module/demo/locale/zh-CN/block'
-    'D:/wamp/www/trunk/usr/locale/en/mail/template'
-    'D:/wamp/www/trunk/usr/locale/zh-CN/date'
-    'D:/wamp/www/trunk/usr/module/demo/locale/zh-CN/block'
+        'D:/wamp/www/trunk/usr/module/demo/locale/en'
+        'D:/wamp/www/trunk/usr/module/demo/locale/zh-CN/block'
+        'D:/wamp/www/trunk/usr/locale/en/mail/template'
+        'D:/wamp/www/trunk/usr/locale/zh-CN/date'
+        'D:/wamp/www/trunk/usr/module/demo/locale/zh-CN/block'
 
   * *load()*
 
@@ -605,15 +605,15 @@ Methods provider by this class are:
 
 
 
-    Pi::service('i18n')->load(array('theme/defalut', 'main'), 'en');
-    Pi::service('i18n')->load(array('lib/Pi/Captcha/Image'));
-    Pi::service('i18n')->load('usr:date', 'en');
+        Pi::service('i18n')->load(array('theme/defalut', 'main'), 'en');
+        Pi::service('i18n')->load(array('lib/Pi/Captcha/Image'));
+        Pi::service('i18n')->load('usr:date', 'en');
 
   The following translation files will be load if the system locale is `en`:
 
-    'D:/wamp/www/trunk/usr/theme/defalut/locale/en/main.csv'
-    'D:/wamp/www/trunk/lib/Pi/Captcha/Image/locale/zh-CN/main.csv'
-    'D:/wamp/www/trunk/usr/locale/en/date.csv'
+        'D:/wamp/www/trunk/usr/theme/defalut/locale/en/main.csv'
+        'D:/wamp/www/trunk/lib/Pi/Captcha/Image/locale/zh-CN/main.csv'
+        'D:/wamp/www/trunk/usr/locale/en/date.csv'
 
   * *loadModule()*
 
@@ -621,8 +621,8 @@ Methods provider by this class are:
 
 
 
-    Pi::service('i18n')->loadModule('block');
-    Pi::service('i18n')->loadModule('block', 'demo', 'en');
+        Pi::service('i18n')->loadModule('block');
+        Pi::service('i18n')->loadModule('block', 'demo', 'en');
 
   * *loadTheme()*
 
@@ -630,7 +630,7 @@ Methods provider by this class are:
 
 
 
-    Pi::service('i18n')->loadTheme('main', 'default', 'en');
+        Pi::service('i18n')->loadTheme('main', 'default', 'en');
 
   * *translator()*
 
@@ -638,8 +638,8 @@ Methods provider by this class are:
 
 
 
-    $translator = Pi::service('i18n')->translator('module/demo', 'en');
-    $translator = Pi::service('i18n')->translator('theme/default', 'zh-CN');
+        $translator = Pi::service('i18n')->translator('module/demo', 'en');
+        $translator = Pi::service('i18n')->translator('theme/default', 'zh-CN');
 
 * *translate()*
 
@@ -647,14 +647,14 @@ Methods provider by this class are:
 
 
 
-    // use default domain and locale
-    Pi::translate('This is a demo');
-    // use module/demo domain and chinese
-    Pi::translate('This is a demo', 'module/demo', 'zh-CN');
-    // use syntactic sugar to translate
-    echo __('This is a demo');
-    echo __('This is a demo', 'module/demo', 'zh-CN');
-    _e('This is a demo');
+        // use default domain and locale
+        Pi::translate('This is a demo');
+        // use module/demo domain and chinese
+        Pi::translate('This is a demo', 'module/demo', 'zh-CN');
+        // use syntactic sugar to translate
+        echo __('This is a demo');
+        echo __('This is a demo', 'module/demo', 'zh-CN');
+        _e('This is a demo');
 
   
 
@@ -683,12 +683,12 @@ This class is used to operate module, such as getting module name and meta, etc.
 
 
 
-    $module = Pi::service('module')->current();
-    echo $module;
+        $module = Pi::service('module')->current();
+        echo $module;
 
   If current module is `demo`, the output will be:
 
-    'demo'
+        'demo'
 
 * *getMetaFile()*
 
@@ -708,16 +708,16 @@ This class is used to operate module, such as getting module name and meta, etc.
 
 
 
-    if (Pi::service('module')->init(true)) {
-        $meta = Pi::service('module')->meta('system');
-    }
+        if (Pi::service('module')->init(true)) {
+            $meta = Pi::service('module')->meta('system');
+        }
 
   The `$meta` variable is an array:
 
-    array(
-        'directory'    => 'system',
-        'active'       => '1',
-    )
+        array(
+            'directory'    => 'system',
+            'active'       => '1',
+        )
 
 * *isActive()*
 
@@ -731,12 +731,12 @@ This class is used to operate module, such as getting module name and meta, etc.
 
 
 
-    echo Pi::service('module')->config('sitename');
-    echo Pi::service('module')->config('author', 'user');
+        echo Pi::service('module')->config('sitename');
+        echo Pi::service('module')->config('author', 'user');
 
   The first line will output:
 
-    'Web Application'
+        'Web Application'
   
 * *loadMeta()*
 
@@ -744,8 +744,8 @@ This class is used to operate module, such as getting module name and meta, etc.
 
 
 
-    Pi::service('module')->loadMeta('user');
-    Pi::service('module')->loadMeta('user', 'meta');
+        Pi::service('module')->loadMeta('user');
+        Pi::service('module')->loadMeta('user', 'meta');
 
 * *path()*
 
@@ -830,8 +830,8 @@ Methods for user to use are list as follows:
 
 
 
-    $data = array();
-    $result = Pi::service('taxonomy')->add($data, 'demo');
+        $data = array();
+        $result = Pi::service('taxonomy')->add($data, 'demo');
 
 * *get()*
 
@@ -839,8 +839,8 @@ Methods for user to use are list as follows:
 
 
 
-    $demoModel  = Pi::service('taxonomy')->get('demo');
-    $taxonModel = Pi::service('taxonomy')->get();
+        $demoModel  = Pi::service('taxonomy')->get('demo');
+        $taxonModel = Pi::service('taxonomy')->get();
 
 * *truncate()*
 
@@ -848,7 +848,7 @@ Methods for user to use are list as follows:
 
 
 
-    $result = Pi::service('taxonomy')->truncate('demo');
+        $result = Pi::service('taxonomy')->truncate('demo');
 
 * *delete()*
 
@@ -856,7 +856,7 @@ Methods for user to use are list as follows:
 
 
 
-    $result = Pi::service('taxonomy')->delete('demo');
+        $result = Pi::service('taxonomy')->delete('demo');
 
 * *update()*
 
@@ -864,8 +864,8 @@ Methods for user to use are list as follows:
 
 
 
-    $data = array();
-    $result = Pi::service('taxonomy')->update($data, 'demo');
+        $data = array();
+        $result = Pi::service('taxonomy')->update($data, 'demo');
 
 * *getTree()*
 
@@ -873,28 +873,28 @@ Methods for user to use are list as follows:
 
 
 
-    $rows = Pi::service('taxonomy')->getTree('demo', array('id', 'name'));
+        $rows = Pi::service('taxonomy')->getTree('demo', array('id', 'name'));
 
   The `$rows` variable has a structure like this:
 
-    Array
-    (
-        [3] => Array
+        Array
         (
-            [id] => 3
-            [name] => root
-            [left] => 1
-            [right] => 8
-            [child] => Array
-                (
-                    [4] => Array
-                        (
-                            ...
-                        )
-                    ...
-                )
+            [3] => Array
+            (
+                [id] => 3
+                [name] => root
+                [left] => 1
+                [right] => 8
+                [child] => Array
+                    (
+                        [4] => Array
+                            (
+                                ...
+                            )
+                        ...
+                    )
+            )
         )
-    )
 
   **NOTE:** the `id` field is required if the second parameter is set.
 
@@ -904,7 +904,7 @@ Methods for user to use are list as follows:
 
 
 
-    $rows = Pi::service('taxonomy')->getList('demo', array('id', 'name'));
+        $rows = Pi::service('taxonomy')->getList('demo', array('id', 'name'));
 
 * *addDomain()*
 
@@ -914,20 +914,20 @@ Methods for user to use are list as follows:
 
 
 
-    $domain = array(
-        'name'        => 'demo',
-        'title'       => 'Demo taxonomy',
-        'description' => 'Creating a global taxonomy for demo module',
-        'module'      => 'demo',
-    );
-    // Only add a domain data
-    $result = Pi::service('taxonomy')->addDomain($domain, false);
-    // Add a domain, and add a empty table for storing taxonomy data
-    $result = Pi::service('taxonomy')->addDomain($domain);
-    $result = Pi::service('taxonomy')->addDomain($domain, array());
-    // Add a domain as well as a table, and insert taxonomy data into table
-    $data = array();
-    $result = Pi::service('taxonomy')->addDomain($domain, array());
+        $domain = array(
+            'name'        => 'demo',
+            'title'       => 'Demo taxonomy',
+            'description' => 'Creating a global taxonomy for demo module',
+            'module'      => 'demo',
+        );
+        // Only add a domain data
+        $result = Pi::service('taxonomy')->addDomain($domain, false);
+        // Add a domain, and add a empty table for storing taxonomy data
+        $result = Pi::service('taxonomy')->addDomain($domain);
+        $result = Pi::service('taxonomy')->addDomain($domain, array());
+        // Add a domain as well as a table, and insert taxonomy data into table
+        $data = array();
+        $result = Pi::service('taxonomy')->addDomain($domain, array());
 
 * *updateDomain()*
 
@@ -935,11 +935,11 @@ Methods for user to use are list as follows:
 
 
 
-    // Only update domain
-    $result = Pi::service('taxonomy')->updateDomain($domain, false);
-    // Update domain and its taxonomy data
-    $data = array(...);
-    $result = Pi::service('taxonomy')->updateDomain($domain, $data);
+        // Only update domain
+        $result = Pi::service('taxonomy')->updateDomain($domain, false);
+        // Update domain and its taxonomy data
+        $data = array(...);
+        $result = Pi::service('taxonomy')->updateDomain($domain, $data);
 
 * *getDomain()*
 
@@ -947,8 +947,8 @@ Methods for user to use are list as follows:
 
 
 
-    $result = Pi::service('taxonomy')->getDomain(1);
-    $result = Pi::service('taxonomy')->getDomain('demo');
+        $result = Pi::service('taxonomy')->getDomain(1);
+        $result = Pi::service('taxonomy')->getDomain('demo');
 
 * *deleteDomain()*
 
@@ -956,10 +956,10 @@ Methods for user to use are list as follows:
     
 
 
-    // delete domain as well as taxonomy table
-    $result = Pi::service('taxonomy')->deleteDomain(1);
-    // only delete domain
-    $result = Pi::service('taxonomy')->deleteDomain('demo', false);
+        // delete domain as well as taxonomy table
+        $result = Pi::service('taxonomy')->deleteDomain(1);
+        // only delete domain
+        $result = Pi::service('taxonomy')->deleteDomain('demo', false);
 
 **Pi/Application/Service/Theme**
 
@@ -982,7 +982,7 @@ This class is used to operate with theme.
 
 
 
-    Pi::service('theme')->loadConfig('default');
+        Pi::service('theme')->loadConfig('default');
 
 
 Pi::engine()
@@ -1030,7 +1030,7 @@ This class inherits from `standard` class, and it achieve tasks of loading confi
 
 
 
-    Pi::engine('admin')->loadResource('acl');
+        Pi::engine('admin')->loadResource('acl');
 
 
 Pi::registry()
@@ -1174,26 +1174,26 @@ Therefore, you at least should include three field `left`, `right` and `depth` i
 
   For example:
 
-    namespace Module\Login\Model;
+        namespace Module\Login\Model;
 
-    use Pi;
-    use Pi\Application\Model\Nest;
-    use Pi\Db\RowGateway\Node;
+        use Pi;
+        use Pi\Application\Model\Nest;
+        use Pi\Db\RowGateway\Node;
 
-    class Items extends Nest
-    { 
-    }
+        class Items extends Nest
+        { 
+        }
 
 **3. Adding node in controller**
 
   In controller you should create an instance includes table information, by using the `Pi::model()` API, you can initialize the class create in `Model` folder, then you can call methods define in `AbstractNest` class:
  
-    $modelItems = $this->getModel('items');
-    $resource = array(
-        'id'    => null,
-        'name'  => 'electronic',
-    );
-    $resourceId = $modelItems->add($resource);
+        $modelItems = $this->getModel('items');
+        $resource = array(
+            'id'    => null,
+            'name'  => 'electronic',
+        );
+        $resourceId = $modelItems->add($resource);
 
   * *trim()*
 
@@ -1205,16 +1205,16 @@ Therefore, you at least should include three field `left`, `right` and `depth` i
 
 
 
-     $modelItems = $this->getModel('items');
-     // Adding a root node
-     $modelItems->add(array('id' => null, 'name' => 'root'));
-     // Adding a child node for 'root' by parent source
-     $parent = $modelItems->select(array('name' => 'root'))->current();
-     $itemsId = $modelItems->add($resource, $parent);
-     // Adding a child node for 'root' by parent ID
-     $parent = $modelItems->select(array('name' => 'root'))->current()->toArray();
-     $parentId = $parent['id'];
-     $modelItems->add(array('id' => null, 'name' => 'child-leaf'), $parentId);
+        $modelItems = $this->getModel('items');
+        // Adding a root node
+        $modelItems->add(array('id' => null, 'name' => 'root'));
+        // Adding a child node for 'root' by parent source
+        $parent = $modelItems->select(array('name' => 'root'))->current();
+        $itemsId = $modelItems->add($resource, $parent);
+        // Adding a child node for 'root' by parent ID
+        $parent = $modelItems->select(array('name' => 'root'))->current()->toArray();
+        $parentId = $parent['id'];
+        $modelItems->add(array('id' => null, 'name' => 'child-leaf'), $parentId);
 
   * *remove()*
 
@@ -1222,12 +1222,12 @@ Therefore, you at least should include three field `left`, `right` and `depth` i
 
 
 
-    // Removing node including children by node resource
-    $deleteItem = $modelItems->select($where)->current();
-    $rowset = $modelItems->remove($deleteItem, true);
-    // Removing node only by node Id
-    $deleteItem = $modelItems->select($where)->current()->toArray();
-    $rowset = $modelItems->remove($deleteItem['id']);
+        // Removing node including children by node resource
+        $deleteItem = $modelItems->select($where)->current();
+        $rowset = $modelItems->remove($deleteItem, true);
+        // Removing node only by node Id
+        $deleteItem = $modelItems->select($where)->current()->toArray();
+        $rowset = $modelItems->remove($deleteItem['id']);
 
   * *move()*
 
@@ -1235,9 +1235,9 @@ Therefore, you at least should include three field `left`, `right` and `depth` i
 
 
 
-    $sourceNode = $modelItems->select($where);
-    $referenceNode = $modelItems->select($referWhere);
-    $modelItems->move($sourceNode, $referenceNode, 'firstOf');
+        $sourceNode = $modelItems->select($where);
+        $referenceNode = $modelItems->select($referWhere);
+        $modelItems->move($sourceNode, $referenceNode, 'firstOf');
 
   * *getDepth()*
 
@@ -1245,12 +1245,12 @@ Therefore, you at least should include three field `left`, `right` and `depth` i
 
 
 
-    // Getting depth by ID
-    $currentNode = $modelItems->select(array('name' => 'root'))->current()->toArray();
-    $test = $modelItems->getDepth($currentNode['id']);
-    // Getting depth by node resource
-    $currentNode = $modelItems->select(array('name' => 'root'))->current();
-    $test = $modelItems->getDepth($currentNode);
+        // Getting depth by ID
+        $currentNode = $modelItems->select(array('name' => 'root'))->current()->toArray();
+        $test = $modelItems->getDepth($currentNode['id']);
+        // Getting depth by node resource
+        $currentNode = $modelItems->select(array('name' => 'root'))->current();
+        $test = $modelItems->getDepth($currentNode);
 
   * *getRoots()*
 
@@ -1258,7 +1258,7 @@ Therefore, you at least should include three field `left`, `right` and `depth` i
 
 
 
-    $root = getRoots(array('name' => 'cd'))->toArray();
+        $root = getRoots(array('name' => 'cd'))->toArray();
 
   * *getAncestors()*
 
@@ -1266,9 +1266,9 @@ Therefore, you at least should include three field `left`, `right` and `depth` i
 
 
 
-    $currentNode = $modelItems->select(array('name' => '111'))->current();
-    $rowset = $modelItems->getAncestors($currentNode)->toArray();
-    $rowset = $modelItems->getAncestors($currentNode, array('name', 'title'))->toArray();
+        $currentNode = $modelItems->select(array('name' => '111'))->current();
+        $rowset = $modelItems->getAncestors($currentNode)->toArray();
+        $rowset = $modelItems->getAncestors($currentNode, array('name', 'title'))->toArray();
 
   * *getChildren()*
 
@@ -1276,8 +1276,8 @@ Therefore, you at least should include three field `left`, `right` and `depth` i
 
 
 
-    $rowset = $modelItems->getChildren($currentNode)->toArray();
-    $rowset = $modelItems->getChildren($currentNode, array('name', 'title'));
+        $rowset = $modelItems->getChildren($currentNode)->toArray();
+        $rowset = $modelItems->getChildren($currentNode, array('name', 'title'));
 
 
 Pi::db()
@@ -1299,7 +1299,7 @@ For example:
 
 If the prefix is `xe`, it will output:
 
-     'xe_login_user'
+    'xe_login_user'
   
 
 Pi\Debug
