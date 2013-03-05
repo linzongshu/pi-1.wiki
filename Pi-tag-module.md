@@ -7,21 +7,22 @@ For tag module:
 Functional requirements
 ----------------
 **Admin**
-* List tags
+* List
 * View tag related items list
 * Search
 * Delete
 * Statistics
-* Detection invalid tags
+* Data maintenance
+    * isolated tag
 
 **Block**
-* Top tags block
-* New tags block
+* Top tags (Top 10)
+* The newest tags that are related (Top 10)
 
 **Api for module**
-* Add tag for module's object
-* Update
-* Delete tag
+* Add tags for item
+* Update tags form module's item
+* Delete content related 
 * Get item related tags
 * Get item related tags amount
 * Get Fuzzy match tags
