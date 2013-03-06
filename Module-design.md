@@ -20,6 +20,7 @@ Step 2: Design
 
 * Output
     * Flowchart
+        * Tool: Microsoft Visio
 
 **2: Meta design**
 
@@ -29,22 +30,54 @@ Step 2: Design
 **3: Controller && Action design**
 * Output
     * List
+    
+* List Template
+    * IndexController
+        * indexAction
+            * GET: $param1, $param2, ...
+            * POST: $param1, $param2, ...
+            * AJAX: No
+            * Template: index-index.phtml
 
 **4: Database Design**
 * Output
     * Table
         * Name
         * Type
+        * Length
         * Default value
-        * Describe
+        * Description
+    * Tables relationship
+        * Tools: Workbench
+
+* Table Template:
+
+|Name|Type|Length|Default value|Description|
+|:--:|:--:|:----:|:-----------:|:---------:|
+| id |int |  10  |    NULL     |AUTO_INCREMENT PRIMARY UNIQUE|
 
 **5: Api design**
 * Output
     * List
+        * Package
+        * Method to Call
         * Description
         * Parameters
         * Return Values
         * Example
+
+* List Template:
+    * Test($name, $options = array())
+        * Package: src/Api.php
+        * Calling: Pi::service('api')->demo->test($name, $options);
+        * Description: Test method
+        * Parameters:
+            * $name: name
+            * $options: optional parameters
+        * Return Values: boolean
+        * Example:
+            $name   = 'test';
+            $result = Pi::service('api')->demo->test($name);
 
 **6: Config design**
 * Output
