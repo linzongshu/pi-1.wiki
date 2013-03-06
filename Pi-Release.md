@@ -22,7 +22,7 @@ Release checklist.
         * Paginator Guide [document](Pi Module: Paginator Guide)
         * Custom Installing, Updating and Uninstalling Guide [document](Pi Module: Custom Installing, Updating and Uninstalling Guide)
         * Module Configuration Guide [document](Pi Module: Module Configuration Files)
-        * Pi APIs of Pi Class [document](Pi Module: APIs of Pi Class)
+        * Pi APIs of Pi Class [document](Pi Module at APIs of Pi Class)
     * Training Notes
         * Basic Introduction of Pi Engine
         * Pi Engine Mechanism
