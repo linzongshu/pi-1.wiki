@@ -24,7 +24,7 @@ Release checklist.
         * Module Configuration Guide [document](Pi Module @ Module Configuration Files)
         * Pi APIs of Pi Class [document](Pi Module @ APIs of Pi Class)
     * Training Notes
-        * Basic Introduction of Pi Engine
+        * Basic Introduction of Pi and Pi Installing [document](Pi Training Notes @ Pi Introduction and Installing)
         * Pi Engine Mechanism
         * Getting Start With Pi Module
         * Form Operation
