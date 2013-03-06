@@ -20,7 +20,7 @@ Release checklist.
         * Custom Router Guide [document](Pi Module: Custom Route Guide)
         * I18n Guide [document](Pi Module: I18n Guide)
         * Paginator Guide [document](Pi Module: Paginator Guide)
-        * Custom Installing, Updating and Uninstalling Guide [document](Pi Module: Custom Installing, Updating and Uninstalling Guide)
+        * Custom Installing, Updating and Uninstalling Guide [document](Pi Module : Custom Installing, Updating and Uninstalling Guide)
         * Module Configuration Guide [document](Pi Module: Module Configuration Files)
         * Pi APIs of Pi Class [document](Pi Module at APIs of Pi Class)
     * Training Notes
