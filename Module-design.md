@@ -86,12 +86,24 @@ Step 2: Design
             * Name
             * Levels
             * Url
-**12 Rout design **
+
+**12 Rout design**
 * Output
     * List
         * Name
         * Url
         * Controller and action
+
+Step 3: Coding
+----------------
+**Basic coding**
+
+**Install**
+
+**Complete business logic**
+
+**Template integrated**
+
 
 
         
