@@ -113,4 +113,4 @@ http://svn.xoopsengine.org/branches/Pi/
 
    第四步，也就是最后一步，主要配置Pi Engine的超级管理员帐号，这个帐号将具有所有权限。点击Next后，如果安装成功将会出现以下页面：
 
-    安装成功之后，就可能开始访问Pi Engine系统了，访问localhost/{Pi Engine package name}/www，就可以登陆前台页面，在首页登陆后，就可以看到导航栏里多了一个Admin Area菜单，这就是后台的入口。
+   安装成功之后，就可能开始访问Pi Engine系统了，访问localhost/{Pi Engine package name}/www，就可以登陆前台页面，在首页登陆后，就可以看到导航栏里多了一个Admin Area菜单，这就是后台的入口。
