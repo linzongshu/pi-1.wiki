@@ -11,6 +11,7 @@
 * [Deployment](https://github.com/taiwen/pi/wiki/Pi-Deployment)
 
 # Development
+* [Module design](https://github.com/taiwen/pi/wiki/Pi-Module-Design)
 * [User system](https://github.com/taiwen/pi/wiki/Pi-User-System)
 * [Tag module](https://github.com/taiwen/pi/wiki/Pi-Tag-Module)
 
