@@ -13,7 +13,7 @@ Release checklist.
   * tag
 * Documents
     * Pure documents
-        * Module Guide
+        * Module Guide: [Pi Module](Pi Module)
         * Theme Guide
         * Theme Helpers
         * Authentication Guide
