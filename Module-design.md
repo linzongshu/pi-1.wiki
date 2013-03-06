@@ -1,13 +1,13 @@
 Step 1: Requirements
 ----------------
 
-**Text && User case**
+**1: Text && User case**
 
 * Output:
     * List
     * User case
 
-**Flowchart**
+**2: Flowchart**
 
 * Output：
     * Flowchart
@@ -31,10 +31,10 @@ Step 2: Design
 **4: Database Design**
 * Output
     * Table
-        * name
-        * type
-        * default value
-        * describe
+        * Name
+        * Type
+        * Default value
+        * Describe
 
 **5: Api design**
 * Output
@@ -96,26 +96,26 @@ Step 2: Design
 
 Step 3: Coding
 ----------------
-**Basic coding**
+**1: Basic coding**
 
-**Install**
+**2: Install**
 
-**Complete business logic**
+**3: Complete business logic**
 
-**Template integrated**
+**4: Template integrated**
 
 Step 4: QA
 ----------------
-**Functional testing**
+**1: Functional testing**
 
-**Performance testing**
+**2: Performance testing**
 * AB
 * 并发
 * 时间
 * DB
 * etc
 
-**Security testing**
+**3: Security testing**
 * SQL Injection
 * Escape
 * etc
