@@ -16,7 +16,7 @@ Release checklist.
         * Module Guide [document](Pi Module)
         * Theme Guide [document](Pi Theme)
         * Theme Helpers [document](Helpers for Theme)
-        * Authentication Guide [document](Pi Module: Authentication Management Guide)
+        * Authentication Guide [document](Pi Module @ Authentication Management Guide)
         * Custom Router Guide [document](Pi Module: Custom Route Guide)
         * I18n Guide [document](Pi Module: I18n Guide)
         * Paginator Guide [document](Pi Module: Paginator Guide)
