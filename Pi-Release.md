@@ -13,16 +13,16 @@ Release checklist.
   * tag
 * Documents
     * Pure documents
-        * Module Guide [document](Pi Module)
-        * Theme Guide [document](Pi Theme)
-        * Theme Helpers [document](Helpers for Theme)
+        * Module Guide [document](Pi Module @ Module Guide)
+        * Theme Guide [document](Pi Theme @ Theme Guide)
+        * Theme Helpers [document](Pi Theme @ Helpers for Theme)
         * Authentication Guide [document](Pi Module @ Authentication Management Guide)
-        * Custom Router Guide [document](Pi Module: Custom Route Guide)
-        * I18n Guide [document](Pi Module: I18n Guide)
-        * Paginator Guide [document](Pi Module: Paginator Guide)
-        * Custom Installing, Updating and Uninstalling Guide [document](Pi Module : Custom Installing, Updating and Uninstalling Guide)
-        * Module Configuration Guide [document](Pi Module: Module Configuration Files)
-        * Pi APIs of Pi Class [document](Pi Module at APIs of Pi Class)
+        * Custom Router Guide [document](Pi Module @ Custom Route Guide)
+        * I18n Guide [document](Pi Module @ I18n Guide)
+        * Paginator Guide [document](Pi Module @ Paginator Guide)
+        * Custom Installing, Updating and Uninstalling Guide [document](Pi Module @ Custom Installing, Updating and Uninstalling Guide)
+        * Module Configuration Guide [document](Pi Module @ Module Configuration Files)
+        * Pi APIs of Pi Class [document](Pi Module @ APIs of Pi Class)
     * Training Notes
         * Basic Introduction of Pi Engine
         * Pi Engine Mechanism
