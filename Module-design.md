@@ -6,11 +6,13 @@ Step 1: Requirements
 * Output:
     * List
     * User case
+        * Tool: Microsoft Visio
 
 **2: Flowchart**
 
 * Output：
     * Flowchart
+        * Tools: Microsoft Visio
 
 Step 2: Design
 ----------------
