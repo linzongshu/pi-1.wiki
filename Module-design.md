@@ -14,21 +14,21 @@ Step 1: Requirements
 
 Step 2: Design
 ----------------
-**Program logical flowchart**
+**1: Program logical flowchart**
 
 * Output
     * Flowchart
 
-**Meta design**
+**2: Meta design**
 
 * Output
     * list
 
-**Controller && Action design**
+**3: Controller && Action design**
 * Output
     * List
 
-**Database Design**
+**4: Database Design**
 * Output
     * Table
         * name
@@ -36,7 +36,7 @@ Step 2: Design
         * default value
         * describe
 
-**Api design**
+**5: Api design**
 * Output
     * List
         * Description
@@ -44,7 +44,7 @@ Step 2: Design
         * Return Values
         * Example
 
-**Config design**
+**6: Config design**
 * Output
     * List
         * Name
@@ -54,6 +54,46 @@ Step 2: Design
         * Type
         * Default value
 
-**Form design**
+**7: Form design**
+* Output
+    * List
+        * Filename
+        * Category(admin or front)
+        * Name
+        * Title
+        * Description
+
+**8: Block design**
+* Output
+    * List
+        * Description
+        * Config list
+            * Name
+            * Type
+            * Description
+        * Category(admin or front)
+
+**9: Page design**
+* Output
+
+**10 Resource design**
+* Output
+
+**11 Navigation**
+* Output
+    * List
+        * Items
+            * Name
+            * Levels
+            * Url
+**12 Rout design **
+* Output
+    * List
+        * Name
+        * Url
+        * Controller and action
+
+
+        
 
         
