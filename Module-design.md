@@ -104,7 +104,21 @@ Step 3: Coding
 
 **Template integrated**
 
+Step 4: QA
+----------------
+**Functional testing**
 
+**Performance testing**
+* AB
+* 并发
+* 时间
+* DB
+* etc
+
+**Security testing**
+* SQL Injection
+* Escape
+* etc
 
         
 
