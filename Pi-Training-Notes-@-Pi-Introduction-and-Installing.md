@@ -59,6 +59,8 @@ http://downloads.php.net/pierre/
 
 所选择的版本应该与WAMP里的Compiler, Thread Safety以及PHP版本均一致的扩展包，解压后将dll文件放在wamp安装目录下的bin\php\php5.3.13\ext文件夹下，最后在wampServier里将apc扩展打勾后重启wamp即可。
 
+![12](https://f.cloud.github.com/assets/2087430/225813/ca10fa6e-8606-11e2-8b82-3aa8cae8cbac.png)
+
    如果当前的操作系统为WinXP，则需要相应的APC扩展，下载地址为：
 
    http://belsky.info/uploads/my/bugz/61984/php_apc-3.1.10-5.3-vc9-x86-xp.zip
