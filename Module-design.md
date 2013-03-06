@@ -39,5 +39,21 @@ Step 2: Design
 **Api design**
 * Output
     * List
-        * 
+        * Description
+        * Parameters
+        * Return Values
+        * Example
+
+**Config design**
+* Output
+    * List
+        * Name
+        * Title
+        * Description
+        * Category
+        * Type
+        * Default value
+
+**Form design**
+
         
