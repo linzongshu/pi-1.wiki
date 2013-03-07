@@ -9,6 +9,8 @@
     * [Installation](https://github.com/taiwen/pi/wiki/Pi-Installation)
     * [Deployment](https://github.com/taiwen/pi/wiki/Pi-Deployment)
   * Operation guide
+    * [Nginx Deployment](https://github.com/taiwen/pi/blob/master/doc/nginx.conf)
+    * [Nginx Virtual Host](https://github.com/taiwen/pi/blob/master/doc/nginx-site.conf)
 
 # Developer Guide
 * [Best Practice](https://github.com/taiwen/pi/wiki/Dev:Best-Practice)
