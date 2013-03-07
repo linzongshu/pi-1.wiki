@@ -15,6 +15,8 @@
 # Developer Guide
 * [Best Practice](https://github.com/taiwen/pi/wiki/Dev:Best-Practice)
 * [Engine Development](https://github.com/taiwen/pi/wiki/Dev:Engine)
+  * [Role Oriented Architecture (PPT)](https://github.com/taiwen/pi/blob/master/doc/RoleOrientedAchitecture-20121201.pdf)
+  * [Backoffice Readme](https://github.com/taiwen/pi/blob/master/doc/readme-backoffice.txt)
 * Module Development
   * [Module Workflow](https://github.com/taiwen/pi/wiki/Dev:Module-Workflow)
   * [Module Structure](https://github.com/taiwen/pi/wiki/Dev:Module-Structure)
