@@ -1,6 +1,5 @@
-Pi module development.
+**Pi Module Structure**
 
-Pi Module Guide
 =========================
 
 Contents
