@@ -35,11 +35,13 @@
   * [Theme Structure](https://github.com/taiwen/pi/wiki/Dev:Theme-Structure)
   * [Theme Helpers](https://github.com/taiwen/pi/wiki/Dev:Theme-Helpers)
 * Readme Readings
-  * [I18n](https://github.com/taiwen/pi/blob/master/doc/readme-i18n.txt)
   * [Permission](https://github.com/taiwen/pi/blob/master/doc/readme-permission.txt)
   * [Route](https://github.com/taiwen/pi/blob/master/doc/readme-route.txt)
   * [Taxonomy](https://github.com/taiwen/pi/blob/master/doc/readme-taxonomy.txt)
   * [Template](https://github.com/taiwen/pi/blob/master/doc/readme-template.txt)
+
+# Translator Guide
+* [Translation Skeleton](https://github.com/taiwen/pi/blob/master/doc/readme-i18n.txt)
 
 # Tutorials
 * [Training Checklist](https://github.com/taiwen/pi/wiki/Pi-Training)
