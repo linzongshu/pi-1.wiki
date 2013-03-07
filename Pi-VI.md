@@ -11,6 +11,3 @@
 * VI
   * [Logo](https://github.com/taiwen/pi/blob/master/www/static/image/logo.png)
   * Mascot
-  
-
-@taiwen
