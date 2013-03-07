@@ -1,4 +1,3 @@
-
    **1 环境配置**
 
    Pi Engine的安装需要一些必要的软件以及环境配置，下面列出了一些基本的软件及其版本：
@@ -46,7 +45,7 @@ http://subversion.apache.org/download/#supported-releases
 
    进入WAMP的安装目录后，进入www文件夹下，点击右键，在出现的菜单项里选择“Check out...”选项，在弹出的对话框里的Repository url表单里填入以下地址：
 
-http://svn.xoopsengine.org/branches/Pi/
+`http://svn.xoopsengine.org/branches/Pi/`
 
 点击确定后，会要求输入用户名和密码，用户名和密码分别是：
 
@@ -54,7 +53,7 @@ http://svn.xoopsengine.org/branches/Pi/
 
    *github上获取源码*
 
-   而github上下载源码则更简单了，登陆https://github.com/taiwen/pi/，然后点击页面的zip按钮，下载完后将文件解压，然后放在WAMP的安装目录的www文件夹下即可。
+   而github上下载源码则更简单了，登陆`https://github.com/taiwen/pi/`，然后点击页面的zip按钮，下载完后将文件解压，然后放在WAMP的安装目录的www文件夹下即可。
 
    至此，运行环境和源码都已经准备好了，接下来就是安装Pi Engine了。
 	
