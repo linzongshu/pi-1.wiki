@@ -11,9 +11,11 @@
 * [Deployment](https://github.com/taiwen/pi/wiki/Pi-Deployment)
 
 # Development
-* [Module design](https://github.com/taiwen/pi/wiki/Module-design)
-* [User system](https://github.com/taiwen/pi/wiki/Pi-User-System)
-* [Tag module](https://github.com/taiwen/pi/wiki/Pi-Tag-Module)
+* [Best Practice](https://github.com/taiwen/pi/wiki/Pi-Development-Best-Practice)
+* [Module workflow](https://github.com/taiwen/pi/wiki/Pi-Module-Development-Workflow)
+* Module list
+  * [User system](https://github.com/taiwen/pi/wiki/Pi-User-System)
+  * [Tag module](https://github.com/taiwen/pi/wiki/Pi-Tag-Module)
 
 # Training
 * [Training Checklist](https://github.com/taiwen/pi/wiki/Pi-Training)
