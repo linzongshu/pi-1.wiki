@@ -1,5 +1,3 @@
-Authentication Management Guide
-=============================================================================
 
 Contents
 ----------
@@ -7,12 +5,12 @@ Contents
 * `Introduction`
 * `Creating configuration files`
 * `Usage of Pi\Acl\Acl class`
-* `A Simple Case To Use Authentication in Module`
+* `A Simple Case To Use Authorization in Module`
 
 Introduction
 --------------
 
-Authentication management is an important section of website. It mainly contains user roles definition, resources definition, and authentication distribute. In this user guide, we will introduce the following content:
+Authorization or Permission management is an important section of website. It mainly contains user roles definition, resources definition, and authorization distribution. In this user guide, we will introduce the following content:
 
 1. Module configuration creation for defining roles, resources and permission.
 2. Using `Pi\Acl\Acl` to add rules and check permission.
