@@ -33,8 +33,8 @@
 
 # Projects
 * Module list
-  * [User system](https://github.com/taiwen/pi/wiki/Module:-User)
-  * [Tag module](https://github.com/taiwen/pi/wiki/Module:-Tag)
+  * [User system](https://github.com/taiwen/pi/wiki/Module:User)
+  * [Tag module](https://github.com/taiwen/pi/wiki/Module:Tag)
 
 
 
