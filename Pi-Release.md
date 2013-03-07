@@ -1,10 +1,9 @@
 Release checklist.
 
 ##  Pi 1.0
-* Domain
-* Logo and mascot
-* Release notes
-* Changelog
+* [Pi VI](https://github.com/taiwen/pi/wiki/Pi-VI)
+* [Release notes](https://github.com/taiwen/pi/blob/master/doc/releasenotes.txt)
+* [Changelog](https://github.com/taiwen/pi/blob/master/doc/changelog.txt)
 * Primary modules
   * system
   * user
