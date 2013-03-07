@@ -11,7 +11,7 @@
   * Operation guide
 
 # Developer Guide
-* [Best Practice](https://github.com/taiwen/pi/wiki/Pi-Development-Best-Practice)
+* [Best Practice](https://github.com/taiwen/pi/wiki/Dev:Best-Practice)
 * [Framework Development](https://github.com/taiwen/pi/wiki/Pi-Framework)
 * Module Development
   * [Module Workflow](https://github.com/taiwen/pi/wiki/Pi-Module-Development-Workflow)
