@@ -1,18 +1,14 @@
-Step 1: Requirements
+Step 1: Features and Requirements
 ----------------
 
-**1: Text && User case**
+**1: Feature description**
+* Output: text and list
 
-* Output:
-    * List
-    * User case
-        * Tool: Microsoft Visio
+**2: Use cases**
+* Output: text and list with diagram (MS Visio)
 
-**2: Flowchart**
-
-* Output：
-    * Flowchart
-        * Tools: Microsoft Visio
+**3: Flowchart**
+* Output: diagram (MS Visio)
 
 Step 2: Design
 ----------------
