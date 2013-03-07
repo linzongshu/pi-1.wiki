@@ -15,17 +15,17 @@
 * [Engine Development](https://github.com/taiwen/pi/wiki/Dev:Engine)
 * Module Development
   * [Module Workflow](https://github.com/taiwen/pi/wiki/Dev:Module-Workflow)
-  * [Module Structure](https://github.com/taiwen/pi/wiki/Pi-Module-@-Module-Guide)
-  * [Pi APIs](https://github.com/taiwen/pi/wiki/Pi-Module-@-APIs-of-Pi-Class)
-  * [Authentication](https://github.com/taiwen/pi/wiki/Pi-Module-@-Authentication-Management-Guide)
-  * [Custom setup](https://github.com/taiwen/pi/wiki/Pi-Module-@-Custom-Installing,-Updating-and-Uninstalling-Guide)
-  * [Route](https://github.com/taiwen/pi/wiki/Pi-Module-@-Custom-Route-Guide)
-  * [i18n](https://github.com/taiwen/pi/wiki/Pi-Module-@-I18n-Guide)
-  * [Configuration](https://github.com/taiwen/pi/wiki/Pi-Module-@-Module-Configuration-Files)
-  * [Pagination](https://github.com/taiwen/pi/wiki/Pi-Module-@-Paginator-Guide)
+  * [Module Structure](https://github.com/taiwen/pi/wiki/Dev:Module-Structure)
+  * [Kernel APIs](https://github.com/taiwen/pi/wiki/Dev:Kernel-APIs)
+  * [Configuration](https://github.com/taiwen/pi/wiki/Dev:Configuration-Setup)
+  * [Authorization](https://github.com/taiwen/pi/wiki/Dev:Authorization-Implementation)
+  * [Custom setup](https://github.com/taiwen/pi/wiki/Dev:Custom-Installation)
+  * [Route](https://github.com/taiwen/pi/wiki/Dev:Route-Implementation)
+  * [I18n](https://github.com/taiwen/pi/wiki/Dev:I18n)
+  * [Pagination](https://github.com/taiwen/pi/wiki/Dev:Pagination-Implementation)
 * Theme Design
-  * [Theme Guide](https://github.com/taiwen/pi/wiki/Pi-Theme-@-Theme-Guide)
-  * [Theme Helpers](https://github.com/taiwen/pi/wiki/Pi-Theme-@-Theme-Guide)
+  * [Theme Structure](https://github.com/taiwen/pi/wiki/Dev:Theme-Structure)
+  * [Theme Helpers](https://github.com/taiwen/pi/wiki/Dev:Theme-Helpers)
 
 # Tutorials
 * [Training Checklist](https://github.com/taiwen/pi/wiki/Pi-Training)
