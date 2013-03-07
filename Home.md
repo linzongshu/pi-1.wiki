@@ -27,6 +27,8 @@
   * [Route](https://github.com/taiwen/pi/wiki/Dev:Module-Route)
   * [I18n](https://github.com/taiwen/pi/wiki/Dev:Module-I18n)
   * [Pagination](https://github.com/taiwen/pi/wiki/Dev:Module-Pagination)
+  * [Session](https://github.com/taiwen/pi/wiki/Dev:Module-Session)
+  * [Parameters](https://github.com/taiwen/pi/wiki/Dev:Module-Parameters)
 * Theme Design
   * [Theme Structure](https://github.com/taiwen/pi/wiki/Dev:Theme-Structure)
   * [Theme Helpers](https://github.com/taiwen/pi/wiki/Dev:Theme-Helpers)
