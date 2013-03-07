@@ -1,7 +1,3 @@
-## As marco suggested, let's make the Pi Day!
-
-
-* [Tips](https://github.com/taiwen/pi/wiki/Tips)
 
 # Introduction
 * [Readme](https://github.com/taiwen/pi/wiki/Pi-Readme)
@@ -23,3 +19,9 @@
 * [Module development](https://github.com/taiwen/pi/wiki/Pi-Module)
 * [Theme design](https://github.com/taiwen/pi/wiki/Pi-Theme)
 * [Open documents](https://github.com/taiwen/pi/wiki/Pi-Docs)
+
+
+
+
+
+* [Tips](https://github.com/taiwen/pi/wiki/Tips)
