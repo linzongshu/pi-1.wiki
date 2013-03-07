@@ -14,7 +14,7 @@
 * [Best Practice](https://github.com/taiwen/pi/wiki/Dev:Best-Practice)
 * [Engine Development](https://github.com/taiwen/pi/wiki/Dev:Engine)
 * Module Development
-  * [Module Workflow](https://github.com/taiwen/pi/wiki/Pi-Module-Development-Workflow)
+  * [Module Workflow](https://github.com/taiwen/pi/wiki/Dev:Module-Workflow)
   * [Module Structure](https://github.com/taiwen/pi/wiki/Pi-Module-@-Module-Guide)
   * [Pi APIs](https://github.com/taiwen/pi/wiki/Pi-Module-@-APIs-of-Pi-Class)
   * [Authentication](https://github.com/taiwen/pi/wiki/Pi-Module-@-Authentication-Management-Guide)
