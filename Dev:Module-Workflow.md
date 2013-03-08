@@ -10,15 +10,15 @@ Step 1: Features and Requirements
 * Output: text and list with diagram (MS Visio)
 
 **3: Flowchart**
+* Business
+* System
 * Output: diagram (MS Visio)
 
 Step 2: Design
 ----------------
-**1: Program logical flowchart**
+**1: Detailed flowchart**
 
-* Output
-    * Flowchart
-        * Tool: Microsoft Visio
+* Output: diagram (MS Visio)
 
 **2: Meta design**
 
