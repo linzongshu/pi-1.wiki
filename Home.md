@@ -1,8 +1,8 @@
 ***
 
 # Introduction
-* [Readme](https://github.com/taiwen/pi/wiki/Pi-Readme)
-* [First public release](https://github.com/taiwen/pi/wiki/Pi-Release)
+* [Readme](https://github.com/taiwen/pi/blob/master/doc/readme.txt)
+* [First Release](https://github.com/taiwen/pi/wiki/Pi-Release)
 
 # User Guide
   * Setup
