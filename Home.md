@@ -49,8 +49,14 @@
 
 # Projects
 * Module list
-  * [User system](https://github.com/taiwen/pi/wiki/Module:User)
-  * [Tag module](https://github.com/taiwen/pi/wiki/Module:Tag)
+  * [System](https://github.com/taiwen/pi/wiki/Module:system)
+  * [Demo](https://github.com/taiwen/pi/wiki/Module:demo)
+  * [Page](https://github.com/taiwen/pi/wiki/Module:page)
+  * [_OAuth_](https://github.com/taiwen/pi/wiki/Module:oauth)
+  * [Tag](https://github.com/taiwen/pi/wiki/Module:tag)
+  * [_User_](https://github.com/taiwen/pi/wiki/Module:user)
+  * [Widget](https://github.com/taiwen/pi/wiki/Module:widget)
+
 
 
 
