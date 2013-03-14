@@ -44,9 +44,9 @@
 * [Translation Skeleton](https://github.com/taiwen/pi/blob/master/doc/readme-i18n.txt)
 
 # Tutorials
-* [Training Checklist](https://github.com/taiwen/pi/wiki/Tutorail.Training-Checklist)
-* [Course Schedule](https://github.com/taiwen/pi/wiki/Tutorail.Course-Schedule)
-* [Introduction and Setup](https://github.com/taiwen/pi/wiki/Tutorial:Introduction-And-Installation)
+* [Training Checklist](https://github.com/taiwen/pi/wiki/Tutorial.Training-Checklist)
+* [Course Schedule](https://github.com/taiwen/pi/wiki/Tutorial.Course-Schedule)
+* [Introduction and Setup](https://github.com/taiwen/pi/wiki/Tutorial.Introduction-And-Installation)
 
 # Projects
 * Module list
