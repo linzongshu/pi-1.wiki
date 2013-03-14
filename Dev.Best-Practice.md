@@ -9,4 +9,4 @@
 
 * Semantic Versioning Specification http://semver.org/
 
-* Module Development Workflow https://github.com/taiwen/pi/wiki/Pi-Module-Development-Workflow
+* Module Development Workflow https://github.com/taiwen/pi/wiki/Dev.Module-Workflow
