@@ -9,5 +9,5 @@
   * PiEnable.org
 
 * VI
-  * [Logo](https://github.com/taiwen/pi/blob/master/www/static/image/logo.png)
+  * [Logo](https://github.com/pi-engine/pi/blob/master/www/static/image/logo.png)
   * Mascot

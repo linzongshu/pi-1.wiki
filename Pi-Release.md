@@ -1,9 +1,9 @@
 Release checklist.
 
 ##  Pi 1.0
-* [Pi VI](https://github.com/taiwen/pi/wiki/Pi-VI)
-* [Release notes](https://github.com/taiwen/pi/blob/master/doc/releasenotes.txt)
-* [Changelog](https://github.com/taiwen/pi/blob/master/doc/changelog.txt)
+* [Pi VI](https://github.com/pi-engine/pi/wiki/Pi-VI)
+* [Release notes](https://github.com/pi-engine/pi/blob/master/doc/releasenotes.txt)
+* [Changelog](https://github.com/pi-engine/pi/blob/master/doc/changelog.txt)
 * Primary modules
   * system
   * user
@@ -33,8 +33,8 @@ Release checklist.
         * Module configuration and Module APIs for other modules
         * Module Localization
         * Authentication Management
-  
-  
+
+
 ## Pi 1.1
 * Modules
   * article

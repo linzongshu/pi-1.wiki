@@ -25,7 +25,7 @@ Introduction
 A Pi system is made up of plenty of modules. A module is a re-usable piece of functionality that can be used to construct a more complex application. Modules in Pi also adopt MVC structure which contains controllers and templates, therefore, programmers of front end and back end can focus on their own tasks, respectively. In Pi, modules should be installed first if you want to take it into use, because of its two important features: module combination and multiple instances.
 
 **Module combination**
-  
+
 As we know, a Web application can be divided into several parts with special function. Take a news Web site for example, it could be resolved into user management, news article management and user comments management, etc. These parts has complete function and can be re-used in other application. Hence we can take them as modules, in other word, we can find that a news Web site is consist of several modules such as user module, article module and user comment module. This feature is very important for application development, it will help reducing the develop cycle and improving efficiency.
 
 **Multiple instances**
@@ -37,7 +37,7 @@ Main components of module
 ----------------------------
 
 Pi module use several components to deal with a page's information, such as `controller`, `action` and `section`.
-  
+
 **Controller**
 
 Controller is the C in MVC, it is responsible for making sense of the request and producing the appropriate output. Pi will determine which controller to use for a request after routing.
@@ -47,11 +47,11 @@ Controller is the C in MVC, it is responsible for making sense of the request an
 Action is along with controller, it is a actual method in controller class.
 
 **Section**
- 
+
 Pi defines a section which have four parts of different usages. The four parts in section is `front`, `admin`, `feed` and `block`.
 
   * **Front**
-   
+
   The front part is used to display pages of front end.
 
   * **Admin**
@@ -82,7 +82,7 @@ A module folder is a independent package and is kept in `usr/module` folder. Tak
 	        sql
 	        src
 	            Controller
-	                Front                       
+	                Front
                         Admin
 	            Form
 	        template
@@ -90,7 +90,7 @@ A module folder is a independent package and is kept in `usr/module` folder. Tak
                     admin
 
 * `asset` - used to store static files such as js, css and image, these files will be used for displaying pages. The asset folder will be publish to the `www` folder when installs, and it will be named `module-{module name}` in `www/asset` folder.
-* `config` - used to store configuration files of the module, there must have a `module.php` in it to represent basic information of module, and which configuration file to use. 
+* `config` - used to store configuration files of the module, there must have a `module.php` in it to represent basic information of module, and which configuration file to use.
 * `sql` - includes sql file that is used to create tables.
 * `src/Controller/Front` - includes controller files of front section.
 * `src/Controller/Admin` - includes controller files of admin section.
@@ -124,10 +124,10 @@ Configuration files allow user to define module navigation, route rules and basi
         ),
         'dependency'    => array(
         ),
-        'maintenance'   => array(      
+        'maintenance'   => array(
             'resource' => array(
                 'database'  => array(
-                    'sqlfile'   => 'sql/mysql.sql',         
+                    'sqlfile'   => 'sql/mysql.sql',
                     'schema'    => array(
                         'test'          => 'table',
                         'page'          => 'table',
@@ -150,9 +150,9 @@ Configuration files allow user to define module navigation, route rules and basi
         )
     );
 
-This array includes three parts: basic module information, author information and configuration file needed. 
+This array includes three parts: basic module information, author information and configuration file needed.
 
-Basic module information is described by `meta` array, fields of `title`, `version` and `license` are required, and fields of `description`, `logo`, `readme` and `demo` are optional. 
+Basic module information is described by `meta` array, fields of `title`, `version` and `license` are required, and fields of `description`, `logo`, `readme` and `demo` are optional.
 
 Author information is described by `author` array which includes fields of `name`, `email`, `website` and `credits`. Among these fields, `name` field is required, and the others are optional.
 
@@ -185,9 +185,9 @@ Here is an example of controller file:
     use Pi;
 
     class IndexController extends ActionController
-    {    
+    {
         public function indexAction()
-        {	
+        {
             // Assign multiple params
             $data = array(
                 'data'      => 'Pi-Zend',
@@ -214,7 +214,7 @@ Here is an example of controller file:
         ...
     }
 
-  **Note:** we recommend you to create a `IndexController` and a `IndexAction` when create module, because there will route to `index` action of `index` controller if you do not set controller and action in your URL. 
+  **Note:** we recommend you to create a `IndexController` and a `IndexAction` when create module, because there will route to `index` action of `index` controller if you do not set controller and action in your URL.
 
 Module template
 ---------------------
@@ -241,7 +241,7 @@ You may find that there is a variable named `$title` in this code without define
 
 Module forms
 -----------------
-https://github.com/taiwen/pi/wiki/Dev:Module-Form
+https://github.com/pi-engine/pi/wiki/Dev:Module-Form
 
 Module blocks
 ------------------
@@ -280,7 +280,7 @@ Then you should add `block` field to `resource` array in `module.php`:
 
 It also allows users to add configuration data for configure blocks, this configuration data will be stored in application's database when module installs, users can change the configuration data if need. To allow users to configure blocks, the only thing you need to do is add a `config` field in block array:
 
-  
+
     'block-a'   => array(
         ...
         'config'        => array(
@@ -361,7 +361,7 @@ Variables here are stored in $block array, this array is provided by system, you
 
 The blocks' displaying codes are generally implement in phtml file of theme folder, Pi's helper `widget()` is used to realize it.
 
-  
+
     <div style="float: right;">
         <?php echo $this->widget('login-details', array('cache_ttl' => 9999)); ?>
     </div>
@@ -369,7 +369,7 @@ The blocks' displaying codes are generally implement in phtml file of theme fold
     <div style="float: left;">
         <?php echo $this->widget('login-login', array('cache_ttl' => 9999)); ?>
     </div>
- 
+
 
 Module database
 -------------------
@@ -398,7 +398,7 @@ Controller plugin
 ACL is the abbreviation of Access Control List, it defines several roles and give them different authority to access resources. Pi also adopts this method to manage users. The `acl` plugin is used to fetch access controller list of current module.
 
 This plugin takes no parameter, and it should be used in `{Controller name}Controller.php` file like this:
-  
+
     $this->acl();
 
 The return value is a `Pi\Acl\Acl` instance contain list information.
@@ -413,7 +413,7 @@ This plugin takes only one parameter, and it indicates the name of the configura
 
 **params**
 
-The `params` plugin helps you to get current module, controller and action information or parameters post by GET method. 
+The `params` plugin helps you to get current module, controller and action information or parameters post by GET method.
 This plugin takes two parameters, the first parameter is a string describes the information want to fetch, it can be `module`, `controller`, `action` or parameter name, and the second parameter is optional, it will be set as return value if there is no value searched according to first parameter.
 
 For example, if you adding following code in module `login`, controller `index` and action `index` such as:
@@ -444,23 +444,23 @@ If you post parameters by POST method, you can use `fromPost()` method:
 
 **redirect**
 
-The `redirect` plugin is used to generate a URL base on a route. This plugin do not use independently, you should call a `toRoute()` method in it to help to generate the URL. The `toRoute()` method takes three parameters which is route name, params and options. 
+The `redirect` plugin is used to generate a URL base on a route. This plugin do not use independently, you should call a `toRoute()` method in it to help to generate the URL. The `toRoute()` method takes three parameters which is route name, params and options.
 
 Route name describes how to generate a URL, its default value is `default`, params is an array contains module, controller and action information, if the `module` and `controller` field are set to null, it will use current module and controller. `Options` parameter is used in URL generation, it can be ignored.
-  
+
     $this->redirect()->toRoute('', array(
         'module'     => 'login',
-        'controller' => 'index', 
+        'controller' => 'index',
         'action'     => 'index',
     ));
- 
+
 **url**
 
-Pi adopts a Module-Controller-Action model, you should set module name, controller name and action name in url to route to right page. The `url` plugin provides the function to generate a URL by given parameters. 
+Pi adopts a Module-Controller-Action model, you should set module name, controller name and action name in url to route to right page. The `url` plugin provides the function to generate a URL by given parameters.
 
 The `url` plugin takes four parameters, the first is route name, it allows you to choose your route style, it will set to `default` if you set it to ''; the second parameter is an array which contain module name, controller name and action name, if you do not give the module name, current module will be used; the third parameter is an option parameter for route and the fourth parameter is a Boolean which decided whether to reuse matched parameters.
-  
-    $this->url('', array(   
+
+    $this->url('', array(
         'module'     => 'system',
         'controller' => 'index',
         'action'     => 'index',
@@ -474,22 +474,22 @@ The `url` plugin takes four parameters, the first is route name, it allows you t
     ));
 
 Posting a user-defined parameter by GET method:
-  
+
     $this->url('default', array(
         'controller'  => 'index',
         'action'      => 'index',
         'param'       => 'default',
     ));
-  
+
 **view**
 
 Generally, the `view` plugin do not use independently, it often call `assign()` or `setTemplate()` to assign value to phtml and set a phtml template.
-  
+
 `assign()` -- this function takes two parameters, the first on can be array or string, if it is string, the second
 parameter must be the value assign to it, if it is array, it define the variable and its value for phtml file.
 
     $this->view()->assign('form', $form);
-    $this->view()->assign(array(  
+    $this->view()->assign(array(
         'content'    => 'Hello, world!',
         'form'       => $form,
     ));
@@ -530,7 +530,7 @@ The second method is more commonly, it request the whole template data, so you s
     }
 
     // in ajax.phtml template
-    <?php echo $requestData; ?> 
+    <?php echo $requestData; ?>
 
 Module Service API
 --------------------
@@ -542,7 +542,7 @@ We can use this API like this:
     Pi::service('api')->demo('method', $args);
     Pi::service('api')->demo->method($args);
 
-This two line code has the same effect, they will call the `method` method in the `src/Api/Api` class of the `demo` module. The `$args` parameter is the parameter of the `method` method. 
+This two line code has the same effect, they will call the `method` method in the `src/Api/Api` class of the `demo` module. The `$args` parameter is the parameter of the `method` method.
 
 **Note:** the usage list above can only call the method in the `Api` class.
 

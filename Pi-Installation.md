@@ -30,11 +30,11 @@ http://downloads.php.net/pierre/
 ![apache](https://f.cloud.github.com/assets/2087430/225859/f3b9f3ba-8607-11e2-8816-c2e944f072a2.png)
 
    这样，Pi Engine在Windows上所需要的基本环境就搭建完成了。
-	
+
    **2 源码获取**
 
    Pi Engine的源码可以通过svn获取，也可以从github上下载，先介绍下svn获取方式。
-   
+
    *SVN获取方式*
 
    使用SVN获取源码需要先安装SVN相关软件，这里我们使用Subversion软件，下载地址为：
@@ -53,10 +53,10 @@ http://subversion.apache.org/download/#supported-releases
 
    *github上获取源码*
 
-   而github上下载源码则更简单了，登陆`https://github.com/taiwen/pi/`，然后点击页面的zip按钮，下载完后将文件解压，然后放在WAMP的安装目录的www文件夹下即可。
+   而github上下载源码则更简单了，登陆`https://github.com/pi-engine/pi/`，然后点击页面的zip按钮，下载完后将文件解压，然后放在WAMP的安装目录的www文件夹下即可。
 
    至此，运行环境和源码都已经准备好了，接下来就是安装Pi Engine了。
-	
+
    **3 安装Pi**
 
    到现在就应该可能安装Pi了，不过先别着急，我们还需要先配置好数据库，以便系统将默认数据表及数据写入数据库。
