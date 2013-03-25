@@ -1,3 +1,7 @@
+
+To join the team, please contact: infomax#gmail.com
+
+
 Team structure
 --------------
 
@@ -33,13 +37,13 @@ Team structure
 + [Zhang Jing](https://github.com/zhangjing1117)
 
 **[Wen.org.cn Team](http://wen.org.cn)**
-+ [Liot](https://github.com/liot) liot@wen.org.cn
++ [Liot](https://github.com/liot) liot#wen.org.cn
 
 
 Twitter
 -------
 
-Keep up to date on announcements and more by following Pi Engine on Twitter, [@XoopsProject](http://twitter.com/XoopsProject).
+Keep up to date on announcements and more by following Pi Engine on Twitter: [@XoopsProject](http://twitter.com/XoopsProject).
 
 
 
