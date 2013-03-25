@@ -1,8 +1,8 @@
 ***
 
 # Introduction
-* [Readme](https://github.com/pi-engine/pi/blob/master/doc/readme.txt)
-* [First Release](https://github.com/pi-engine/pi/wiki/Pi-Release)
+* [Pi Project](https://github.com/pi-engine/pi/blob/master/README.md)
+* [Pi Team](https://github.com/pi-engine/pi/wiki/Pi-Team)
 
 # User Guide
   * Setup
