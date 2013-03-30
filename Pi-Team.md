@@ -1,4 +1,3 @@
-
 To join the team, please contact: infomax#gmail.com
 
 
@@ -29,6 +28,7 @@ Team structure
 + [Liao Wei](https://github.com/sexnothing)
 + [Simon Zhang](https://github.com/zhangsimon)
 + [Danyi Feng](https://github.com/d4ny1)
++ [Xu Xiaoyun](https://github.com/loidco)
 
 **[Longquan Monastery Team](http://weibo.com/lqsit)**
 + [Master Xianxin](https://github.com/htouch)
