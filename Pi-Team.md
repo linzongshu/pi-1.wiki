@@ -6,8 +6,9 @@ To join the team, please contact: infomax#gmail.com
 Team structure
 --------------
 
-**[Taiwen Jiang (D.J.)](http://github.com/taiwen)**
-+ Open Source MVP by Packt Publishing: 2009 
+**[Taiwen Jiang (D.J.)](http://github.com/taiwen)** 
++ **Architect and Development**
++ Open Source MVP by Packt Publishing for Xoops: 2009 
 + First Grand Prize in East Asia OSS Contest for Xoops Engine: 2010
 + XOOPS: Project Lead and Dev Lead (2007 - 2011), Council member (2009 - 2011), core developer (2005 - 2011), Xoops China Founder (2004 - 2012)
 + XOOPS account: phppp
@@ -16,36 +17,52 @@ Team structure
 + http://weibo.com/nope
 + https://www.facebook.com/xoops
 
-**[Hossein Azizabadi](http://github.com/voltan)**
+**[Hossein Azizabadi](http://github.com/voltan)** 
++ **Module/Product/Test**
 + XOOPS: project member; Xoops Persian Leader
 + XOOPS account: voltan
 
-**[marco](http://github.com/MarcoXoops)**
+**[marco](http://github.com/MarcoXoops)** 
++ **QA/Feature**
 + XOOPS: QA Leader, project member; Xoops France manager
 + XOOPS account: marco_fr
 
-**[kris](http://github.com/krisxoofoo)**
+**[kris](http://github.com/krisxoofoo)** 
++ **Project**
 + XOOPS: Council member, project member; Xoops France Leader
 + XOOPS account: kris
 
-**[Lin Zongshu](http://github.com/linzongshu)**
+**[Lin Zongshu](http://github.com/linzongshu)** 
++ **Doc/Module/Release/Training**
 
 **[EEFOCUS Team](http://www.eefocus.com)**
-+ [Dong Lijun](https://github.com/donglijun)
-+ [Liu Chuang](https://github.com/liuchuangww)
-+ [Liao Wei](https://github.com/sexnothing)
-+ [Simon Zhang](https://github.com/zhangsimon)
-+ [Danyi Feng](https://github.com/d4ny1)
-+ [Xu Xiaoyun](https://github.com/loidco)
++ [Dong Lijun](https://github.com/donglijun) 
+  + **Development**
++ [Liu Chuang](https://github.com/liuchuangww) 
+  + **Module**
++ [Liao Wei](https://github.com/sexnothing) 
+  + **Front-end**
++ [Simon Zhang](https://github.com/zhangsimon) 
+  + **UE/Product**
++ [Danyi Feng](https://github.com/d4ny1) 
+  + **Product/UE**
++ [Xu Xiaoyun](https://github.com/loidco) 
+  + **UI**
 
 **[Longquan Monastery Team](http://weibo.com/lqsit)**
-+ [Master Xianxin](https://github.com/htouch)
-+ [Xiandu](https://github.com/gwisdomroof)
-+ [Liu Lin](https://github.com/9sheng)
-+ [Zhang Jing](https://github.com/zhangjing1117)
++ [Master Xianxin](https://github.com/htouch) 
+  + **Project**
++ [Xiandu](https://github.com/gwisdomroof) 
+  + **Module/Test/Training/Doc**
++ [Liu Lin](https://github.com/9sheng) 
+  + **Module/Test/Doc**
++ [Zhang Jing](https://github.com/zhangjing1117) 
+  + **Project**
 
 **[Wen.org.cn Team](http://wen.org.cn)**
-+ [Liot](https://github.com/liot) liot#wen.org.cn
++ [Liot](https://github.com/liot)  
+  + **Doc**
+  + liot#wen.org.cn
 
 
 Twitter
