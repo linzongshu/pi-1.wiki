@@ -1,3 +1,5 @@
+**Pi Project is open and welcome all Xoopsers and open source contributors.**
+
 To join the team, please contact: infomax#gmail.com
 
 
@@ -5,6 +7,9 @@ Team structure
 --------------
 
 **[Taiwen Jiang (D.J.)](http://github.com/taiwen)**
++ Open Source MVP by Packt Publishing: 2009 
++ First Grand Prize in East Asia OSS Contest for Xoops Engine: 2010
++ XOOPS: Project Lead and Dev Lead (2007 - 2011), Council member (2009 - 2011), core developer (2005 - 2011), Xoops China Founder (2004 - 2012)
 + XOOPS account: phppp
 + http://twitter.com/taiwen
 + http://github.com/pi-engine
@@ -12,12 +17,15 @@ Team structure
 + https://www.facebook.com/xoops
 
 **[Hossein Azizabadi](http://github.com/voltan)**
++ XOOPS: project member; Xoops Persian Leader
 + XOOPS account: voltan
 
 **[marco](http://github.com/MarcoXoops)**
++ XOOPS: QA Leader, project member; Xoops France manager
 + XOOPS account: marco_fr
 
 **[kris](http://github.com/krisxoofoo)**
++ XOOPS: Council member, project member; Xoops France Leader
 + XOOPS account: kris
 
 **[Lin Zongshu](http://github.com/linzongshu)**
