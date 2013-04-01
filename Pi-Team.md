@@ -106,9 +106,3 @@ Third-party libraries utilized in this framework:
 2. JavaScript - [jQuery](https://github.com/jquery/jquery)
 3. CSS/JS - [Bootstrap](https://github.com/twitter/bootstrap)/[Backbone](https://github.com/documentcloud/backbone)
 
-
-
-Acknowledgements
-----------------
-
-The Pi Team would like to thank Mr. Su Gongyu from EEFOCUS.com and Master Xianxin from Longquan Monastery for their ultimate support. The Wen.org.cn Team has been a great support since early days of Xoops Project and continues to be a part of the Pi Team.
