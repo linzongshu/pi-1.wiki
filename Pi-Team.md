@@ -14,7 +14,6 @@ Team structure
 + XOOPS account: phppp
 + http://twitter.com/taiwen
 + http://github.com/pi-engine
-+ http://weibo.com/nope
 + https://www.facebook.com/xoops
 
 **[Hossein Azizabadi](http://github.com/voltan)** 
@@ -83,8 +82,7 @@ Read more detailed announcements, discussions, and more on [Xoops/Pi Engine Dev 
 Bug/feature Tracker
 -------------------
 
-To report a bug or request a feature, please create an issue here on GitHub [Pi Issues](https://github.com/pi-engine/pi/issues) that conforms with [necolas's guidelines](https://github.com/necolas/issue-guidelines).
-
+To report a bug or request a feature, please create an issue here on GitHub [Pi Issue Tracker](https://github.com/pi-engine/pi/issues).
 
 
 
