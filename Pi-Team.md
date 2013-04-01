@@ -1,4 +1,4 @@
-**Pi Project is open and welcome all Xoopsers and open source contributors.**
+**All Xoopsers and open source contributors are welcome.**
 
 To join the team, please contact: infomax#gmail.com
 
@@ -67,7 +67,7 @@ Team structure
 Twitter
 -------
 
-Keep up to date on announcements and more by following Pi Engine on Twitter: [@XoopsProject](http://twitter.com/XoopsProject).
+Keep up to date on announcements and more by following twitter: [@XoopsProject](http://twitter.com/XoopsProject).
 
 
 
