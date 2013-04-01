@@ -34,7 +34,6 @@ Team structure
 **[Lin Zongshu](http://github.com/linzongshu)** 
 + **Doc/Module/Release/Training**
 
-**[EEFOCUS Team](http://www.eefocus.com)**
 + [Dong Lijun](https://github.com/donglijun) 
   + **Development**
 + [Liu Chuang](https://github.com/liuchuangww) 
@@ -48,7 +47,6 @@ Team structure
 + [Xu Xiaoyun](https://github.com/loidco) 
   + **UI**
 
-**[Longquan Monastery Team](http://weibo.com/lqsit)**
 + [Master Xianxin](https://github.com/htouch) 
   + **Project**
 + [Xiandu](https://github.com/gwisdomroof) 
@@ -58,7 +56,6 @@ Team structure
 + [Zhang Jing](https://github.com/zhangjing1117) 
   + **Project**
 
-**[Wen.org.cn Team](http://wen.org.cn)**
 + [Liot](https://github.com/liot)  
   + **Doc**
   + liot#wen.org.cn
