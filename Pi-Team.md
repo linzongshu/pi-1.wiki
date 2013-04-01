@@ -108,13 +108,6 @@ Third-party libraries utilized in this framework:
 
 
 
-Copyright and License
----------------------
-
-The Engine is released under a [New BSD License](https://github.com/pi-engine/pi/blob/master/doc/license.txt).
-
-
-
 Acknowledgements
 ----------------
 
