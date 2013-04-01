@@ -24,12 +24,12 @@ Team structure
 **[marco](http://github.com/MarcoXoops)** 
 + **QA/Feature**
 + XOOPS: QA Leader, project member; Xoops France manager
-+ XOOPS account: marco_fr
++ XOOPS account: marco
 
 **[kris](http://github.com/krisxoofoo)** 
 + **Project**
 + XOOPS: Council member, project member; Xoops France Leader
-+ XOOPS account: kris
++ XOOPS account: kris_fr
 
 **[Lin Zongshu](http://github.com/linzongshu)** 
 + **Doc/Module/Release/Training**
