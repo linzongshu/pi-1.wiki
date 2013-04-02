@@ -17,7 +17,7 @@
   * [Coding Standards](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standards)
   * [Code Review](https://github.com/pi-engine/pi/wiki/Dev.Code-Review)
   * [Pi Security](https://github.com/pi-engine/pi/wiki/Dev.Security)
-* [Engine Development](https://github.com/pi-engine/pi/wiki/Dev.Engine)
+* Engine Development
   * [Role Oriented Architecture (PPT)](https://github.com/pi-engine/pi/blob/master/doc/RoleOrientedAchitecture-20121201.pdf)
   * [Backoffice Readme](https://github.com/pi-engine/pi/blob/master/doc/readme-backoffice.txt)
 * Module Development
