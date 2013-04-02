@@ -6,7 +6,16 @@
   * JavaScript - Google JavaScript Style Guide http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml
   * All code must be strictly compliant to its corresponding standards, no warning/notice messages allowed
 
-* Semantic Versioning Specification http://semver.org/
+
+
+* Semantic Versioning Specification 
+  * For transparency and insight into our release cycle, and striving to maintain backward compatibility, Xoops/Pi Engine will be maintained under the [Semantic Versioning guidelines](http://semver.org/) as much as possible.
+  * Releases will be numbered in the following format:
+      `<major>.<minor>.<patch>`
+    And constructed with the following guidelines:
+     * Breaking backward compatibility bumps the major (and resets the minor and patch)
+     * New additions without breaking backward compatibility bumps the minor (and resets the patch)
+     * Bug fixes and misc changes bumps the patch
 
 
 
