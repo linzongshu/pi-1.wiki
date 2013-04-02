@@ -13,7 +13,7 @@
     * [Nginx Virtual Host](https://github.com/pi-engine/pi/blob/master/doc/nginx-site.conf)
 
 # Developer Guide
-* [Best Practice](https://github.com/pi-engine/pi/wiki/Dev.Best-Practice)
+* [Best Practice: Coding standards and versioning](https://github.com/pi-engine/pi/wiki/Dev.Best-Practice)
 * [Engine Development](https://github.com/pi-engine/pi/wiki/Dev.Engine)
   * [Role Oriented Architecture (PPT)](https://github.com/pi-engine/pi/blob/master/doc/RoleOrientedAchitecture-20121201.pdf)
   * [Backoffice Readme](https://github.com/pi-engine/pi/blob/master/doc/readme-backoffice.txt)
