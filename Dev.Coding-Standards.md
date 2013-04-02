@@ -8,5 +8,3 @@
 
 
 * Semantic Versioning Specification http://semver.org/
-
-* Module Development Workflow https://github.com/pi-engine/pi/wiki/Dev.Module-Workflow
