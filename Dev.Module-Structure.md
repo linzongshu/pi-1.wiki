@@ -72,22 +72,22 @@ Module folders structure
 A module folder is a independent package and is kept in `usr/module` folder. Take the `demo` module in Pi for example, its folders are list as follows:
 
     usr
-        module
-	    demo
-	        asset
-	            image
-                    js
-                    css
-	        config
-	        sql
-	        src
-	            Controller
-	                Front
-                        Admin
-	            Form
-	        template
-                    front
-                    admin
+     |-module
+        |-demo
+           |-asset
+           |  |-image
+           |  |-js
+           |  |-css
+           |-config
+           |-sql
+           |-src
+           |  |-Controller
+           |  |  |-Front
+           |  |  |-Admin
+           |  |-Form
+           |-template
+              |-front
+              |-admin
 
 * `asset` - used to store static files such as js, css and image, these files will be used for displaying pages. The asset folder will be publish to the `www` folder when installs, and it will be named `module-{module name}` in `www/asset` folder.
 * `config` - used to store configuration files of the module, there must have a `module.php` in it to represent basic information of module, and which configuration file to use.
