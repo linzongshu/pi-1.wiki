@@ -1,4 +1,8 @@
-**All Xoopsers and open source contributors are welcome.**
+Pi Engine is started as the next generation of Xoops and developed as a successor of Xoops. 
+
+Pi Team is highly inspired by the Xoops led by onokazu (Ono Kazumi), skalpa and phppp (Taiwen Jiang, or D.J.) since 2001 and will continue to support and promote Xoops.
+
+All Xoopsers and open source contributors are welcome.
 
 To join the team, please contact: infomax#gmail.com
 
@@ -21,12 +25,12 @@ Team structure
 + XOOPS: project member; Xoops Persian Leader
 + XOOPS account: voltan
 
-**[marco](http://github.com/MarcoXoops)** 
+**[Marc Desrousseaux](http://github.com/MarcoXoops)** 
 + **QA/Feature**
 + XOOPS: QA Leader, project member; Xoops France manager
 + XOOPS account: marco
 
-**[kris](http://github.com/krisxoofoo)** 
+**[Kris](http://github.com/krisxoofoo)** 
 + **Project**
 + XOOPS: Council member, project member; Xoops France Leader
 + XOOPS account: kris_fr
@@ -87,5 +91,4 @@ Development Practice
 --------------------
 
 Beyond production and application, the Engine also strives to be strictly standard compliant, check out [Pi Coding Standars](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standards).
-
 
