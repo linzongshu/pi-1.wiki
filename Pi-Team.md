@@ -1,6 +1,6 @@
 Pi Engine is started as the next generation of Xoops and developed as a successor of Xoops. 
 
-Pi Team is highly inspired by the Xoops led by onokazu (Ono Kazumi), skalpa and phppp (Taiwen Jiang, or D.J.) since 2001 and will continue to support and promote Xoops.
+Pi Team is highly inspired by the Xoops led by onokazu (Ono Kazumi), skalpa and phppp (Taiwen Jiang, or D.J.) successively since 2001 and will continue to support and promote Xoops.
 
 All Xoopsers and open source contributors are welcome.
 
