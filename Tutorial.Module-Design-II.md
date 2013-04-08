@@ -103,9 +103,9 @@ _路径：module/member/template/front/login-login.phtml_
     <h2><?php echo $title ?></h2>
     <input name='username' type='text' value='' />
 
-在上面的例子中，我们用PHP和HTML标签混写了模板文件，第一行通过echo语句将$title变量的值输出并包含在<h2></h2>标签里，它相当于：
+在上面的例子中，我们用PHP和HTML标签混写了模板文件，第一行通过echo语句将$title变量的值输出并包含在`<h2></h2>`标签里，它相当于：
 
-<h2>Please enter</h2>
+    <h2>Please enter</h2>
 
 第二行用纯HTML标签输出一个text表单。当然Pi Engine提供了通过PHP生成表单的方法，在下一章里将会介绍到。在浏览器请求localhost/course/www/member/login/login就可以看到如下页面：
 
