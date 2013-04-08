@@ -5,9 +5,9 @@
 
     member
     |- src
-    |- Controller
-        |- Front
-            |- IndexController.php
+       |- Controller
+          |- Front
+             |- IndexController.php
 
 需要注意的是，controller的命名规则是有严格要求的，这样可以使框架能够根据解析的参数找到相应的控制器类，其命名规则为{Controller name}Controller，如IndexController，index为控制器名，并且首字母要大写，后面固定跟Controller。在IndexController.php里添加如下代码：
 
@@ -91,8 +91,8 @@ _路径：module/member/src/Controller/Front/LoginController.php_
 
     member
     |- template
-    |- front
-        |- login-login.phtml
+       |- front
+          |- login-login.phtml
 
 并向login-login.phtml里添加如下代码：
 
