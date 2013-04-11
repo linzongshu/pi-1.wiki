@@ -448,7 +448,7 @@ _路径：usr/module/member/template/front/profile-edit.phtml_
 
 _图4-6 更新成功页_
 
-5. Model类的扩展
+5. Model类的派生
 -------------------
 
 前面我们已经介绍过了，Model类可以根据情况进行扩展，模块的Model就是在src目录下创建Model目录，并添加与表的名字一致的类，对于表名里带有'_'，则需要建立多级目录。如pi_member_account只需要创建Account类，而对于pi_member_account_user需要先创建Account子目录，并在Account目录里创建User类。而这个类需要继承自Pi\Application\Model\Model类。
