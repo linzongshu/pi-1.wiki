@@ -49,7 +49,10 @@
 # Tutorials
 * [Training Checklist](https://github.com/pi-engine/pi/wiki/Tutorial.Training-Checklist)
 * [Course Schedule](https://github.com/pi-engine/pi/wiki/Tutorial.Course-Schedule)
-* [Introduction and Setup](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation)
+* [Introduction and Setup](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I)
+* [Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I)
+* [Form Generation and Validation](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I)
+* [Database Operation](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I)
 
 # Projects
 * Module list
