@@ -194,3 +194,5 @@ _图4-2 关联account表的实例_
     $model->delete(array('username' => 'admin'));
 
 这里的第一种方法是先得到所有记录的数组对象，然后调用delete()方法把这些数据全部删除；第二种方法是直接在delete方法的参数里指定查询条件。
+
+### [Database Operation II](Tutorial.Database Operation II)
