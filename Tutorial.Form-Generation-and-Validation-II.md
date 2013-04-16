@@ -300,3 +300,5 @@ _路径：usr/module/member/src/Form/Element/CountrySelect.php_
 _图3-6 表单扩展_
 
 开发者可以运用同样的方法来扩展其他表单，实现自定义功能。
+
+[Form Generation and Validation III](Tutorial.Form Generation and Validation III)
