@@ -64,13 +64,3 @@
   * [_User_](https://github.com/pi-engine/pi/wiki/Module.user)
   * [Widget](https://github.com/pi-engine/pi/wiki/Module.widget)
 
-
-
-
-
-
-
-
-***
-
-* [Tips](https://github.com/pi-engine/pi/wiki/Tips)
