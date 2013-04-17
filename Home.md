@@ -54,6 +54,7 @@
 * [Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I)
 * [Form Generation and Validation](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I)
 * [Database Operation](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I)
+* [Theme and Block](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I)
 
 # Projects
 * Module list
