@@ -3,6 +3,7 @@
 # Introduction
 * [Pi Project](https://github.com/pi-engine/pi/blob/master/README.md)
 * [Pi Team](https://github.com/pi-engine/pi/wiki/Pi-Team)
+* [Pi VI](https://github.com/pi-engine/pi/wiki/Pi-VI)
 
 # User Guide
   * Setup
@@ -63,4 +64,3 @@
   * [Tag](https://github.com/pi-engine/pi/wiki/Module.tag)
   * [_User_](https://github.com/pi-engine/pi/wiki/Module.user)
   * [Widget](https://github.com/pi-engine/pi/wiki/Module.widget)
-
