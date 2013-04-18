@@ -50,12 +50,13 @@
 # Tutorials
 * [Training Checklist](https://github.com/pi-engine/pi/wiki/Tutorial.Training-Checklist)
 * [Course Schedule](https://github.com/pi-engine/pi/wiki/Tutorial.Course-Schedule)
-* [Introduction and Setup](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I)
-* [Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I)
-* [Form Generation and Validation](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I)
-* [Database Operation](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I)
-* [Theme and Block](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I)
-* [Navigation and Custom Navigation](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation)
+* Courses
+  * [Course 1: Introduction and Setup](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I)
+  * [Course 2: Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I)
+  * [Course 3: Form Generation and Validation](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I)
+  * [Course 4: Database Operation](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I)
+  * [Course 5: Theme and Block](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I)
+  * [Course 6: Navigation and Custom Navigation](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation)
 
 # Projects
 * Module list
