@@ -55,6 +55,7 @@
 * [Form Generation and Validation](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I)
 * [Database Operation](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I)
 * [Theme and Block](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I)
+* [Navigation and Custom Navigation](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation)
 
 # Projects
 * Module list
