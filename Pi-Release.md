@@ -12,18 +12,18 @@ Release checklist.
   * tag
 * Documents
     * Pure documents
-        * Module Guide [document](Pi Module @ Module Guide)
-        * Theme Guide [document](Pi Theme @ Theme Guide)
-        * Theme Helpers [document](Pi Theme @ Helpers for Theme)
-        * Authentication Guide [document](Pi Module @ Authentication Management Guide)
-        * Custom Router Guide [document](Pi Module @ Custom Route Guide)
-        * I18n Guide [document](Pi Module @ I18n Guide)
-        * Paginator Guide [document](Pi Module @ Paginator Guide)
-        * Custom Installing, Updating and Uninstalling Guide [document](Pi Module @ Custom Installing, Updating and Uninstalling Guide)
-        * Module Configuration Guide [document](Pi Module @ Module Configuration Files)
-        * Pi APIs of Pi Class [document](Pi Module @ APIs of Pi Class)
+        * Module Guide [document](https://github.com/pi-engine/pi/wiki/Dev.Module-Structure)
+        * Theme Guide [document](https://github.com/pi-engine/pi/wiki/Dev.Theme-Structure)
+        * Theme Helpers [document](https://github.com/pi-engine/pi/wiki/Dev.Theme-Helpers)
+        * Authentication Guide [document](https://github.com/pi-engine/pi/wiki/Dev.Module-Authorization)
+        * Custom Router Guide [document](https://github.com/pi-engine/pi/wiki/Dev.Module-Route)
+        * I18n Guide [document](https://github.com/pi-engine/pi/wiki/Dev.Module-I18n)
+        * Paginator Guide [document](https://github.com/pi-engine/pi/wiki/Dev.Module-Pagination)
+        * Custom Installing Guide [document](https://github.com/pi-engine/pi/wiki/Dev.Module-Installation)
+        * Module Configuration Guide [document](https://github.com/pi-engine/pi/wiki/Dev.Module-Configuration)
+        * Pi APIs of Pi Class [document](https://github.com/pi-engine/pi/wiki/Dev.Kernel-APIs)
     * Training Notes
-        * Basic Introduction of Pi and Pi Installing [document](Pi Training Notes @ Pi Introduction and Installing)
+        * Basic Introduction of Pi and Pi Installing [document](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I)
         * Pi Engine Mechanism
         * Getting Start With Pi Module
         * Form Operation
