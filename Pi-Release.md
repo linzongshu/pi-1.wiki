@@ -24,15 +24,14 @@ Release checklist.
         * Pi APIs of Pi Class [document](https://github.com/pi-engine/pi/wiki/Dev.Kernel-APIs)
     * Training Notes
         * Basic Introduction of Pi and Pi Installing [document](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I)
-        * Pi Engine Mechanism
-        * Getting Start With Pi Module
-        * Form Operation
-        * Database Operation
-        * Custom Navigation
-        * Custom Route
+        * Getting Start With Pi Module [document](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I)
+        * Form Operation [document](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I)
+        * Database Operation [document](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I)
+        * Custom Navigation [document](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation)
+        * Custom Route [document](https://github.com/pi-engine/pi/wiki/Tutorial.Custom-Route)
+        * Authentication Management
         * Module configuration and Module APIs for other modules
         * Module Localization
-        * Authentication Management
 
 
 ## Pi 1.1
