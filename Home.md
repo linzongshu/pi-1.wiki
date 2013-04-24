@@ -62,6 +62,7 @@
 # Projects
 * Module list
   * [System](https://github.com/pi-engine/pi/wiki/Module.system)
+  * [__Press__](https://github.com/pi-engine/pi/wiki/Module.press)
   * [Demo](https://github.com/pi-engine/pi/wiki/Module.demo)
   * [Page](https://github.com/pi-engine/pi/wiki/Module.page)
   * [_OAuth_](https://github.com/pi-engine/pi/wiki/Module.oauth)
