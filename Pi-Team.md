@@ -38,6 +38,7 @@ Team structure
 **[Lin Zongshu](http://github.com/linzongshu)** 
 + **Doc/Module/Release/Training**
 
+**Contributors**
 + [Dong Lijun](https://github.com/donglijun) 
   + **Development**
 + [Liu Chuang](https://github.com/liuchuangww) 
