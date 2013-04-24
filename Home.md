@@ -16,6 +16,7 @@
 # Developer Guide
 * Best Practices
   * [Coding Standards](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standards)
+  * [Database Schema](https://github.com/pi-engine/pi/wiki/Dev.Database-Schema)
   * [Code Review](https://github.com/pi-engine/pi/wiki/Dev.Code-Review)
   * [Pi Security](https://github.com/pi-engine/pi/wiki/Dev.Security)
 * Engine Development
