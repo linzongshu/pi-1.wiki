@@ -53,7 +53,6 @@ Team structure
   + **Product/UE**
 + [Xu Xiaoyun](https://github.com/loidco) 
   + **UI**
-
 + [Master Xianxin](https://github.com/htouch) 
   + **Project**
 + [Xiandu](https://github.com/gwisdomroof) 
@@ -62,7 +61,6 @@ Team structure
   + **Module/Test/Doc**
 + [Zhang Jing](https://github.com/zhangjing1117) 
   + **Project**
-
 + [Liot](https://github.com/liot)  
   + **Doc**
   + liot#wen.org.cn
