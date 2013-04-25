@@ -45,6 +45,8 @@ Team structure
   + **Module**
 + [Liao Wei](https://github.com/sexnothing) 
   + **Front-end**
++ [Huang Bingquan](https://github.com/adivspan) 
+  + **Front-end**
 + [Simon Zhang](https://github.com/zhangsimon) 
   + **UE/Product**
 + [Danyi Feng](https://github.com/d4ny1) 
