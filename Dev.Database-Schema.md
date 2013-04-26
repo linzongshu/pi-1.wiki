@@ -12,6 +12,7 @@
 
 **Performance considerations**
 + Always specify NOT NULL if possible
++ Use INT for date/time 
 + Use ENUM over varchar
 + User BIT or tinyint(1) for bool data
 + Specify varchar(n) as 8, 16, 32, 64, 255
