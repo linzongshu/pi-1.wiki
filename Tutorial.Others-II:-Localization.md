@@ -231,3 +231,6 @@ _路径：usr/module/member/locale/en/form.csv_
 ![fig9-9](https://f.cloud.github.com/assets/2087430/433918/8cff3ce8-af01-11e2-9422-e7701e3b1027.png)
 
 _图9-9 表单验证信息翻译结果_
+
+### [Others III Module Updating](https://github.com/pi-engine/pi/wiki/Tutorial.Others-III:-Module-Updating)
+### [Others IV Cache](https://github.com/pi-engine/pi/wiki/Tutorial.Others-IV:-Cache)
