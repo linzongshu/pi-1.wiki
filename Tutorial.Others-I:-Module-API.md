@@ -118,5 +118,5 @@ _图9-2 调用Entity类的getList接口得到的结果_
     $result = Pi::service('api')->member(array('entity', 'getList'));
 
 ### [Others II Localization](https://github.com/pi-engine/pi/wiki/Tutorial.Others-II:-Localization)
-### [Others III Module Updating](Others III: Module Updating)
-### [Others IV Cache](Others IV: Cache)
+### [Others III Module Updating](https://github.com/pi-engine/pi/wiki/Tutorial.Others-III:-Module-Updating)
+### [Others IV Cache](https://github.com/pi-engine/pi/wiki/Tutorial.Others-IV:-Cache)
