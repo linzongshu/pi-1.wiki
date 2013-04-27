@@ -29,9 +29,8 @@ Release checklist.
         * Database Operation [document](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I)
         * Custom Navigation [document](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation)
         * Custom Route [document](https://github.com/pi-engine/pi/wiki/Tutorial.Custom-Route)
-        * Authentication Management
-        * Module configuration and Module APIs for other modules
-        * Module Localization
+        * Authentication Management [document](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-I)
+        * APIs/Localization/Updating/Cache [document](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I:-Module-API)
 
 
 ## Pi 1.1
