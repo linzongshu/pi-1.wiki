@@ -1,4 +1,4 @@
-第一章：Pi系统简介及安装
+[第一章：Pi系统简介及安装](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I)
 * 引言
 * Pi Engine的特点
 * Pi能做什么
@@ -13,7 +13,7 @@
     * www
 * 总体流程概要
 
-第二章：模块设计
+[第二章：模块设计](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I)
 * 引言
     * 模块特点
     * 一些基本概念
@@ -27,7 +27,7 @@
 * AJAX
 * 代码规范
 
-第三章：表单操作
+[第三章：表单操作](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I)
 * 引言
 * 生成一个基本的表单
     * 创建表单文件
@@ -41,7 +41,7 @@
     * 配置Filter
     * 自定义Validator类
 
-第四章：数据库操作
+[第四章：数据库操作](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I)
 * 数据库类的调用机制
 * 配置模块数据库
     * 数据表配置
@@ -55,7 +55,7 @@
 * 一个实例
 * Model类的派生
 
-第五章：主题与区块
+[第五章：主题与区块](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I)
 * 主题
   * 主题包目录结构
   * 创建一个主题
@@ -68,13 +68,13 @@
   * 创建区块模板
   * 显示区块
 
-第六章：自定义导航
+[第六章：自定义导航](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation)
 * 导航实现机制
 * 固定导航
 * 通过Callback自定义导航
 * 后台控制导航自定义
 
-第七章：自定义路由
+[第七章：自定义路由](https://github.com/pi-engine/pi/wiki/Tutorial.Custom-Route)
 * 引言
   * 概念介绍
   * 路由机制
@@ -84,7 +84,7 @@
   * URL解析
 * 调用组装方法
 
-第八章：权限控制
+[第八章：权限控制](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-I)
 * 引言
   * Pi权限机制简介
   * 角色、资源及权限
@@ -95,7 +95,7 @@
 * 实例
 * API
 
-第九章：其他
+[第九章：其他](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I:-Module-API)
 * 模块对外接口
   * 创建接口类
   * 接口调用
