@@ -61,6 +61,8 @@
   * [Course 7: Custom Route](https://github.com/pi-engine/pi/wiki/Tutorial.Custom-Route)
   * [Course 8: Authentication Management](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-I)
   * [Course 9: Others (APIs/Localization/Updating/Cache)](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I:-Module-API)
+* Enhance
+  * [Course 11: Pi Engine Mechanism](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism)
 
 # Projects
 * Module list
