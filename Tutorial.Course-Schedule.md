@@ -1,4 +1,5 @@
-# 基础篇
+基础篇
+-----------
 
 [第一章：Pi系统简介及安装](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I)
 * 引言
@@ -112,10 +113,11 @@
   * 创建缓存类
   * 调用缓存接口
 
-第十章：运维部署
+[第十章：运维部署](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism)
 * 配置文件说明
 
-# 提高篇
+提高篇
+--------------
 
 第十一章：Pi的运行机制
 
