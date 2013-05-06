@@ -113,13 +113,13 @@
   * 创建缓存类
   * 调用缓存接口
 
-[第十章：运维部署](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism)
+第十章：运维部署
 * 配置文件说明
 
 提高篇
 --------------
 
-第十一章：Pi的运行机制
+[第十一章：Pi的运行机制](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism)
 
 * 数据初始化
     * 初始化host - 了解单例模式的概念和实现
