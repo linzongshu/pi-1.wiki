@@ -69,7 +69,7 @@ Team structure
 Twitter
 -------
 
-Keep up to date on announcements and more by following twitter: [@XoopsProject](http://twitter.com/XoopsProject).
+Keep up to date on announcements and more by following twitter: [@PiEnable](http://twitter.com/PiEnable).
 
 
 
