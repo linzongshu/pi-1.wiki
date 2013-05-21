@@ -57,7 +57,7 @@ Pi安装时要求开启APC（php_apc.dll）扩展以及rewrite_module选项，�
 
 http://downloads.php.net/pierre/
 
-所选择的版本应该与WAMP里的Compiler, Thread Safety以及PHP版本均一致的扩展包，解压后将dll文件放在wamp安装目录下的bin\php\php5.3.13\ext文件夹下，最后在wampServier里将apc扩展打勾后重启wamp即可。
+所选择的版本应该与WAMP里的Compiler, Thread Safety以及PHP版本均一致的扩展包，解压后将dll文件放在wamp安装目录下的bin\php\php5.3.13\ext文件夹下，之后需要退出wampServer，重新启动wampServer后在PHP extension里就可以看到apc项，最后在wampServer里将apc扩展打勾即可（WAMP会自动重启）。
 
 ![fig1-1 1](https://f.cloud.github.com/assets/2087430/350208/c359d5ba-a00f-11e2-8dd0-236477078fbe.png)
 ![fig1-1 2](https://f.cloud.github.com/assets/2087430/350209/ca7e7f94-a00f-11e2-89d3-0d4f09ea35cb.png)
