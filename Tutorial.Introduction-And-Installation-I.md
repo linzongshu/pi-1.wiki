@@ -51,13 +51,13 @@ Pi Engine的安装需要一些必要的软件以及环境配置，下面列出�
 
 http://www.wampserver.com/en/
 
-选择5.3或者5.4版本，位数与自己的操作系统的一致。
+选择5.3或者5.4版本，之后我们会用到apc扩展，由于目前没有支持64位的apc扩展，因此WAMP需要选择32位版。
 
 Pi安装时要求开启APC（php_apc.dll）扩展以及rewrite_module选项，因此在安装完WAMP后，需要添加相应的扩展，php_apc.dll的下载地址为：
 
 http://downloads.php.net/pierre/
 
-所选择的版本应该与WAMP里的Compiler, Thread Safety以及PHP版本均一致的扩展包，解压后将dll文件放在wamp安装目录下的bin\php\php5.3.13\ext文件夹下，之后需要退出wampServer，重新启动wampServer后在PHP extension里就可以看到apc项，最后在wampServer里将apc扩展打勾即可（WAMP会自动重启）。
+所选择的版本应该与WAMP里的Compiler, Thread Safety以及PHP版本均一致的扩展包，例如，查看phpinfo的第一项内容，看到Compiler为MSVC9，PHP版本为5.3.13，因些需要下载php_apc-3.1.10-5.3-vc9-x86.zip文件，而Thread Safety项为enable，因此将解压后的ts文件夹下的apc文件拷到wamp安装目录下的bin\php\php5.3.13\ext文件夹下，之后需要退出wampServer，重新启动wampServer后在PHP extension里就可以看到apc项，最后在wampServer里将apc扩展打勾即可（WAMP会自动重启）。
 
 ![fig1-1 1](https://f.cloud.github.com/assets/2087430/350208/c359d5ba-a00f-11e2-8dd0-236477078fbe.png)
 ![fig1-1 2](https://f.cloud.github.com/assets/2087430/350209/ca7e7f94-a00f-11e2-89d3-0d4f09ea35cb.png)
@@ -78,7 +78,7 @@ _图1-2 配置rewrite_module_
 	
 **4.2 源码获取**
 
-Pi Engine的源码可以通过svn获取，也可以从github上下载，先介绍下svn获取方式。
+Pi Engine的源码可以通过svn从github上下载，也可以直接到github上下载。
 
 使用SVN获取源码需要先安装SVN相关软件，这里我们使用Subversion软件，下载地址为：
 
@@ -88,12 +88,11 @@ http://subversion.apache.org/download/#supported-releases
 
 进入WAMP的安装目录后，进入www文件夹下，点击右键，在出现的菜单项里选择“Check out...”选项，在弹出的对话框里的Repository url表单里填入以下地址：
 
-http://svn.xoopsengine.org/branches/Pi/
+https://github.com/pi-engine/pi/
 
-点击确定后，会要求输入用户名和密码，用户名和密码分别是：
-之后就是等待源码下载了。
+点击确定后，源码会下载下指定目录下。需要注意的是，实际的源码是在下载目录的trunk子目录里。
 
-而github上下载源码则更简单了，登陆https://github.com/pi-engine/pi/， 然后点击页面的zip按钮，下载完后将文件解压，然后放在WAMP的安装目录的www文件夹下即可。
+而github上下载源码则更简单了，登陆https://github.com/pi-engine/pi/ ， 然后点击页面的zip按钮，下载完后将文件解压，然后放在WAMP的安装目录的www文件夹下即可。
 
 至此，运行环境和源码都已经准备好了，接下来就是安装Pi Engine了。
 	
@@ -101,7 +100,7 @@ http://svn.xoopsengine.org/branches/Pi/
 
 到现在就应该可能安装Pi了，不过先别着急，我们还需要先配置好数据库，以便系统将默认数据表及数据写入数据库。
 
-在MySQL里创建一个数据库，名字可任意，但别忘了将数据库的字符编码集设为UTF8。同时还需要设置数据库的权限。
+在MySQL里创建一个数据库，名字可任意，但别忘了将数据库的字符编码集设为UTF8。同时还需要设置数据库的权限。具体的权限设置方法可参考：http://www.leapsoul.cn/?p=916
 
 现在就可以开始体验Pi Engine为用户准备的类似Wordpress的五分钟快速安装。假设目前您用的是本地环境，也没有设置虚拟主机，即访问服务器的根目录只需在浏览器的地址栏键入localhost。您就可以通过访问下面的url开始安装：localhost/{Pi Engine package name}/www/setup。整个安装过程只需要配置四个地方：
 
