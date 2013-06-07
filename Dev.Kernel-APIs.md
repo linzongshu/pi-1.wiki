@@ -376,10 +376,10 @@ This class is used for user identity authentication. Its methods are list as:
 
 This class is used to output log message to a file.
 
-        void shutdown();
-        void attach(string $name, array|string|null $options);
-        bool write(string $name, array $messages);
-        void log(string $name, array|string $args);
+    void shutdown();
+    void attach(string $name, array|string|null $options);
+    bool write(string $name, array $messages);
+    void log(string $name, array|string $args);
 
 * *log()*
 
