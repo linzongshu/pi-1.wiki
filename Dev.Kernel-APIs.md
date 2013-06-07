@@ -374,7 +374,7 @@ This class is used for user identity authentication. Its methods are list as:
 
 **Pi/Application/Audit**
 
-    This class is used to output log message to a file.
+This class is used to output log message to a file.
 
         void shutdown();
         void attach(string $name, array|string|null $options);
