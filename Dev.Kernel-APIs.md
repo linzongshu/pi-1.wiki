@@ -372,6 +372,71 @@ This class is used for user identity authentication. Its methods are list as:
 
 * *setStorage()* and *getStorage()*
 
+**Pi/Application/Audit**
+
+    This class is used to output log message to a file.
+
+        void shutdown();
+        void attach(string $name, array|string|null $options);
+        bool write(string $name, array $messages);
+        void log(string $name, array|string $args);
+
+* *log()*
+
+    Usually we can just use this method to log message. For example:
+
+        Pi::service('audit')->log('test', array('val1', 'val2', 'val3'));
+
+    And we will get a file with these contents:
+
+        2013-06-07T11:02:22+08:00,val1,val2,val2
+        
+    As we can see, each record contains two part: timestamp and messages. Timestamp format is acquiescently set to `date('c')`, and the messages are the seriation of all the values of the array we pass to as the second parameter. This log file actually is a CSV file, which means the fields are separated by a literal comma.
+    
+    Besides, The log file is under `Pi::path('log')` directory,  the file name is 'test' which we pass to as the first parameter, and the file suffix is 'log' which is set by the class acquiescently.
+        
+* *attach()*
+
+    If we need to apply some custom configurations to the log, we may use this method.
+    
+        Pi::service('audit')->attach('test', array(
+            'format' => "%time% name is %s, age is %s\n", 
+            'file' => '/home/logs/hello.csv',
+            'timeformat' => 'M j H:i:s'
+        ));
+        Pi::service('audit')->log('test', array(
+            'name' => 'jiang',
+            'age' => 22,
+        ));
+    
+    Then the log displays like this:
+        
+        Jun 7 12:06:51 name is jiang, age is 22
+    
+    We can only set three attributes to a log file: message format, file position and name, and time format. Put '%time%' in where we want display the current time.
+    
+* *write()*
+
+    This method is used to log several messages at once. The usage and output is just like `log()` method. But pay attention to the second parameter. It should be a two-dimensional array, each sub array should contain two part: timestamp and a array of messages. For example: 
+
+        Pi::service('audit')->write('testWrite', array(
+            array(
+                time(),
+                array('val1'),
+            ),
+            array(
+                time(),
+                array('val2'),
+            )
+        ));
+    
+    We will get two records:
+        
+        2013-06-07T15:14:24+08:00,val1
+        2013-06-07T15:14:24+08:00,val2
+        
+* *shutdown()*
+
 **Pi/Application/Cache**
 
 Sometimes users may frequently access a same table to get needed data, these operation will takes a lot of time and make the request slow down, one of the most usual method is to write the data into cache, users can fetch the data without accessing database. This class helps user to operate cache easily.
