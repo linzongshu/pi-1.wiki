@@ -69,7 +69,7 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
 # Front-end
   * Theme
    * [concept and compose](https://github.com/pi-engine/pi/wiki/concept-and-compose)
-   * file structor and file explain
+   * [file structor and file explain](https://github.com/pi-engine/pi/wiki/file-structor-and-file-explain)
    * step by step
    * advanced
   * Module
