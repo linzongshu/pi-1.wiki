@@ -250,4 +250,32 @@
 &lt;div&gt; production &lt;/div&gt;
 &lt;?php if ('production' == Pi::environment()) return; ?&gt;
 &lt;div&gt; development... &lt;/div&gt;
-</pre>  
+</pre>
+#### config.php
+<pre>
+return array(
+    // 版本号
+    'version'       => '0.0.0',
+
+    // 当前主题类型， 一般为front,或者admin,或者both
+    'type'          => 'front',
+
+    // 主题标题
+    'title'         => 'PI Theme',
+
+    // 作者信息
+    'author'        => 'Taiwen Jiang',
+
+    //截图, 相对于asset路径，如果没有，使用系统默认的static/image/screenshot.png
+    'screenshot'    => 'image/screenshot.png',
+
+    // License or theme images and scripts
+    'license'       => 'Creative Common License http://creativecommons.org/licenses/by/3.0/',
+
+    // 描述
+    'description'   => 'PI Engine official theme',
+
+    //可有可无，指定当前主题继承哪个主题，实现模板的继承，比如（err-404,err-exception, paginator模板继承）
+    //当一个系统下建了多个主题，很有用。默认值为当前主题
+    'parent'        => '{theme name}'
+);</pre>   
