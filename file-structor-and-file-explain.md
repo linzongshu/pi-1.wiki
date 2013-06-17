@@ -206,3 +206,37 @@
 &lt;/div&gt;
 &lt;?php } ?&gt;                  
 </pre>
+#### paginator.phtml
+          <pre class="prettyprint linenums">
+&lt;?php if ($this-&gt;pageCount &lt;= 1) { return; } ?&gt;
+&lt;div class="pagination&lt;?php if (!empty($class)) { echo ' ' . $class; } ?&gt;"&gt;
+    &lt;ul&gt;
+      &lt;!-- First page link --&gt;
+      &lt;?php if ($this-&gt;previous) { ?&gt;
+      &lt;li&gt;&lt;a href="&lt;?php echo $this-&gt;first-&gt;url; ?&gt;"&gt;&lt;?php _e('First'); ?&gt;&lt;/a&gt;
+      &lt;?php } ?&gt;
+
+      &lt;!-- Previous page link --&gt;
+      &lt;?php if ($this-&gt;previous) { ?&gt;
+      &lt;li&gt;&lt;a href="&lt;?php echo $this-&gt;previous-&gt;url; ?&gt;"&gt;&lt;?php _e('&lt; Previous'); ?&gt;&lt;/a&gt;
+      &lt;?php } ?&gt;
+
+      &lt;!-- Numbered page links --&gt;
+      &lt;?php foreach ($this-&gt;pagesInRange as $page): ?&gt;
+      &lt;li class="&lt;?php echo ($page-&gt;number == $this-&gt;current) ? 'active' : ''; ?&gt;"&gt;
+        &lt;a href="&lt;?php echo $page-&gt;url; ?&gt;"&gt;&lt;?php echo $page-&gt;number; ?&gt;&lt;/a&gt;
+      &lt;?php endforeach; ?&gt;
+
+      &lt;!-- Next page link --&gt;
+      &lt;?php if ($this-&gt;next) { ?&gt;
+      &lt;li&gt;&lt;a href="&lt;?php echo $this-&gt;next-&gt;url; ?&gt;"&gt;&lt;?php _e('Next &gt;'); ?&gt;&lt;/a&gt;
+      &lt;?php } ?&gt;
+
+      &lt;!-- Last page link --&gt;
+      &lt;?php if ($this-&gt;next) { ?&gt;
+       &lt;li&gt;&lt;a href="&lt;?php echo $this-&gt;last-&gt;url; ?&gt;"&gt;&lt;?php _e('Last1'); ?&gt;&lt;/a&gt;
+      &lt;?php } ?&gt;
+    &lt;/ul&gt;
+&lt;/div&gt;
+          </pre>
+* 引用: <code>$this->paginationControl($paginator, 'sliding', 'paginator.phtml', array('class' => 'pagination-centered'))</code>第四个参数，可以不传，传了的话，就是给模板赋值一个类。  
