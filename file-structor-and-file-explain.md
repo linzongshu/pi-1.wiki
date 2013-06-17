@@ -278,4 +278,7 @@ return array(
     //可有可无，指定当前主题继承哪个主题，实现模板的继承，比如（err-404,err-exception, paginator模板继承）
     //当一个系统下建了多个主题，很有用。默认值为当前主题
     'parent'        => '{theme name}'
-);</pre>   
+);</pre>
+#### layout-admin.phtml
+一般开发者开发的都是前台主题，如果后台主题想定制，可以增加这个模板，然后在后台设置<code>operation-->theme->admin</code>
+#### asset/css/style.css<small>(必须有)</small>    
