@@ -206,6 +206,7 @@
 &lt;/div&gt;
 &lt;?php } ?&gt;                  
 </pre>
+
 #### paginator.phtml
 <pre>
 &lt;?php if ($this-&gt;pageCount &lt;= 1) { return; } ?&gt;
@@ -240,8 +241,10 @@
 &lt;/div&gt;
 </pre>
  引用: <code>$this->paginationControl($paginator, 'sliding', 'paginator.phtml', array('class' => 'pagination-centered'))</code>第四个参数，可以不传，传了的话，就是给模板赋值一个类。 
+
 #### layout-simple.phtml
 如果一个页面不需要拖拽功能，或者说没有区块概念，可以直接在后台设置<code>$this->view()->setLayout('layout-simple')</code>
+
 #### error-404.phtml
 #### error-denied.phtml
 #### error-exception.phtml
@@ -251,6 +254,7 @@
 &lt;?php if ('production' == Pi::environment()) return; ?&gt;
 &lt;div&gt; development... &lt;/div&gt;
 </pre>
+
 #### config.php
 <pre>
 return array(
@@ -278,12 +282,15 @@ return array(
     //可有可无，指定当前主题继承哪个主题，实现模板的继承，比如（err-404,err-exception, paginator模板继承）
     //当一个系统下建了多个主题，很有用。默认值为当前主题
     'parent'        => '{theme name}'
-);</pre>
+);
+</pre>
 
-#### layout-admin.phtml
-一般开发者开发的都是前台主题，如果后台主题想定制，可以增加这个模板，然后在后台设置<code>operation-->theme->admin</code>
+####  layout-admin.phtml
 
-#### asset/css/style.css
+一般开发者开发的都是前台主题，如果后台主题想定制，可以增加这个模板，然后在后台设置
+
+####  asset/css/style.css
+
 每个主题必须有个样式文件，控制一个主题下的风格。标准代码风格样式如下：
 <pre>
 /* base */
