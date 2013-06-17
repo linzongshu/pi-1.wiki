@@ -285,50 +285,41 @@ return array(
 每个主题必须有个样式文件，控制一个主题下的风格。标准代码风格样式如下：
 <pre>
 /* base */
-.body {
-  
+.body { 
 }
-...
-
+....
 /* common */
 .list {
-  
 }
 ...
 
 /* layout */
 .span1 {
-  
 }
 ...
 
 /* header */
 .header {
-  
 }
 ...
 
 /* navigation */
 .nav {
-  
 }
 ...
 
 /* zone */
 .pi-zone-1 {
-  
 }
 ...
 
 /* block */
 .block {
-  
 }
 ...
 
 /* footer */
 .footer {
-  
 }
 ...
 </pre>    
