@@ -281,4 +281,54 @@ return array(
 );</pre>
 #### layout-admin.phtml
 一般开发者开发的都是前台主题，如果后台主题想定制，可以增加这个模板，然后在后台设置<code>operation-->theme->admin</code>
-#### asset/css/style.css<small>(必须有)</small>    
+#### asset/css/style.css<small>(必须有)</small>
+每个主题必须有个样式文件，控制一个主题下的风格。标准代码风格样式如下：
+<pre>
+/* base */
+.body {
+  
+}
+...
+
+/* common */
+.list {
+  
+}
+...
+
+/* layout */
+.span1 {
+  
+}
+...
+
+/* header */
+.header {
+  
+}
+...
+
+/* navigation */
+.nav {
+  
+}
+...
+
+/* zone */
+.pi-zone-1 {
+  
+}
+...
+
+/* block */
+.block {
+  
+}
+...
+
+/* footer */
+.footer {
+  
+}
+...
+</pre>    
