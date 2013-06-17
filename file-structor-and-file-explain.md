@@ -292,32 +292,26 @@ return array(
 .list {
 }
 ...
-
 /* layout */
 .span1 {
 }
 ...
-
 /* header */
 .header {
 }
 ...
-
 /* navigation */
 .nav {
 }
 ...
-
 /* zone */
 .pi-zone-1 {
 }
 ...
-
 /* block */
 .block {
 }
 ...
-
 /* footer */
 .footer {
 }
