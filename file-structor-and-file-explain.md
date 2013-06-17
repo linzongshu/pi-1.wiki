@@ -50,3 +50,8 @@
 &lt;/table&gt;
 </pre>
 * 作用：后台操作 <code>setting --> pages --> dress up </code>， 前台根据它写layout-front模板代码。选择一个front页面进行dress up，程序通过Controller Action找到对应的页面就行页面拖拽。注意：只有前台页面能进行dress up。 
+* 原理： 利用table布局，实现一个主题下的layout，后台操作读取这个layout,进行拖拽操作。 
+* 标识：{num} 和 {content}分别代表区块区域和模块区域，一个区块区域可放1个或者多个区块或者没有区块。
+* 实践：可以调整区域位置和模块区域的位置，修改这个文件后，后台读取这个文件重新生成布局，注意： 一个主题下面的layout-front和page-zone.phtml需要对应上。
+根据以上page-zone模板代码，实际产生的后台效果
+![page-zone](https://f.cloud.github.com/assets/3860758/661312/07df72ca-d72f-11e2-9ea7-bc1587d29018.jpg)
