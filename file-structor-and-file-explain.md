@@ -55,3 +55,83 @@
 * 实践：可以调整区域位置和模块区域的位置，修改这个文件后，后台读取这个文件重新生成布局，注意： 一个主题下面的layout-front和page-zone.phtml需要对应上。
 根据以上page-zone模板代码，实际产生的后台效果
 ![page-zone](https://f.cloud.github.com/assets/3860758/661312/07df72ca-d72f-11e2-9ea7-bc1587d29018.jpg)
+#### layout-front.phtml
+<pre class="prettyprint linenums">
+&lt;?php
+  &lt;!-- 加载翻译文件 --&gt; 
+  $this->i18nTheme('main');
+
+  &lt;!-- 加载主题css --&gt;
+  $this->css($this->assetTheme('css/style.css'), 'prepend'); 
+?&gt;
+&lt;!DOCTYPE HTML&gt;
+&lt;html lang="&lt;?php echo $locale; ?&gt;"&gt;
+&lt;head&gt;
+    &lt;!-- Charset --&gt;
+    &lt;meta charset="&lt;?php echo $charset; ?&gt;"&gt;
+&lt;/head&gt;
+&lt;body id="pi-&lt;?php echo Pi::service('module')->current(); ?&gt;" class="&lt;?php echo $locale; ?&gt;"&gt;
+  &lt;!-- header --&gt;
+  &lt;div class="header"&gt;
+  &lt;/div&gt;
+
+  &lt;!-- naviagtion --&gt;
+  &lt;div class="container nav"&gt;
+    &lt;?php 
+      $navigation = $this-&gt;nav('front');
+      echo $navigation-&gt;menu(); 
+    ?&gt;
+  &lt;/div&gt;
+  &lt;?php
+    /* breadcrumbs */
+    $breadcrumbs = $navigation->breadcrumbs()->setSeparator('<span class="divider">&gt;</span>')->render();
+    if ($breadcrumbs) {
+      echo "&lt;div class='breadcrumb'&gt;$breadcrumbs&lt;/div&gt;";
+    } 
+  ?&gt;
+  &lt;!-- page content --&gt;
+  &lt;?php
+      $blocks = $this-&gt;blocks();
+  ?&gt;
+  &lt;div class="container"&gt;
+    &lt;div class="row"&gt;
+      &lt;?php if (isset($blocks['1'])) {?&gt;
+      &lt;div class="pi-zone-1"&gt;
+          &lt;?php foreach ($blocks['1'] as $key =&gt; $block) {
+              include 'block.phtml';
+          } ?&gt;
+      &lt;/div&gt;
+      &lt;?php } ?&gt;
+      &lt;div&gt;
+          &lt;?php if(isset($blocks['2'])) { ?&gt;
+          &lt;div class="pi-zone-2"&gt;
+              &lt;?php foreach ($blocks['2'] as $key =&gt; $block) {
+                  include 'block.phtml';
+              } ?&gt;
+          &lt;/div&gt;
+          &lt;?php } ?&gt;
+          &lt;?php if(isset($blocks['3'])) { ?&gt;
+          &lt;div class="pi-zone-3"&gt;
+              &lt;?php foreach ($blocks['3'] as $key =&gt; $block) {
+                  include 'block.phtml';
+              } ?&gt;
+          &lt;/div&gt;
+          &lt;?php } ?&gt;
+          &lt;?php if (isset($blocks['4'])) { ?&gt;
+          &lt;div class="pi-zone-4"&gt;
+          &lt;?php foreach ($blocks['4'] as $key =&gt; $block) {
+              include 'block.phtml';
+          } ?&gt;
+          &lt;/div&gt;
+          &lt;?php } ?&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  ...
+
+  &lt;!-- footer --&gt;
+  &lt;div class="container footer"&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre> 
