@@ -58,10 +58,10 @@
 #### layout-front.phtml
 <pre class="prettyprint linenums">
 &lt;?php
-  &lt;!-- 加载翻译文件 --&gt; 
+  &lt;!-- load translate file --&gt; 
   $this->i18nTheme('main');
 
-  &lt;!-- 加载主题css --&gt;
+  &lt;!-- load theme css --&gt;
   $this->css($this->assetTheme('css/style.css'), 'prepend'); 
 ?&gt;
 &lt;!DOCTYPE HTML&gt;
