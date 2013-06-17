@@ -158,3 +158,51 @@
      * 拖拽 （dress up）
          * 后台： <code>management->page->{module}->dress up</code>
          * 如果没有找到相应的页面的话，可以通过新增页面，输入ControllerAction指定需要拖拽控制的页面。
+  * 底部一般写死，静态html，当然如果想动态维护，可以做成静态区块。
+#### block.phtml
+<pre>
+&lt;div id="block-&lt;?php echo $block['name']; ?&gt;" class="block"&gt;
+  &lt;div class="block-header"&gt;
+    &lt;?php if ($block['subline']) { ?&gt;
+    &lt;div class="block-header-subline"&gt;&lt;/div&gt;
+    &lt;?php } ?&gt;
+    &lt;h4 class="block-header-title"&gt;&lt;?php echo $block['title']; ?&gt;&lt;/h4&gt;
+  &lt;div&gt;
+  &lt;div class="block-body"&gt;
+    &lt;?php echo $block['content']; ?&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+</pre>
+* 组成
+   <pre>
+                ----------------------------------------------
+                |  title                    subline1,subline2 |            --> block header
+                ----------------------------------------------
+                |                                             |  
+                |                                             |
+                |                                             |
+                |                                             |
+                |                 content                     |            --> block body
+                |                                             |
+                |                                             |
+                |                                             |
+                -----------------------------------------------
+  </pre>
+* 代码：区块模板代码，在不同的主题下可以进行定制，可以根据项目需求，实现不同的区块。 
+* 多个：一个主题可同时存在多个block模板，如<code>block-noheader.phtml</code>，<code>block-tab.phtml</code>，然后针对不同的区域引用不同的区块模板，以实现样式多样性。
+<pre>
+&lt;?php if(isset($blocks['2'])) { ?&gt;
+&lt;div class="pi-zone-2"&gt;
+    &lt;?php foreach ($blocks['2'] as $key =&gt; $block) {
+        include 'block.phtml';
+    } ?&gt;
+&lt;/div&gt;
+&lt;?php } ?&gt;
+&lt;?php if(isset($blocks['3'])) { ?&gt;
+&lt;div class="pi-zone-3"&gt;
+    &lt;?php foreach ($blocks['3'] as $key =&gt; $block) {
+        include 'block-noheader.phtml';
+    } ?&gt;
+&lt;/div&gt;
+&lt;?php } ?&gt;                  
+</pre>
