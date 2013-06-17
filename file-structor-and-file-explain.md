@@ -55,6 +55,7 @@
 * 实践：可以调整区域位置和模块区域的位置，修改这个文件后，后台读取这个文件重新生成布局，注意： 一个主题下面的layout-front和page-zone.phtml需要对应上。
 根据以上page-zone模板代码，实际产生的后台效果
 ![page-zone](https://f.cloud.github.com/assets/3860758/661312/07df72ca-d72f-11e2-9ea7-bc1587d29018.jpg)
+
 #### layout-front.phtml
 <pre class="prettyprint linenums">
 &lt;?php
