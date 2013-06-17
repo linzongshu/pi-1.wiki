@@ -148,8 +148,10 @@
      * 后台操作： <code>operation->system->navigation</code>，导航可维护。
      * 面包屑： 后台控制，前台判断是否输出，有则输出，没有就不输出。
   * 页面内容
-    * 模块
-    * 区块
-     * 代码： <code>$blocks = $this->blocks();</code>$blocks就是这个页面所有的区块数组。
-     * 模板路径： <code>{theme name}/template/block.phtml</code>， 通过循环$blocks，block.phmtl每次引入，区块模板里面的$block变量就能读出当前区块的数据，并渲染内容。 
-    * 拖拽 （dress up）： 
+     * 模块
+     * 区块
+       * 代码： <code>$blocks = $this->blocks();</code>$blocks就是这个页面所有的区块数组。
+       * 模板路径： <code>{theme name}/template/block.phtml</code>， 通过循环$blocks，block.phmtl每次引入，区块模板里面的$block变量就能读出当前区块的数据，并渲染内容。 
+     * 拖拽 （dress up）
+       * 后台： <code>management->page->{module}->dress up</code>
+       * 如果没有找到相应的页面的话，可以通过新增页面，输入ControllerAction指定需要拖拽控制的页面。
