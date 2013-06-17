@@ -134,4 +134,22 @@
   &lt;/div&gt;
 &lt;/body&gt;
 &lt;/html&gt;
-</pre> 
+</pre>
+* 组成
+  * 顶部
+  * 导航
+  * 面包屑
+  * 页面内容（模块内容 + 区块）
+  * 底部
+* 程序
+  * 顶部一般在一个主题下是写死的，静态html。
+  * 导航
+    * 代码： <code>$navigation = $this->nav('front') </code>，<code>echo $navigation->menu()</code> 输出一段标准的导航代码
+    * 后台操作： <code>operation->system->navigation</code>，导航可维护。
+    * 面包屑： 后台控制，前台判断是否输出，有则输出，没有就不输出。
+  * 页面内容
+    * 模块
+    * 区块
+     * 代码： <code>$blocks = $this->blocks();</code>$blocks就是这个页面所有的区块数组。
+     * 模板路径： <code>{theme name}/template/block.phtml</code>， 通过循环$blocks，block.phmtl每次引入，区块模板里面的$block变量就能读出当前区块的数据，并渲染内容。 
+    * 拖拽 （dress up）： 
