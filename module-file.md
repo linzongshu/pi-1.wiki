@@ -182,6 +182,6 @@ return array(
   )
 );
 </pre>
-导航分为前后台导航，每个导航可选的属性有<code>label</code>，<code>route</code>，<code>controller</code>，<code>action</code>，<code>visible<code>，<code>pages</code>。模块一旦安装，会在<code>core_navigation_node</code>生成对应的记录。
+导航分为前后台导航，每个导航可选的属性有<code>label</code>，<code>route</code>，<code>controller</code>，<code>action</code>，<code>visible</code>，<code>pages</code>。模块一旦安装，会在<code>core_navigation_node</code>生成对应的记录。
 
  
