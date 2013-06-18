@@ -253,27 +253,28 @@ return array(
 模块后台参数配置，module.php增加配置<code>'config' => 'config.php'</code>
 ### Controller
 以下展示一个程序流程：
+
 1. 在src下创建<code>Controller/Admin</code>，<code>Controller/Front</code>
-2. 以Front为例，创建<code>IndexController</code>
+1. 以Front为例，创建<code>IndexController</code>
 <pre>
 namespace Module\{module name}\Controller\Front;   
 use Pi;
 use Pi\Mvc\Controller\ActionController;
 class IndexController extends ActionController
 {
-  public function indexAction() 
-  {
-    $title = 'test';
-    $this->view()->assign(array(
-      'title' => $title
-    ));
-    /* 如果模板的文件名字是对应{controller}-{action}的话，则可以去掉这段代码 */
-    $this->view()->setTemplate('index-index');
-  }
+    public function indexAction() 
+    {
+      $title = 'test';
+      $this->view()->assign(array(
+        'title' => $title
+      ));
+      /* 如果模板的文件名字是对应{controller}-{action}的话，则可以去掉这段代码 */
+      $this->view()->setTemplate('index-index');
+    }
 }
 </pre>
-一旦这个方法写好后，客户端请求<span class="label">{site}/{module name}/{controller}/{action}</span>这个url，就能请求到这个方法。
-3. controller写好后，就是view渲染了，创建<code>template/front/{controller}-{action}.phtml</code>模板。
+一旦这个方法写好后，客户端请求<code>{site}/{module name}/{controller}/{action}</code>这个url，就能请求到这个方法。
+1. controller写好后，就是view渲染了，创建<code>template/front/{controller}-{action}.phtml</code>模板。
 <pre>
 &lt;!-- 加载当前模块的css --&gt;
 &lt;?php $this-&gt;css($this-&gt;assetModule('front.css')); ?&gt;
@@ -281,3 +282,4 @@ class IndexController extends ActionController
 &lt;h2&gt;&lt;?php echo $title; ?&gt;&lt;/h2&gt;
 </pre>
 最后访问{site}/{module name}/{controller}/{action}就能看到这个页面
+
