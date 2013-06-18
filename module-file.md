@@ -188,7 +188,7 @@ return array(
 #### admin
 后台导航是自动在后台渲染，后台导航的作用就是供模块后台管理程序的使用。一旦管理某个模块的时候，程序会自动创建模块导航，但是后台界面上，只会显示一级导航。
 ### 模块区块
-module.php增加配置<code>'block' => 'block.php'</code>。 config目录下创建block.php。 
+1. module.php增加配置<code>'block' => 'block.php'</code>。 config目录下创建block.php。 
 <pre>
   return array(
     'block-a' => array(
@@ -220,7 +220,7 @@ module.php增加配置<code>'block' => 'block.php'</code>。 config目录下创�
 </pre>
 <strong>区块名字</strong>，在模块安装或者更新过后，在表<code>core_block</code>中的真正的名字是<code>{module name}-{block name}</code>，也就是说区块真正的名字是模块名+配置里面的名字。
 区块可配置， 一旦区块多了<code>config</code>属性，便可以在后台<code>setting->block->{module name}->edit</code>进行配置编辑。
-src目录下创建Block.php （区块程序）
+2. src目录下创建Block.php （区块程序）
 <pre>
     namespace Module\{module Name};
     class Block
@@ -239,12 +239,12 @@ src目录下创建Block.php （区块程序）
       }
     }
 </pre>
-template/block目录下创建block-a.phtml。 
+3. template/block目录下创建block-a.phtml。 
 <pre>
 //根据这个值，进行html代码的书写。
 &lt;?php d($block); ?&gt;
 &lt;h3&gt;&lt;?php echo $block['content']; ?>&lt;/h3&gt;
 </pre>
-区块创建好了，如何应用到页面上呢？
+4. 区块创建好了，如何应用到页面上呢？
   * 通过php方法在页面中输出： <code>echo $this->widget('{block name}')</code>。
   * 通过dress up拖拽到指定页面中去。
