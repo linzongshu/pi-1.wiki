@@ -246,8 +246,9 @@ return array(
 &lt;h3&gt;&lt;?php echo $block['content']; ?>&lt;/h3&gt;
 </pre>
 4. 区块创建好了，如何应用到页面上呢？
-  * 通过php方法在页面中输出： <code>echo $this->widget('{block name}')</code>。
-  * 通过dress up拖拽到指定页面中去。
+   * 通过php方法在页面中输出： <code>echo $this->widget('{block name}')</code>。
+   * 通过dress up拖拽到指定页面中去。
+
 ### config.php
 模块后台参数配置，module.php增加配置<code>'config' => 'config.php'</code>
 ### Controller
@@ -256,10 +257,8 @@ return array(
 2. 以Front为例，创建<code>IndexController</code>
 <pre>
 namespace Module\{module name}\Controller\Front;   
-
 use Pi;
 use Pi\Mvc\Controller\ActionController;
-
 class IndexController extends ActionController
 {
   public function indexAction() 
@@ -268,10 +267,8 @@ class IndexController extends ActionController
     $this->view()->assign(array(
       'title' => $title
     ));
-
     /* 如果模板的文件名字是对应{controller}-{action}的话，则可以去掉这段代码 */
     $this->view()->setTemplate('index-index');
-
   }
 }
 </pre>
@@ -280,7 +277,6 @@ class IndexController extends ActionController
 <pre>
 &lt;!-- 加载当前模块的css --&gt;
 &lt;?php $this-&gt;css($this-&gt;assetModule('front.css')); ?&gt;
-
 &lt;!-- 模板html --&gt;
 &lt;h2&gt;&lt;?php echo $title; ?&gt;&lt;/h2&gt;
 </pre>
