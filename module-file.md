@@ -183,5 +183,10 @@ return array(
 );
 </pre>
 导航分为前后台导航，每个导航可选的属性有<code>label</code>，<code>route</code>，<code>controller</code>，<code>action</code>，<code>visible</code>，<code>pages</code>。模块一旦安装，会在<code>core_navigation_node</code>生成对应的记录。
-
+#### front
+前台导航手动渲染： <code>$this->navigation('{module name}-front',array(...))->render()</code>，其他方法参照<a href="https://github.com/pi-engine/pi/wiki/Dev.Theme-Helpers#navigation" target="_blank">navigation</a>。注意：模块前台导航会多一个<span class="label">uri</span>属性，可以直接写成绝对路径。
+#### admin
+后台导航是自动在后台渲染，后台导航的作用就是供模块后台管理程序的使用。一旦管理某个模块的时候，程序会自动创建模块导航，但是后台界面上，只会显示一级导航。
+### 模块区块
+module.php增加配置<code>'block' => 'block.php'</code>。 config目录下创建block.php。  
  
