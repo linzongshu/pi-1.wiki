@@ -10,8 +10,8 @@
  1. Controller指MVC中的C，当客户端发起一个请求的时候，Controller决定哪个文件去响应这个请求。
  2. Action是伴随着Controller的， 它是一个Controller class的一个具体方法，最终客户端的请求是Action去响应的。
  3. Section: front, admin, feed, block
-    * front： 前端程序
-    * admin: 模块后台管理程序
-    * feed: 操作RSS
-    * block: 模块的区块，一个模块的区块可以被其他模块使用。 
+    * front：前端程序
+    * admin：模块后台管理程序
+    * feed：操作RSS
+    * block：模块的区块，一个模块的区块可以被其他模块使用。 
    
