@@ -248,3 +248,5 @@ return array(
 4. 区块创建好了，如何应用到页面上呢？
   * 通过php方法在页面中输出： <code>echo $this->widget('{block name}')</code>。
   * 通过dress up拖拽到指定页面中去。
+### config.php
+模块后台参数配置，module.php增加配置<code>'config' => 'config.php'</code>
