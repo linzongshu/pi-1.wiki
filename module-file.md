@@ -145,4 +145,43 @@ return array(
 );
 </pre>
 
+### sql
+创建一个模块需要的表，<code>module.php</code>配置<code>sqlfile</code>，这样当安装模块的时候，程序会在安装成功过后执行sql文件里面的语句。<code>schema</code>则是在模块卸载的时候，需要删除的表(如果模块里已经有数据，注意备份已有的数据)。具体详情参照<a href="https://github.com/pi-engine/pi/wiki/Dev.Module-Structure#module-database" target="_blank">module-database</a>，这里不具体描述。
+### navigation.php
+<pre>
+return array(
+  'admin' => array(
+    'nav1' => array(
+      'label' => 'nav1',
+      'route' => 'admin',
+      'controller' => 'index',
+      'action' => 'index',
+      'pages' => array(
+      )
+    ),
+    'nav2' => array(
+      'label' => 'nav2',
+      'visible' => 0,
+      ...
+    )
+  ),
+  'front' => array(
+    'frontnav1' => array(
+      'label' => 'frontnav1',
+      'uri' => 'http://www.eefocus.com/',
+      'target' => '_blank'
+      ...
+    ),
+    'frontnav2' => array(
+      'label' => 'frontnav2',
+      'route' => 'default',
+      'controller' => 'test',
+      'action' => 'test'
+      ...
+    ),
+  )
+);
+</pre>
+导航分为前后台导航，每个导航可选的属性有<code>label</code>，<code>route</code>，<code>controller</code>，<code>action</code>，<code>visible<code>，<code>pages</code>。模块一旦安装，会在<code>core_navigation_node</code>生成对应的记录。
+
  
