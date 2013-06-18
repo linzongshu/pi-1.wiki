@@ -25,3 +25,77 @@
   │   ├── block/                   （区块模板）
   │   ├── front/                   （前台模板）
 </pre>
+
+### css
+一个模块的css一般都需要包含2个css文件，一个<code>front.css</code> ,一个<code>admin.css</code>，为了避免模块样式跟主题样式冲突，模块的css文件名字都必须以模块名开头，如article模块，使用article-{name}。
+** front.css **
+<pre>
+/* common */;
+.article-mb {
+  margin-bottom: 5px;
+}
+.article-mb-large {
+  margin-bottom: 10px;
+}
+.article-hr {
+  height: 0;
+  border-top: 1px dashed #d5d5d5;
+}
+...
+
+/* block */;
+.article-hottopic {
+}
+.article-hottopic-p {
+}
+.article-hottopic-title {
+}
+
+/* list page */;
+.article-list-item {
+}
+.article-list-title {
+}
+.article-list-posttime { 
+}
+...
+
+/* detail page */;
+.article-detail-title {
+}
+.article-detail-p {
+}
+... 
+
+/* classify page */
+.article-classify-item {
+}
+.article-classify-posttime {
+}
+
+/* search page */
+.article-search-item {
+}
+.article-search-title {
+}
+.article-search-time {
+}
+//以上命名规范参照这个形式
+.{module name}-{page name}-{what} {
+  
+}
+.{module name}-{block name}-{what} {
+  
+}
+</pre>
+** admin.css **
+一般情况下，一个模块的后台不需要写样式，使用默认的bootstrap即可完成任务，如果较复杂的后台则需要按前台规范来写。
+<pre>
+/* add page */
+.tag-add-btn {
+}
+/* list page */
+.tag-list-item {
+}
+...
+</pre>
