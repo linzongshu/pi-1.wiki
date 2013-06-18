@@ -74,7 +74,7 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
    * advanced
   * Module
    * [concept and compose](https://github.com/pi-engine/pi/wiki/module-concept-and-compose)
-   * file structor and file explain
+   * [file structor and file explain](https://github.com/pi-engine/pi/wiki/module-file)
    * step by step
    * advanced
   * standard
