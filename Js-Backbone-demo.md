@@ -128,4 +128,8 @@ var FormView = Backbone.View.extend({
 	}
 });
 </pre>
+### template
+<pre>
+ <%= value %> ...
+</pre>
 ![form](https://f.cloud.github.com/assets/3860758/667671/5db28452-d7f8-11e2-869c-6233047257ce.jpg)
