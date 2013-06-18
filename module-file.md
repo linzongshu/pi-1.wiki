@@ -100,3 +100,49 @@
 }
 ...
 </pre>
+
+### js
+一般情况都使用Backbone来书写js。包括<code>Model</code>，<code>View</code>两层即可。
+### module.php
+开发模块的时候，先安装模块，然后后续会进行配置的修改，比如增加一个区块，修改导航，更改了配置文件过后，都要在module已安装列表点对应module update操作才能生效，如果是产品模式下，必须要修改了版本号才能update生效。
+<pre>
+return array(
+    // Module meta
+    'meta'  => array(
+        // required
+        'title'         => 'DEMO Sandbox',
+        // Description, for admin, optional
+        'description'   => 'Examples and tests for developers.',
+        // Version number, required
+        'version'       => '0.0.0'
+    ),
+    // Author information
+    'author'    => array(
+        // Author full name, required
+        'name'      => 'Taiwen Jiang',
+        // Email address, optional
+        'email'     => 'taiwenjiang@tsinghua.org.cn',
+        // Website link, optional
+        'website'   => 'http://www.xoopsengine.org',
+        // Credits and aknowledgement, optional
+        'credits'   => 'Zend Framework Team; Pi Engine Team; EEFOCUS Team.'
+    ),
+    // Module dependency: list of module directory names, optional
+    'dependency'    => array(
+    ),
+    // Maintenance actions
+    'maintenance'   => array(
+        'resource' => array(
+            'database' => array(
+              'sqlfile' => 'sql/mysql.sql',
+              'schema' => array(
+                  'learn' => 'table'
+                  ...
+              )
+            )
+      )
+    )
+);
+</pre>
+
+ 
