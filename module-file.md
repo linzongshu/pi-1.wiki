@@ -188,5 +188,35 @@ return array(
 #### admin
 后台导航是自动在后台渲染，后台导航的作用就是供模块后台管理程序的使用。一旦管理某个模块的时候，程序会自动创建模块导航，但是后台界面上，只会显示一级导航。
 ### 模块区块
-module.php增加配置<code>'block' => 'block.php'</code>。 config目录下创建block.php。  
- 
+module.php增加配置<code>'block' => 'block.php'</code>。 config目录下创建block.php。 
+<pre>
+  return array(
+    'block-a' => array(
+      'title' => __('document block a'),          // __翻译函数
+      'description' => __('document block a'),
+      'render' => array('block', 'blocka'),      // param : {class}, {method}
+      'template' => 'block-a'                    // template文件名，文件位置是在template/block/
+    ),
+    'block-b' => array(
+      'title' => __('document block b'),
+      'description' => __('document block b'),
+      'render' => array('block', 'blockb'),
+      'template' => 'block-b',
+      'config' => array(                       // 后台区块配置    
+        'config1' => array(
+          'title' => 'config1',
+          'description' => 'this config description',
+          'value' => 'value1'
+        ),
+        'config2' => array(
+          'title' => 'config2',
+          'description' => 'this config description',
+          'edit' => 'checkbox', 
+          'value' => 1
+        )
+      )
+    )
+  ); 
+</pre>
+<strong>区块名字</strong>，在模块安装或者更新过后，在表<code>core_block</code>中的真正的名字是<code>{module name}-{block name}</code>，也就是说区块真正的名字是模块名+配置里面的名字。
+区块可配置， 一旦区块多了<code>config</code>属性，便可以在后台<code>setting->block->{module name}->edit</code>进行配置编辑。
