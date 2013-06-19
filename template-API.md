@@ -120,3 +120,7 @@ $this->i18nTheme('main');
 $this->i18nTheme('main', 'default');
 $this->i18nTheme('main', null, 'en');
 </pre>
+
+#### 系统翻译 （以中文为例）
+1. `usr/locale`下面创建`zh-CN`，就能在`SEETING->system->Configurations`看到语言选择。
+
