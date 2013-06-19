@@ -122,5 +122,13 @@ $this->i18nTheme('main', null, 'en');
 </pre>
 
 #### 系统翻译 （以中文为例）
-1. `usr/locale`下面创建`zh-CN`，就能在`SEETING->system->Configurations`看到语言选择。
-
+1. `usr/locale`下面创建`zh-CN`，就能在`SEETING->system->Configurations`看到语言选择，选择zh-CN。
+1. 创建`zh-CN/main.csv`
+<pre>
+Edit,编辑
+</pre>
+清楚系统缓存后，进入后台首页，就能看见`edit`被翻译成'编辑'了。
+1. 模块翻译，结构如下
+<pre>
+{module name}/locale/zh-CN/main.csv
+</pre>
