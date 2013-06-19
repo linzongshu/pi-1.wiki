@@ -67,6 +67,7 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
   * [Course 11: Pi Engine Mechanism](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism)
 
 # Front-end
+  * [Course Schedule]()
   * Theme
    * [concept and compose](https://github.com/pi-engine/pi/wiki/concept-and-compose)
    * [file structor and file explain](https://github.com/pi-engine/pi/wiki/file-structor-and-file-explain)
@@ -78,7 +79,7 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
    * step by step
    * advanced
   * standard
-  * API
+  * [API](https://github.com/pi-engine/pi/wiki/template-API)
   * Backbone
    * [form validate demo](https://github.com/pi-engine/pi/wiki/Js-Backbone-demo)
 
