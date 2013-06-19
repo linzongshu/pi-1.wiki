@@ -1,6 +1,23 @@
-<style>
-p {text-indent:2em;}
-</style>
+### 模板中常用到的视图API
+1. `asset load`
+1. `blocks`
+1. `config`
+1. `d`
+1. `escape`
+1. `form`
+1. `headTitle`
+1. `headMeta`
+1. `i18nTheme`
+1. `i18nModule`
+1. `nav`
+1. `paginationControl`
+1. `template`
+1. `templateComponent`
+1. `url`
+1. `widget`
+
+
+
 ### Pi::config()
 这个方法能能操作`var/config`目录下的文件.
 #### 参数
