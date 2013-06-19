@@ -53,7 +53,11 @@ $this->headLink()->appendStylesheet('/path/to/some/styles.css', '', 'IE 8');  //
 $this->headLink()->appendStylesheet('/path/to/some/styles.css', '', 'lt IE 8');  //小于ie8
 $this->headScript()->appendFile('file.js', 'text/javascript', array('conditional' => 'IE 8')); 
 </pre> 
-
+### blocks
+读出一个页面8个区域的所有区块。一般出现在`{theme name}/template/layout-front.phtml`。然后引入到页面中去。
+<pre>
+$blocks = $this->blocks();  // d($blocks);
+</pre>
 ### Pi::config()
 这个方法能能操作`var/config`目录下的文件.
 #### 参数
@@ -73,6 +77,8 @@ $this->headScript()->appendFile('file.js', 'text/javascript', array('conditional
 Pi::config('theme')
 Pi::config('environment')
 Pi::config('charset')
+Pi::config('keywords', 'meta')
+....
 </pre>
  
 
