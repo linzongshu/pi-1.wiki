@@ -19,3 +19,19 @@
     * Backbone
 
 ### 模板常用API
+1. `asset load`：静态资源加载
+1. `blocks`：页面区块获取 
+1. `config`：配置获取
+1. `d`：调试
+1. `escape`：html代码过滤
+1. `form`：表单
+1. `headTitle`：页面title
+1. `headMeta`：页面meta标签
+1. `i18nTheme`： 主题翻译
+1. `i18nModule`： 模块翻译
+1. `nav`：导航
+1. `paginationControl`：分页
+1. `template`：模板
+1. `templateComponent`：模板组件
+1. `url`
+1. `widget`: 单个区块获取
