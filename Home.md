@@ -67,7 +67,7 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
   * [Course 11: Pi Engine Mechanism](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism)
 
 # Front-end
-  * [Course Schedule]()
+  * [Course Schedule](https://github.com/pi-engine/pi/wiki/front-end-course-schedule)
   * Theme
    * [concept and compose](https://github.com/pi-engine/pi/wiki/concept-and-compose)
    * [file structor and file explain](https://github.com/pi-engine/pi/wiki/file-structor-and-file-explain)
