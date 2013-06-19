@@ -16,7 +16,43 @@
 1. `url`
 1. `widget`
 
+### asset
+<pre>
+$this->assetModule('css/front.css')    //返回当前模块下的静态文件路径
+$this->assetTheme('css/style.css')     //返回当前主题下的静态文件路径
+$this->assetModule('css/front.css', 'system')  //返回’system‘模块下的静态文件路径
+$this->css($this->assetModule('css/front.css'))   //加载css
+$this->css($this->assetModule('css/front.css'), 'append'); //默认append模式
+$this->css($this->assetTheme('css/style.css'), 'prepend');  //引入到前面
+$this->css(array());                    //同时引入多个
+$this->js()  //与css同理
 
+&lt;!-- 框架引用 --&gt;
+$this->jQuery();    //引入jQuery
+$this->jQuery('extension/fileupload.js');   //引入jQuery  fileupload.js
+
+$this->Backbone();  //引入 underscore.js backbone.js
+
+$this->bootstrap('css/font-awesome.css');  //加载bootstrap.min.css font-awesome.css
+$this->bootstrap(array(
+));
+$this->bootstrap(array(
+), false);   //不加载bootstrap.min.css
+
+&lt;!-- 页面底部引入js文件 --&gt;
+$this->footScript()->appendFile('file1.js')->appendFile('file2.js');
+
+&lt;!-- 区块脚本 --&gt;
+&lt;?php $this-&gt;footScript()-&gt;captureStart(); ?&gt;
+alert('多次引用，但是我只会被加载一次');
+&lt;?php $this-&gt;footScript()-&gt;captureTo('multiple'); ?&gt;
+
+
+&lt;!-- ie条件引用 --&gt;
+$this->headLink()->appendStylesheet('/path/to/some/styles.css', '', 'IE 8');  //ie8才引入
+$this->headLink()->appendStylesheet('/path/to/some/styles.css', '', 'lt IE 8');  //小于ie8
+$this->headScript()->appendFile('file.js', 'text/javascript', array('conditional' => 'IE 8')); 
+</pre> 
 
 ### Pi::config()
 这个方法能能操作`var/config`目录下的文件.
