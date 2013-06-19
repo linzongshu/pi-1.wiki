@@ -84,7 +84,6 @@ Pi::config('keywords', 'meta')
 ### d
 在页面footer处有个debug,点开就能看见调试的变量
 <pre>
-
 d($var);
 </pre>
 ### escape
@@ -110,12 +109,13 @@ $this->headMeta()->appendName('{name}', '{content}');
 
 ### i18nTheme
 加载主题翻译文件
+
 1. 创建{theme name}/locale/{language}/{file name}.csv
 1. 模板中需要翻译的变量都使用<code>&lt;?php _e({value}); ?&gt;</code>
 1. 加载翻译文件的代码，一般放在模板的顶部
+
 <pre>
 I18nTheme(string $domain, string $theme = null, string $locale = null)
- 
 $this->i18nTheme('main');
 $this->i18nTheme('main', 'default');
 $this->i18nTheme('main', null, 'en');
