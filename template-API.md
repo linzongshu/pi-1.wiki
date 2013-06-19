@@ -1,10 +1,11 @@
 ### Pi::config()
 这个方法能能操作`var/config`目录下的文件.
 #### 参数
- `name`
- 配置名称
- `domain`
- 配置位置，默认值，`general`，
+ **name**
+ 配置名称。
+
+ **domain**
+ 配置位置，默认值，`general`。
 #### 返回值
 根据名字返回的数据就是`config`表里`category => general`，`module => system`，如果没有传参数`name`,则返回`Pi\Application\Config`处理器，帮助你操作配置数据。
 1. 返回`var/config/engine.php`里面的数据
