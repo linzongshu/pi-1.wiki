@@ -132,3 +132,11 @@ Edit,编辑
 <pre>
 {module name}/locale/zh-CN/main.csv
 </pre>
+### navigation
+
+### nav
+<pre>
+$navigation = $this->nav('front');
+$navigation = $this->nav('front', array('cache_ttl' => null, 'cache_level' => 'role'))
+</pre>
+这个类来加载全局导航，它会从`core_config`表读取数据，通过调用`navigation`来输出导航。用户可以通过后台定制自己想要的导航，`operation->system->navigations`，然后设置全局默认的导航。
