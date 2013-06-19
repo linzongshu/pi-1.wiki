@@ -132,6 +132,7 @@ Edit,编辑
 <pre>
 {module name}/locale/zh-CN/main.csv
 </pre>
+
 ### navigation
 
 ### nav
