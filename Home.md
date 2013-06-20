@@ -79,6 +79,8 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
    * step by step
    * advanced
   * standard
+   * [css](https://github.com/pi-engine/pi/wiki/css-standard)
+   * [js]
   * [API](https://github.com/pi-engine/pi/wiki/template-API)
   * Backbone
    * [form validate demo](https://github.com/pi-engine/pi/wiki/Js-Backbone-demo)
