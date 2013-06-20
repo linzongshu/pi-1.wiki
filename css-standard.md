@@ -54,7 +54,7 @@ h3 {
 </pre>
 11. 中文特殊字体,通过英文、unicode 这种形式来表达中文字体
 <pre>
-font-family: '\5FAE\8F6F\96C5\9ED1', 'Microsoft Yahei'
+font-family: '\5FAE\8F6F\96C5\9ED1', 'Microsoft Yahei';
 </pre>
 unicode计算方法：使用chrome或firefox调试插件，直接在console控制台中输入  escape('宋体')，可返回一串字符串："%u5B8B%u4F53" 将其改写为 “\5B8B\4F53″ ，这就是宋体的 Unicode 编码 啦。
 
