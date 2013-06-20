@@ -80,7 +80,7 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
    * advanced
   * standard
    * [css](https://github.com/pi-engine/pi/wiki/css-standard)
-   * [js]
+   * js
   * [API](https://github.com/pi-engine/pi/wiki/template-API)
   * Backbone
    * [form validate demo](https://github.com/pi-engine/pi/wiki/Js-Backbone-demo)
