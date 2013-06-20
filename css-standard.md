@@ -46,7 +46,12 @@ h3 {
 &nbsp;&nbsp;line-height: 1.2;
 }
 </pre>
-
+10. 颜色要简写
+<pre>
+.black {
+  color: #000;
+}
+</pre>
 
 
 ### css 命名规范
