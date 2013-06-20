@@ -71,14 +71,14 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
   * Theme
    * [concept and compose](https://github.com/pi-engine/pi/wiki/concept-and-compose)
    * [file structor and file explain](https://github.com/pi-engine/pi/wiki/file-structor-and-file-explain)
-   * step by step
-   * advanced
+   * Step by step
+   * Advanced
   * Module
-   * [concept and compose](https://github.com/pi-engine/pi/wiki/module-concept-and-compose)
-   * [file structor and file explain](https://github.com/pi-engine/pi/wiki/module-file)
-   * step by step
-   * advanced
-  * standard
+   * [Concept and compose](https://github.com/pi-engine/pi/wiki/module-concept-and-compose)
+   * [File structor and file explain](https://github.com/pi-engine/pi/wiki/module-file)
+   * Step by step
+   * Advanced
+  * Standard
    * [css](https://github.com/pi-engine/pi/wiki/css-standard)
    * js
   * [API](https://github.com/pi-engine/pi/wiki/template-API)
