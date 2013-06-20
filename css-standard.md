@@ -18,7 +18,7 @@ color: #e5e5e5;
 4. 文件编码使用UTF-8 (no BOM). 
 5. 0后面不能带单位
 <pre>
-margin:0;
+margin: 0;
 </pre>
 6. 每一个声明后面都要加`;`
 <pre>
@@ -27,7 +27,16 @@ margin:0;
 &nbsp;&nbsp;height: 100px;
 }
 </pre>
-
+7. 属性和值之间要有1个空格
+<pre>
+color: #333;
+</pre>
+8. 声明一个大的区域
+<pre>
+.block {      
+ margin-bottom: 10px;
+}
+</pre>
 
 
 
