@@ -172,3 +172,15 @@ $block = $this->template('block');
 include $this->templateComponent('form');
 </pre>
 
+### url
+生成url
+
+Object url(string $name = null, array $params = array(), array $options = array(), boolean $reuseMatchedParams = false)<br>
+name<br>
+路由名字，`default `for front-end, `admin ` for admin-end, `home ` for homepage and `feed` for feed section
+<pre>
+$this->url('default', array('module' => 'demo', 'controller' => 'test'));
+$this->url('', array('module' => 'demo', 'controller' => 'index', 'action' => 'index'));
+$this->url('admin', array('controller' => 'index', 'action' => 'index'));
+</pre>
+
