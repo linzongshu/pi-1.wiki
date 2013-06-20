@@ -33,8 +33,8 @@ color: #333;
 </pre>
 8. 声明一个大的区域
 <pre>
-.block {      
- margin-bottom: 10px;
+.block&nbsp;{
+&nbsp;&nbsp;margin-bottom: 10px;
 }
 </pre>
 
