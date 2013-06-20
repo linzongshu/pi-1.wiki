@@ -184,3 +184,8 @@ $this->url('', array('module' => 'demo', 'controller' => 'index', 'action' => 'i
 $this->url('admin', array('controller' => 'index', 'action' => 'index'));
 </pre>
 
+### widget
+输出已有的区块
+<pre>
+$this->widget('{block name}')
+</pre>
