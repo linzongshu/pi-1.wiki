@@ -85,7 +85,7 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
    * phtml
   * [API](https://github.com/pi-engine/pi/wiki/template-API)
   * Backbone
-   * [form validate demo](https://github.com/pi-engine/pi/wiki/Js-Backbone-demo)
+   * [Form validate demo](https://github.com/pi-engine/pi/wiki/Js-Backbone-demo)
 
 # Projects
 * Module list
