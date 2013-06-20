@@ -66,7 +66,7 @@ font-family: '\5FAE\8F6F\96C5\9ED1', 'Microsoft Yahei';
 unicode计算方法：使用chrome或firefox调试插件，直接在console控制台中输入  escape('宋体')，可返回一串字符串："%u5B8B%u4F53" 将其改写为 “\5B8B\4F53″ ，这就是宋体的 Unicode 编码 啦。
 
 ### css 命名规范
-1. 主题css
+1. **主题**<br>
 <pre>
 /* base */
 .body { 
@@ -111,7 +111,7 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 </pre>
 提醒：一个主题一般就包括以上部分，将相应部分的css写在相应的部分。
 
-2. 模块css
+2. **模块**<br>
 <pre>
 /* common */;
 .article-mb {
@@ -164,13 +164,11 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 .{module name}-{block name}-{what} {
 }
 </pre>
-
 提醒：模块的css主要包括模块页面级的css，模块通用的css，以及模块的区块的css，请一定按照以上的规则书写css。
+
 ### 文件划分及命名规范
-1. 主题css
-
+1. **主题**<br>
 主题的css一般就一个文件`style.css`
-2. 模块css
-
+2. **模块**<br>
 开发模块的时候分为前后台，前台的样式文件名字取为`front.css`，后台一般使用bootstrap就能完成任务，如果需要定制样式，取名叫
 `admin.css`
