@@ -16,6 +16,8 @@
 1. `url`
 1. `widget`
 
+提醒：源码文件夹在`lib/pi/View/Helper/`
+
 ### asset
 <pre>
 $this->assetModule('css/front.css')    //返回当前模块下的静态文件路径
@@ -149,3 +151,9 @@ $navigation = $this->nav('front');
 $navigation = $this->nav('front', array('cache_ttl' => null, 'cache_level' => 'role'))
 </pre>
 这个类来加载全局导航，它会从`core_config`表读取数据，通过调用`navigation`来输出导航。用户可以通过后台定制自己想要的导航，`operation->system->navigations`，然后设置全局默认的导航。
+
+### paginationControl
+<pre>
+echo $this->paginationControl($paginator, 'Sliding', 'paginator', array('class'=> '{}'));
+</pre>
+第四个参数是个分页模板赋值一个类
