@@ -154,6 +154,7 @@ $navigation = $this->nav('front', array('cache_ttl' => null, 'cache_level' => 'r
 
 ### paginationControl
 <pre>
-echo $this->paginationControl($paginator, 'Sliding', 'paginator', array('class'=> '{}'));
+echo $this->paginationControl($paginator, 'Sliding', 'paginator');
+echo $this->paginationControl($paginator, 'Sliding', 'paginator', array('class'=> '{classname}'));
 </pre>
-第四个参数是个分页模板赋值一个类
+第四个参数是个分页模板赋值一个类，可以去掉。具体程序是如何分页，请看[pagination](https://github.com/pi-engine/pi/wiki/Dev.Module-Pagination)。
