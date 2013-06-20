@@ -158,3 +158,17 @@ echo $this->paginationControl($paginator, 'Sliding', 'paginator');
 echo $this->paginationControl($paginator, 'Sliding', 'paginator', array('class'=> '{classname}'));
 </pre>
 第四个参数是个分页模板赋值一个类，可以去掉。具体程序是如何分页，请看[pagination](https://github.com/pi-engine/pi/wiki/Dev.Module-Pagination)。
+
+### template
+找一个模板的位置，然后include在页面里面。
+<pre>
+echo $this->template('{module name}:admin/{template name}');
+$block = $this->template('block');
+</pre>
+
+### templateComponent
+调用`system`模块里面的组件
+<pre>
+include $this->templateComponent('form');
+</pre>
+
