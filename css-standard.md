@@ -105,8 +105,8 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 .footer {
 }
 ...
-/* index page */
-/* detail page */
+/* article module custom */
+/* widget module custom */
 ...
 </pre>
 提醒：一个主题一般就包括以上部分，将相应部分的css写在相应的部分。
@@ -167,3 +167,8 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 
 提醒：模块的css主要包括模块页面级的css，模块通用的css，以及模块的区块的css，请一定按照以上的规则书写css。
 ### 文件划分及命名规范
+1. 主题css
+主题的css一般就一个文件`style.css`
+2. 模块css
+开发模块的时候分为前后台，前台的样式文件名字取为`front.css`，后台一般使用bootstrap就能完成任务，如果需要定制样式，取名叫
+`admin.css`
