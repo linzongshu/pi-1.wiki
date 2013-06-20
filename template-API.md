@@ -176,7 +176,7 @@ include $this->templateComponent('form');
 生成url
 
 Object url(string $name = null, array $params = array(), array $options = array(), boolean $reuseMatchedParams = false)<br>
-name<br>
+**name**<br>
 路由名字，`default `for front-end, `admin ` for admin-end, `home ` for homepage and `feed` for feed section
 <pre>
 $this->url('default', array('module' => 'demo', 'controller' => 'test'));
