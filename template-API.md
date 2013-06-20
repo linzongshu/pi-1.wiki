@@ -185,7 +185,7 @@ $this->url('admin', array('controller' => 'index', 'action' => 'index'));
 </pre>
 
 ### widget
-输出已有的区块
+输出已有的区块,区块表在`core_block`中
 <pre>
 $this->widget('{block name}')
 </pre>
