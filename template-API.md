@@ -134,6 +134,14 @@ Edit,编辑
 </pre>
 
 ### navigation
+`navigation`加载指定的导航
+参数：`name`，`options`。name可以是'front',或者是表`core_navigation_node`里面的名字。options设置导航缓存。
+<pre>
+$this->navigation('front')->render();
+$this->navigation('{module name}-front')->render();
+$this->navigation('front')->render(array('cache_ttl' => 86400, 'cache_level' => none, 'cache_id'    =>'nav_system'));
+</pre>
+注意：`core_navigation_node`里面的数据的增加是在模块的`config/navigation.php`文件里。
 
 ### nav
 <pre>
