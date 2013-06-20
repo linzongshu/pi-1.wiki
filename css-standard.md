@@ -37,7 +37,15 @@ color: #333;
 &nbsp;&nbsp;margin-bottom: 10px;
 }
 </pre>
-
+9. 声明多个
+<pre>
+h1,
+h2,
+h3 {
+&nbsp;&nbsp;font-weight: normal;
+&nbsp;&nbsp;line-height: 1.2;
+}
+</pre>
 
 
 
