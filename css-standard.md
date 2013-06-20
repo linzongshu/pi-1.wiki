@@ -49,7 +49,7 @@ h3 {
 10. 颜色要简写
 <pre>
 .black {
-  color: #000;
+&nbsp;&nbsp;color: #000;
 }
 </pre>
 
