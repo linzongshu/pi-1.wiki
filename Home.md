@@ -69,8 +69,8 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
 # Front-end
   * [Course Schedule](https://github.com/pi-engine/pi/wiki/front-end-course-schedule)
   * Theme
-   * [concept and compose](https://github.com/pi-engine/pi/wiki/concept-and-compose)
-   * [file structor and file explain](https://github.com/pi-engine/pi/wiki/file-structor-and-file-explain)
+   * [Concept and compose](https://github.com/pi-engine/pi/wiki/concept-and-compose)
+   * [File structor and file explain](https://github.com/pi-engine/pi/wiki/file-structor-and-file-explain)
    * Step by step
    * Advanced
   * Module
