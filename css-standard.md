@@ -89,7 +89,6 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 /* navigation */
 .nav {
 }
-.nav-
 ...
 /* zone */
 .pi-zone-1 {
