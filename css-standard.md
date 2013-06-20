@@ -125,7 +125,6 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
   border-top: 1px dashed #d5d5d5;
 }
 ...
-
 /* block */;
 .article-hottopic {
 }
@@ -133,7 +132,6 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 }
 .article-hottopic-title {
 }
-
 /* list page */;
 .article-list-item {
 }
@@ -142,20 +140,17 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 .article-list-posttime { 
 }
 ...
-
 /* detail page */;
 .article-detail-title {
 }
 .article-detail-p {
 }
 ... 
-
 /* classify page */
 .article-classify-item {
 }
 .article-classify-posttime {
 }
-
 /* search page */
 .article-search-item {
 }
@@ -165,11 +160,10 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 }
 //以上命名规范参照这个形式
 .{module name}-{page name}-{what} {
-  
 }
 .{module name}-{block name}-{what} {
-  
 }
 </pre>
 
+提醒：模块的css主要包括模块页面级的css，模块通用的css，以及模块的区块的css，请一定按照以上的规则书写css。
 ### 文件划分及命名规范
