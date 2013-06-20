@@ -52,11 +52,65 @@ h3 {
 &nbsp;&nbsp;color: #000;
 }
 </pre>
-11. 中文特殊字体,通过英文、unicode 这种形式来表达中文字体
+11. 多级使用`-`
+<pre>
+.block {
+}
+.block-header {
+}
+</pre>
+12. 中文特殊字体,通过英文、unicode 这种形式来表达中文字体
 <pre>
 font-family: '\5FAE\8F6F\96C5\9ED1', 'Microsoft Yahei';
 </pre>
 unicode计算方法：使用chrome或firefox调试插件，直接在console控制台中输入  escape('宋体')，可返回一串字符串："%u5B8B%u4F53" 将其改写为 “\5B8B\4F53″ ，这就是宋体的 Unicode 编码 啦。
 
 ### css 命名规范
+1. 主题css
+<pre>
+/* base */
+.body { 
+}
+....
+/* common */
+.list {
+}
+...
+/* layout */
+.span1 {
+}
+...
+/* header */
+.header {
+}
+.user-link {
+}
+...
+/* navigation */
+.nav {
+}
+.nav-
+...
+/* zone */
+.pi-zone-1 {
+}
+.pi-zone-2 {
+}
+...
+/* block */
+.block {
+}
+...
+/* footer */
+.footer {
+}
+...
+/* index page */
+/* detail page */
+...
+</pre>
+提醒：一个主题一般就包括以上部分，将相应部分的css写在相应的部分。
+
+2. xx
+
 ### 文件划分及命名规范
