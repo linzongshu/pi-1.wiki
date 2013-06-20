@@ -59,7 +59,7 @@ h3 {
 .block-header {
 }
 </pre>
-12. 中文特殊字体,通过英文、unicode 这种形式来表达中文字体
+12. 中文特殊字体,通过英文、unicode 这种形式来表达中文字体，禁止出现中文！
 <pre>
 font-family: '\5FAE\8F6F\96C5\9ED1', 'Microsoft Yahei';
 </pre>
@@ -111,6 +111,65 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 </pre>
 提醒：一个主题一般就包括以上部分，将相应部分的css写在相应的部分。
 
-2. xx
+2. 模块css
+<pre>
+/* common */;
+.article-mb {
+  margin-bottom: 5px;
+}
+.article-mb-large {
+  margin-bottom: 10px;
+}
+.article-hr {
+  height: 0;
+  border-top: 1px dashed #d5d5d5;
+}
+...
+
+/* block */;
+.article-hottopic {
+}
+.article-hottopic-p {
+}
+.article-hottopic-title {
+}
+
+/* list page */;
+.article-list-item {
+}
+.article-list-title {
+}
+.article-list-posttime { 
+}
+...
+
+/* detail page */;
+.article-detail-title {
+}
+.article-detail-p {
+}
+... 
+
+/* classify page */
+.article-classify-item {
+}
+.article-classify-posttime {
+}
+
+/* search page */
+.article-search-item {
+}
+.article-search-title {
+}
+.article-search-time {
+}
+//以上命名规范参照这个形式
+.{module name}-{page name}-{what} {
+  
+}
+.{module name}-{block name}-{what} {
+  
+}
+</pre>
 
 ### 文件划分及命名规范
