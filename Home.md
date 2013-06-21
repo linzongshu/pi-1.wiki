@@ -77,7 +77,7 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
    * [Concept and compose](https://github.com/pi-engine/pi/wiki/module-concept-and-compose)
    * [File structor and file explain](https://github.com/pi-engine/pi/wiki/module-file)
    * Step by step
-   * Advanced
+   * [Advanced](https://github.com/pi-engine/pi/wiki/Theme-advance)
   * Standard
    * [css](https://github.com/pi-engine/pi/wiki/css-standard)
    * js
