@@ -1,6 +1,4 @@
-Pi Engine is started as the next generation of Xoops and developed as a successor to Xoops. 
-
-Pi Team is highly inspired by the Xoops led by onokazu (Ono Kazumi), skalpa and phppp (Taiwen Jiang, or D.J.) successively since 2001 and will continue to support and promote Xoops.
+Pi Engine is started as the next generation of Xoops and developed as a successor to Xoops by Taiwen Jiang (Xoops Project Lead and Dev Lead), Marc Desrousseaux (Xoops QA Lead), Hossein Azizabadi (Xoops Persian Lead), Kris (Xoops Council Member and Xoops France Lead), etc. Pi Team is highly inspired by the Xoops led by onokazu (Ono Kazumi), skalpa and phppp (Taiwen Jiang, or D.J.) successively since 2001 and will continue to support and promote Xoops.
 
 All Xoopsers and open source contributors are welcome.
 
@@ -92,4 +90,3 @@ Development Practice
 --------------------
 
 Beyond production and application, the Engine also strives to be strictly standard compliant, check out [Pi Coding Standars](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standards).
-
