@@ -26,3 +26,16 @@
   ...
 </pre>
 注意：要生效的话，必须先`asset`操作然后清除后台的`asset`缓存即可以生效。还有就是如果覆盖的是模块区块的模板，比如上面这个demo，在引入css的时候，一定要指明第二个参数模块名字。
+### 区块模板
+一个主题下一般都会有区块模板，或者为了适应不同区域下，区块的不同样式，也可以做多个区块模板。
+<pre>
+//block.phtml
+&lt;div class="block"&gt;
+   &lt;div class="block-header"&gt;&lt;/div&gt;
+&lt;/div>
+</pre>
+<pre>
+//block-noheader.phtml
+&lt;div class="block-noheader"&gt;&lt;/div&gt;
+</pre>
+如何制作主题block模板可以参考theme教程。然后在主题下的`layout-front.phtml`根据需求，引入不同的block模板。
