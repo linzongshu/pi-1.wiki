@@ -7,3 +7,19 @@
 </pre>
 
 ### 主题覆盖模块开发者模板及 asset 文件
+主题开发者可以在主题下面覆盖模块的模板，特别是widget模块，以覆盖widget模块的slideshow为demo。
+
+1. 在当前theme下面创建`module widget`。
+<pre>
+├── asset/
+│     └── css/
+│         └── focus-pic.css
+├── template/
+│     ├── block/
+│         └── __carousel-slideshow.phtml
+</pre>
+
+1. 修改主题下的模块代码。
+<pre>
+</pre>
+注意：要生效的话，必须先发布后清楚后台的`asset`的缓存。
