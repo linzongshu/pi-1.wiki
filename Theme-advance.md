@@ -21,5 +21,8 @@
 
 1. 修改主题下的模块代码。
 <pre>
+&lt;?php
+  $this->css($this->assetModule('asset/css/focus-pic.css', 'widget'));
+  ...
 </pre>
-注意：要生效的话，必须先发布后清楚后台的`asset`的缓存。
+注意：要生效的话，必须先发布后清楚后台的`asset`的缓存及可以生效。还有就是如果是覆盖的模块的区块的模板，比如上面这个demo，在引入css的时候，一定要指明第二个参数模块名字。
