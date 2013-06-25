@@ -81,7 +81,7 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
   * Standard
    * [css](https://github.com/pi-engine/pi/wiki/css-standard)
    * js
-   * html
+   * [html](https://github.com/pi-engine/pi/wiki/Standard-html)
    * phtml
   * [API](https://github.com/pi-engine/pi/wiki/template-API)
   * Backbone
