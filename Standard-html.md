@@ -79,3 +79,11 @@ space  &amp;nbsp;
 &lt;input type="text" class="input-small"&gt;
 &lt;img src=""&gt;
 </pre>
+
+1. 每一个区块，子元素都换行
+<pre>
+&lt;ul&gt;
+&nbsp;&nbsp;&lt;li&gt;列表1
+&nbsp;&nbsp;&lt;li&gt;列表2
+&lt;/ul&gt;
+</pre>
