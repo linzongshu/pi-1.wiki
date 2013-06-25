@@ -50,7 +50,7 @@ space  &amp;nbsp;
 &nbsp;&nbsp;&lt;option&gt;
 &nbsp;&nbsp;&lt;option&gt;
 &lt;/select&gt;<br>
-&lt;select&gt;
+&lt;table&gt;
 &nbsp;&nbsp;&lt;thead&gt;
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;
@@ -62,5 +62,5 @@ space  &amp;nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;
-&lt;/select&gt;
+&lt;/table&gt;
 </pre>
