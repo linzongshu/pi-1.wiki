@@ -64,3 +64,12 @@ space  &amp;nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;
 &lt;/table&gt;
 </pre>
+
+1. 样式和脚本标签去掉`type`属性
+<pre>
+&lt;link rel="stylesheet" href="//www.google.com/css/maia.css"&gt;
+&lt;script src=""&gt;&lt;/script&gt;
+&lt;script&gt;
+...
+&lt;/script&gt;
+</pre>
