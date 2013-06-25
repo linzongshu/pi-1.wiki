@@ -43,4 +43,7 @@ space  &amp;nbsp;
 &lt;!-- p标签后面如果跟的是address, article, aside, blockquote, dir, div, dl, fieldset, footer, form, h1, h2, h3, h4, h5, h6, header, hgroup, hr, main, menu, nav, ol, p, pre, section, table, or ul，或者是最后一个子元素 --&gt;
 &lt;p&gt;
 &lt;div&gt;&lt;/div&gt;
+&lt;div&gt;
+&nbsp;&nbsp;&lt;p&gt;
+&lt;/div&gt;
 </pre>
