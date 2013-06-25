@@ -27,3 +27,20 @@
 &      &amp;amp;
 space  &amp;nbsp;
 </pre>
+
+1. 省略部分标签
+<pre>
+&lt;ul&gt;
+&nbsp;&nbsp;&lt;li&gt;
+&nbsp;&nbsp;&lt;li&gt;
+&lt;/ul&gt;<br>
+&lt;dl&gt;
+&nbsp;&nbsp;&lt;dd&gt;
+&nbsp;&nbsp;&lt;dt&gt;
+&nbsp;&nbsp;&lt;dd&gt;
+&nbsp;&nbsp;&lt;dt&gt;
+&lt;/dl&gt;<br>
+&lt;!-- p标签后面如果跟的是address, article, aside, blockquote, dir, div, dl, fieldset, footer, form, h1, h2, h3, h4, h5, h6, header, hgroup, hr, main, menu, nav, ol, p, pre, section, table, or ul，或者是最后一个子元素 --&gt;
+&lt;p&gt;
+&lt;div&gt;&lt;/div&gt;
+</pre>
