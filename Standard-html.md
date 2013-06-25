@@ -73,3 +73,9 @@ space  &amp;nbsp;
 ...
 &lt;/script&gt;
 </pre>
+
+1. 属性值都用双引号
+<pre>
+&lt;input type="text" class="input-small"&gt;
+&lt;img src=""&gt;
+</pre>
