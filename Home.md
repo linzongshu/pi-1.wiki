@@ -83,7 +83,7 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
    * [css](https://github.com/pi-engine/pi/wiki/css-standard)
    * [js](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
    * [html](https://github.com/pi-engine/pi/wiki/Standard-html)
-   * phtml
+   * [phtml](https://github.com/pi-engine/pi/wiki/Standard-phtml)
   * [API](https://github.com/pi-engine/pi/wiki/template-API)
   * Backbone
    * [Form validate demo](https://github.com/pi-engine/pi/wiki/Js-Backbone-demo)
