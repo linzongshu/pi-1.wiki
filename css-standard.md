@@ -31,7 +31,7 @@ margin: 0;
 <pre>
 color: #333;
 </pre>
-8. 声明一个大的区域
+8. 声明单个区块：最后一个选择器与`{`之间有一个空格。
 <pre>
 .block&nbsp;{
 &nbsp;&nbsp;margin-bottom: 10px;
@@ -52,7 +52,7 @@ h3 {
 &nbsp;&nbsp;color: #000;
 }
 </pre>
-11. 多级使用`-`
+11. 层级使用`-`
 <pre>
 .block {
 }
