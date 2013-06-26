@@ -39,7 +39,7 @@
  |                                             |
  |            ／  module custom render         |
  |    content                                  |
- |            ﹨  widget module render         |            --&gt; block body
+ |            ﹨  widget module rendehttps://github.com/pi-engine/pi/wiki/Page-structor/_edit#r         |            --&gt; block body
  |                                             |
  |                                             |
  |                                             |
@@ -56,3 +56,10 @@
 1. 页脚
 
 ### 内容提取
+1. 顶部: 一般都是写死的静态html代码。
+1. 导航
+   * 程序定制`$this->nav`。
+   * 静态html代码。
+1. 面包屑：通过程序判断是否在页面中输出面包屑。
+1. 页面主题内容
+   
