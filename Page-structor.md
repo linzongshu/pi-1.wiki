@@ -37,8 +37,9 @@
  |                                             |
  |                                             |
  |                                             |
- |                                             |
- |                 content                     |            --&gt; block body
+ |            ／  module custom render         |
+ |    content                                  |
+ |            ﹨  widget module render         |            --&gt; block body
  |                                             |
  |                                             |
  |                                             |
