@@ -69,7 +69,9 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 1. **主题**<br>
 <pre>
 /* Base */
-.body { 
+body { 
+}
+p {
 }
 ....
 /* Common */
