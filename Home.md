@@ -81,7 +81,7 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
    * [Advanced](https://github.com/pi-engine/pi/wiki/Module-advance)
   * Standard
    * [css](https://github.com/pi-engine/pi/wiki/css-standard)
-   * js
+   * [js](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
    * [html](https://github.com/pi-engine/pi/wiki/Standard-html)
    * phtml
   * [API](https://github.com/pi-engine/pi/wiki/template-API)
