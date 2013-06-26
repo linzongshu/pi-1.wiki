@@ -68,51 +68,55 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 ### css 命名规范
 1. **主题**<br>
 <pre>
-/* base */
+/* Base */
 .body { 
 }
 ....
-/* common */
+/* Common */
 .list {
 }
 ...
-/* layout */
+/* Layout */
 .span1 {
 }
 ...
-/* header */
+/* Header */
 .header {
 }
 .user-link {
 }
 ...
-/* navigation */
+/* Navigation */
 .nav {
 }
 ...
-/* zone */
+/* Zone */
 .pi-zone-1 {
 }
 .pi-zone-2 {
 }
 ...
-/* block */
+/* Block */
 .block {
 }
 ...
-/* footer */
+/* Footer */
 .footer {
 }
 ...
-/* article module custom */
-/* widget module custom */
+/* Article module custom */
+/* Widget module custom */
 ...
 </pre>
-提醒：一个主题一般就包括以上部分，将相应部分的css写在相应的部分。
+提醒：
+  1. 一个主题一般就包括以上部分，将相应部分的css写在相应的部分。
+  1. 对于主题定制模块的样式也可以写在`{theme name}/module/asset/css/`文件夹下。
+  1. Base主要包含一些html标签重置样式
+  1. Common样式主要包含列表，按钮，表单，提示信息等样式。
 
 2. **模块**<br>
 <pre>
-/* common */;
+/* Common */;
 .article-mb {
 &nbsp;&nbsp;margin-bottom: 5px;
 }
@@ -124,14 +128,14 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 &nbsp;&nbsp;border-top: 1px dashed #d5d5d5;
 }
 ...
-/* block */;
+/* Block */;
 .article-hottopic {
 }
 .article-hottopic-p {
 }
 .article-hottopic-title {
 }
-/* list page */;
+/* List page */;
 .article-list-item {
 }
 .article-list-title {
@@ -139,18 +143,18 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 .article-list-posttime { 
 }
 ...
-/* detail page */;
+/* Detail page */;
 .article-detail-title {
 }
 .article-detail-p {
 }
 ... 
-/* classify page */
+/* Classify page */
 .article-classify-item {
 }
 .article-classify-posttime {
 }
-/* search page */
+/* Search page */
 .article-search-item {
 }
 .article-search-title {
