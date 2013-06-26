@@ -39,7 +39,7 @@
  |                                             |
  |            ／  module custom render         |
  |    content                                  |
- |            ﹨  widget module rendehttps://github.com/pi-engine/pi/wiki/Page-structor/_edit#r         |            --&gt; block body
+ |            ﹨  widget module render         |            --&gt; block body
  |                                             |
  |                                             |
  |                                             |
