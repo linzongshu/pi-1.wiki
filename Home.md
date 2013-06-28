@@ -98,3 +98,4 @@ _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
   * [Tag](https://github.com/pi-engine/pi/wiki/Module.tag)
   * [_User_](https://github.com/pi-engine/pi/wiki/Module.user)
   * [Widget](https://github.com/pi-engine/pi/wiki/Module.widget)
+  * [Article]
