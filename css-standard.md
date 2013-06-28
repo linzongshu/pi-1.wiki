@@ -133,7 +133,6 @@ p {
 &nbsp;&nbsp;border-top: 1px dashed #d5d5d5;
 }
 ...
-
 /* List page */;
 .article-list-item {
 }
