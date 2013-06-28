@@ -133,13 +133,7 @@ p {
 &nbsp;&nbsp;border-top: 1px dashed #d5d5d5;
 }
 ...
-/* Block */;
-.article-hottopic {
-}
-.article-hottopic-p {
-}
-.article-hottopic-title {
-}
+
 /* List page */;
 .article-list-item {
 }
@@ -173,9 +167,9 @@ p {
 }
 </pre>
 说明：
-  1. 模块的css主要包括通用的css，页面级的css，以及模块的区块的css。对于模块的区块的样式尽量通过主题的通用样式去实现，如果区块较复杂，则可写在模块的`front.css`。
+  1. 模块的css主要包括通用的css，页面级的css。
   1. 模块的css命名都以`{module name}`为前缀。
-  1. 模块的区块样式通过主题定制。
+  1. 对于模块的区块的样式尽量通过主题的通用样式去实现，如果区块较复杂，可通过主题去定制模块区块的样式。
 
 ### 文件划分及命名规范
 1. **主题**<br>
