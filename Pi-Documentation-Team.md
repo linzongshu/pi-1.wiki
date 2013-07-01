@@ -55,21 +55,24 @@
     * Custom Setup -- resources setup
 * Front-end TODO: by @sexnothing
   * Theme step by step: by [sexnothing](https://github.com/sexnothing)
+  * Module step by step
 * Translation TODO: by @lavenderli
     * Installation: by [lavenderli](https://github.com/lavenderli)
     * Frontend summary
-    * Concept and compose
-    * File structure and file explain
-    * Theme Advanced
-    * Concept and compose
-    * File structure and file explain
-    * Advanced
-  * Standard
-   * [css](https://github.com/pi-engine/pi/wiki/css-standard)
-   * [js](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
-   * [html](https://github.com/pi-engine/pi/wiki/Standard-html)
-   * [phtml](https://github.com/pi-engine/pi/wiki/Standard-phtml)
-  * [API](https://github.com/pi-engine/pi/wiki/template-API)
-  * Backbone
-   * [Form validate demo](https://github.com/pi-engine/pi/wiki/Js-Backbone-demo)
+    * Theme
+        * Concept and compose
+        * File structure and file explain
+        * Theme Advanced
+    * Module
+        * Concept and compose
+        * File structure and file explain
+        * Advanced
+    * Standard
+        * css
+        * js
+        * html
+        * phtml
+    * API
+    * Backbone
+        * Form validate demo
 
