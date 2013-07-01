@@ -22,8 +22,8 @@
 * ...
 
 ## Pi Documentation TODO list
-* Framework TODO: by @linzongshu
-    * Introduction of tables of Pi Engine: by @linzongshu
+* Framework TODO: by [linzongshu](https://github.com/linzongshu)
+    * Introduction of tables of Pi Engine: by [linzongshu](https://github.com/linzongshu)
     * File Upload
     * Configuration of var/config folder
     * File Download
@@ -41,5 +41,5 @@
 * Front-end TODO: by @sexnothing
   * cccccc:
 * Translation TODO: by @lavenderli
-    * Installation: by @lavenderli
+    * Installation: by [lavenderli](https://github.com/lavenderli)
 
