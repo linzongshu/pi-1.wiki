@@ -34,7 +34,9 @@
   * [Theme Helpers](https://github.com/pi-engine/pi/wiki/Dev.Theme-Helpers)
 * Front-end development
 * User manual
-* ...
+  * [Deployment](https://github.com/pi-engine/pi/wiki/Pi-Deployment)
+  * [Nginx Deployment](https://github.com/pi-engine/pi/blob/master/doc/nginx.conf)
+  * [Nginx Virtual Host](https://github.com/pi-engine/pi/blob/master/doc/nginx-site.conf)
 
 ## Pi Documentation TODO list
 * Framework TODO: by [linzongshu](https://github.com/linzongshu)
