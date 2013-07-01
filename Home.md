@@ -1,5 +1,5 @@
 ***
-* **[FIRST OF ALL](https://github.com/pi-engine/pi.wiki.git)**
+* **[FIRST OF ALL](https://github.com/pi-engine/pi/wiki/Pi-Documentation-Team)**
 * _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
 
 
