@@ -17,6 +17,21 @@
 ## Pi Wiki Structure
 * Framework
 * Module development
+  * [Module Workflow](https://github.com/pi-engine/pi/wiki/Dev.Module-Workflow)
+  * [Module Structure](https://github.com/pi-engine/pi/wiki/Dev.Module-Structure)
+  * [Kernel APIs](https://github.com/pi-engine/pi/wiki/Dev.Kernel-APIs)
+  * [Configuration](https://github.com/pi-engine/pi/wiki/Dev.Module-Configuration)
+  * [Authorization](https://github.com/pi-engine/pi/wiki/Dev.Module-Authorization)
+  * [Custom setup](https://github.com/pi-engine/pi/wiki/Dev.Module-Installation)
+  * [Route](https://github.com/pi-engine/pi/wiki/Dev.Module-Route)
+  * [I18n](https://github.com/pi-engine/pi/wiki/Dev.Module-I18n)
+  * [Pagination](https://github.com/pi-engine/pi/wiki/Dev.Module-Pagination)
+  * [Session](https://github.com/pi-engine/pi/wiki/Dev.Module-Session)
+  * [Parameters](https://github.com/pi-engine/pi/wiki/Dev.Module-Parameters)
+  * [Databse](https://github.com/pi-engine/pi/wiki/Dev.Module-Database)
+  * [Form](https://github.com/pi-engine/pi/wiki/Dev.Module-Form)
+  * [Theme Structure](https://github.com/pi-engine/pi/wiki/Dev.Theme-Structure)
+  * [Theme Helpers](https://github.com/pi-engine/pi/wiki/Dev.Theme-Helpers)
 * Front-end development
 * User manual
 * ...
