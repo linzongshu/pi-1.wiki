@@ -23,9 +23,23 @@
 
 ## Pi Documentation TODO list
 * Framework TODO: by @linzongshu
-  * aaaaaa: Picked by @jixingyu...
-  * bbbbbb: On pending
+    * Introduction of tables of Pi Engine: by @linzongshu
+    * File Upload
+    * Configuration of var/config folder
+    * File Download
+    * Oauth
+    * Kernel APIs
+        * Event
+        * File
+        * Log
+        * Mail
+        * Markup
+        * Tag
+        * Url
+        * User
+    * Custom Setup -- resources setup
 * Front-end TODO: by @sexnothing
   * cccccc:
 * Translation TODO: by @lavenderli
+    * Installation: by @lavenderli
 
