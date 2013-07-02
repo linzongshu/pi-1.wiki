@@ -166,18 +166,22 @@ return array(
 &lt;/html&gt;
 </pre>
 * 组成
-  * 顶部
-  * 导航
-  * 面包屑
-  * 页面内容（模块内容 + 区块）
-  * 底部
+  1. 顶部
+  1. 导航
+     * 菜单
+     * 面包屑
+  1. 页面内容
+     * 模块内容
+     * 区块内容
+  1. 底部
 * 程序
-  * 顶部一般在一个主题下是写死的，静态html。
-  * 导航
-     * 代码： <code>$navigation = $this->nav('front') </code>，<code>echo $navigation->menu()</code> 输出一段标准的导航代码
-     * 后台操作： <code>operation->system->navigation</code>，导航可维护。
-     * 面包屑： 后台控制，前台判断是否输出，有则输出，没有就不输出。
-  * 页面内容
+  1. 顶部一般在一个主题下是写死的，静态html。
+  1. 导航
+     * 菜单
+         * 代码： <code>$navigation = $this->nav('front') </code>，<code>echo $navigation->menu()</code>
+         * 后台操作： <code>operation->system->navigation</code>，导航可维护。
+     * 面包屑： `$navigation->breadcrumbs()`, 后台控制，前台判断是否输出，有则输出，没有就不输出。
+  1. 页面内容
      * 模块
          * 后台ControllerAction控制程序<code>$this->view()->setTemplate({name})</code>设定模块前台模板，模块模板文件路径：<code>{module name}/template/front/{controller}-{action}.phtml</code>，如果模块的模板名字是{controller}-{action}.phtml规范的话，则可以不用调用setTemplate这个方法，程序自动去调用指定的模块。 
          * 模块程序通过<code>$this->view()->assign(array('title' => $title))</code>给模板设置值，前台模板就可以调用$title这个变量，调试这个变量使用<code>d($title);</code>。 
@@ -188,7 +192,8 @@ return array(
      * 拖拽 （dress up）
          * 后台： <code>management->page->{module}->dress up</code>
          * 如果没有找到相应的页面的话，可以通过新增页面，输入ControllerAction指定需要拖拽控制的页面。
-  * 底部一般写死，静态html，当然如果想动态维护，可以做成静态区块。
+  1. 底部一般写死，静态html，当然如果想动态维护，可以做成静态区块。
+
 #### block.phtml
 <pre>
 &lt;div id="block-&lt;?php echo $block['name']; ?&gt;" class="block"&gt;
