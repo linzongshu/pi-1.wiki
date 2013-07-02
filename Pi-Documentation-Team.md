@@ -19,9 +19,9 @@
   * Introduction
   * [Pi VI](https://github.com/pi-engine/pi/wiki/Pi-VI) [Achieved]
   * Localization
-    * System
-    * Widget
-    * Page
+      * System
+      * Widget
+      * Page
 * Module development
   * Best Practices
       * [Coding Standards](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standards) [Achieved]
