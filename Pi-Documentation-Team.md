@@ -3,7 +3,7 @@
 * [sexnothing](https://github.com/sexnothing)
 * [jixingyu](https://github.com/jixingyu)
 * [lavenderli](https://github.com/lavenderli)
-* huangpengquan
+* [huangpengquan](https://github.com/huangpengquan)
 * [9sheng](https://github.com/9sheng)
 * [voltan](https://github.com/voltan)
 * [taiwen](https://github.com/taiwen)
@@ -111,4 +111,3 @@
 ## Wishes Pi Documentation list
 
   
-
