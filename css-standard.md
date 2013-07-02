@@ -162,8 +162,6 @@ p {
 //以上命名规范参照这个形式
 .{module name}-{page name}-{what} {
 }
-.{module name}-{block name}-{what} {
-}
 </pre>
 说明：
   1. 模块的css主要包括通用的css，页面级的css。
@@ -172,7 +170,7 @@ p {
 
 ### 文件划分及命名规范
 1. **主题**<br>
-主题的css一般就一个文件`style.css`
+主题的css一般就一个文件`style.css`，如果需要定制后台主题，则需再添加一个`admin.css`文件。
 2. **模块**<br>
 开发模块的时候分为前后台，前台的样式文件名字取为`front.css`，后台一般使用bootstrap就能完成任务，如果需要定制样式，取名叫
 `admin.css`
