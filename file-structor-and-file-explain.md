@@ -185,7 +185,7 @@ return array(
      * 模块
          * 后台ControllerAction控制程序<code>$this->view()->setTemplate({name})</code>设定模块前台模板，模块模板文件路径：<code>{module name}/template/front/{controller}-{action}.phtml</code>，如果模块的模板名字是{controller}-{action}.phtml规范的话，则可以不用调用setTemplate这个方法，程序自动去调用指定的模块。 
          * 模块程序通过<code>$this->view()->assign(array('title' => $title))</code>给模板设置值，前台模板就可以调用$title这个变量，调试这个变量使用<code>d($title);</code>。 
-         * 模块产生的内容也就是一个页面的主题内容了。
+         * 最后模块的这个模板就生成了模块内容。
      * 区块
          * 代码： <code>$blocks = $this->blocks();</code>$blocks就是这个页面所有的区块数组。
          * 模板路径： <code>{theme name}/template/block.phtml</code>， 通过循环$blocks，block.phmtl每次引入，区块模板里面的$block变量就能读出当前区块的数据，并渲染内容。 
