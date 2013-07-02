@@ -33,7 +33,7 @@ If you post parameters by POST method, you can use `fromPost()` method:
 
 **getPost**
 
-If you post a form data, you can also use getPost method to fetch these data::
+If you post a form data, you can also use getPost method to fetch these data:
 
     $posts = $this->request->getPost();
     $name  = $posts['name'];
