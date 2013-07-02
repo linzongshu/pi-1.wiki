@@ -16,35 +16,61 @@
 
 ## Pi Wiki Structure
 * Framework
+  * Introduction
+      * Pi Project
+      * Pi Team
+      * Pi VI
+  * 
 * Module development
-  * [Module Workflow](https://github.com/pi-engine/pi/wiki/Dev.Module-Workflow)
-  * [Module Structure](https://github.com/pi-engine/pi/wiki/Dev.Module-Structure)
-  * [Kernel APIs](https://github.com/pi-engine/pi/wiki/Dev.Kernel-APIs)
-  * [Configuration](https://github.com/pi-engine/pi/wiki/Dev.Module-Configuration)
-  * [Authorization](https://github.com/pi-engine/pi/wiki/Dev.Module-Authorization)
-  * [Custom setup](https://github.com/pi-engine/pi/wiki/Dev.Module-Installation)
-  * [Route](https://github.com/pi-engine/pi/wiki/Dev.Module-Route)
-  * [I18n](https://github.com/pi-engine/pi/wiki/Dev.Module-I18n)
-  * [Pagination](https://github.com/pi-engine/pi/wiki/Dev.Module-Pagination)
-  * [Session](https://github.com/pi-engine/pi/wiki/Dev.Module-Session)
-  * [Parameters](https://github.com/pi-engine/pi/wiki/Dev.Module-Parameters)
-  * [Databse](https://github.com/pi-engine/pi/wiki/Dev.Module-Database)
-  * [Form](https://github.com/pi-engine/pi/wiki/Dev.Module-Form)
-  * [Theme Structure](https://github.com/pi-engine/pi/wiki/Dev.Theme-Structure)
-  * [Theme Helpers](https://github.com/pi-engine/pi/wiki/Dev.Theme-Helpers)
+  * Best Practices
+      * Coding Standards
+      * Database Schema
+      * Code Review
+      * Pi Security
+  * Development documentation
+      * Module Workflow
+      * Module Structure
+      * Kernel APIs
+      * Configuration
+      * Authorization
+      * Custom setup
+      * Route
+      * I18n
+      * Pagination
+      * Session
+      * Parameters
+      * Database
+      * Form
+      * Theme Structure
+      * Theme Helpers
+   * Development Tutorials
+      * Introduction and Setup
+      * Module Design
+      * Form Generation and Validation
+      * Database Operation
+      * Theme and Block
+      * Navigation and Custom Navigation
+      * Custom Route
+      * Authentication Management
+      * Others (APIs/Localization/Updating/Cache)
+      * Pi Engine Mechanism
 * Front-end development
+  * Theme
+  * Module
+  * Standard
+  * API
+  * Backbone
 * User manual
-  * [Deployment](https://github.com/pi-engine/pi/wiki/Pi-Deployment)
-  * [Nginx Deployment](https://github.com/pi-engine/pi/blob/master/doc/nginx.conf)
-  * [Nginx Virtual Host](https://github.com/pi-engine/pi/blob/master/doc/nginx-site.conf)
+  * Deployment
+  * Nginx Deployment
+  * Nginx Virtual Host
 
 ## Pi Documentation TODO list
 * Framework TODO: by [linzongshu](https://github.com/linzongshu)
+    * Quick Starting with Pi Engine: by [linzongshu](https://github.com/linzongshu)
     * Introduction of tables of Pi Engine: by [linzongshu](https://github.com/linzongshu)
     * File Upload
-    * Configuration of var/config folder
     * File Download
-    * Oauth
     * Kernel APIs
         * Event
         * File
@@ -55,11 +81,13 @@
         * Url
         * User
     * Custom Setup -- resources setup
+    * Configuration of var/config folder
+    * Oauth
 * Front-end TODO: by @sexnothing
   * Theme step by step: by [sexnothing](https://github.com/sexnothing)
   * Module step by step
 * Translation TODO: by @lavenderli
-    * Installation: by [lavenderli](https://github.com/lavenderli)
+    * Installation: by [linzongshu](https://github.com/linzongshu)
     * Frontend summary
     * Theme
         * Concept and compose
