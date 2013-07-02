@@ -14,95 +14,88 @@
 * How to translate a document
 * ...
 
-## Pi Wiki Structure
+## Pi Documentation List
 * Framework
   * Introduction
-      * Pi Project
-      * Pi Team
-      * Pi VI
-  * 
+  * [Pi VI](https://github.com/pi-engine/pi/wiki/Pi-VI) [Achieved]
+  * Localization
+    * System
+    * Widget
+    * Page
 * Module development
   * Best Practices
-      * Coding Standards
-      * Database Schema
-      * Code Review
-      * Pi Security
+      * [Coding Standards](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standards) [Achieved]
+      * [Database Schema](https://github.com/pi-engine/pi/wiki/Dev.Database-Schema) [Achieved]
+      * [Code Review](https://github.com/pi-engine/pi/wiki/Dev.Code-Review) [Achieved]
+      * [Pi Security](https://github.com/pi-engine/pi/wiki/Dev.Security) [Achieved]
   * Development documentation
-      * Module Workflow
-      * Module Structure
+      * [Module Workflow](https://github.com/pi-engine/pi/wiki/Dev.Module-Workflow) [Achieved]
+      * [Module Structure](https://github.com/pi-engine/pi/wiki/Dev.Module-Structure) [Achieved]
+      * [Kernel APIs](https://github.com/pi-engine/pi/wiki/Dev.Kernel-APIs) [Pending]
+      * [Configuration](https://github.com/pi-engine/pi/wiki/Dev.Module-Configuration) [Pending]
+      * [Authorization](https://github.com/pi-engine/pi/wiki/Dev.Module-Authorization) [Pending]
+      * [Custom setup](https://github.com/pi-engine/pi/wiki/Dev.Module-Installation) [Pending]
+      * [Route](https://github.com/pi-engine/pi/wiki/Dev.Module-Route) [Pending]
+      * [I18n](https://github.com/pi-engine/pi/wiki/Dev.Module-I18n) [Pending]
+      * [Pagination](https://github.com/pi-engine/pi/wiki/Dev.Module-Pagination) [Pending]
+      * [Session](https://github.com/pi-engine/pi/wiki/Dev.Module-Session) [Pending]
+      * [Parameters](https://github.com/pi-engine/pi/wiki/Dev.Module-Parameters) [Pending]
+      * [Database](https://github.com/pi-engine/pi/wiki/Dev.Module-Database) [Pending]
+      * [Form](https://github.com/pi-engine/pi/wiki/Dev.Module-Form) [Pending]
+      * [Theme Structure](https://github.com/pi-engine/pi/wiki/Dev.Theme-Structure) [Pending]
+      * [Theme Helpers](https://github.com/pi-engine/pi/wiki/Dev.Theme-Helpers) [Pending]
+      * Quick Starting with Pi Engine: by [linzongshu](https://github.com/linzongshu) [Underway]
+      * Introduction of tables of Pi Engine: by [linzongshu](https://github.com/linzongshu) [Underway]
+      * File Upload
+      * File Download
       * Kernel APIs
-      * Configuration
-      * Authorization
-      * Custom setup
-      * Route
-      * I18n
-      * Pagination
-      * Session
-      * Parameters
-      * Database
-      * Form
-      * Theme Structure
-      * Theme Helpers
-   * Development Tutorials
-      * Introduction and Setup
-      * Module Design
-      * Form Generation and Validation
-      * Database Operation
-      * Theme and Block
-      * Navigation and Custom Navigation
-      * Custom Route
-      * Authentication Management
-      * Others (APIs/Localization/Updating/Cache)
-      * Pi Engine Mechanism
+          * Event
+          * File
+          * Log
+          * Mail
+          * Markup
+          * Tag
+          * Url
+          * User
+      * Custom Setup -- resources setup
+      * Configuration of var/config folder
+      * Oauth
+  * Development Tutorials
+      * [Introduction and Setup](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I) [Untranslated]
+      * [Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I) [Untranslated]
+      * [Form Generation and Validation](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I) [Untranslated]
+      * [Database Operation](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I) [Untranslated]
+      * [Theme and Block](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I) [Untranslated]
+      * [Navigation and Custom Navigation](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation) [Untranslated]
+      * [Custom Route](https://github.com/pi-engine/pi/wiki/Tutorial.Custom-Route) [Untranslated]
+      * [Authentication Management](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-I) [Untranslated]
+      * [Others (APIs/Localization/Updating/Cache)](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I:-Module-API) [Untranslated]
+      * [Pi Engine Mechanism](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism) [Untranslated]
 * Front-end development
-  * Front-end summary
+  * [Frontend summary](https://github.com/pi-engine/pi/wiki/Front-end-summary) [Untranslated]
   * Theme
-      * Concept and compose
-      * File structure and file explain
-      * Theme Advanced
+      * [Concept and compose](https://github.com/pi-engine/pi/wiki/concept-and-compose) [Untranslated]
+      * [File structor and file explain](https://github.com/pi-engine/pi/wiki/file-structor-and-file-explain) [Untranslated]
+      * Step by step
+      * [Advanced](https://github.com/pi-engine/pi/wiki/Theme-advance) [Untranslated]
   * Module
-      * Concept and compose
-      * File structure and file explain
-      * Advanced
+      * [Concept and compose](https://github.com/pi-engine/pi/wiki/module-concept-and-compose) [Untranslated]
+      * [File structor and file explain](https://github.com/pi-engine/pi/wiki/module-file) [Untranslated]
+      * Step by step
+      * [Advanced](https://github.com/pi-engine/pi/wiki/Module-advance) [Untranslated]
   * Standard
-      * css
-      * js
-      * html
-      * phtml
-  * API
+      * [css](https://github.com/pi-engine/pi/wiki/css-standard) [Untranslated]
+      * [js](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml) [Untranslated]
+      * [html](https://github.com/pi-engine/pi/wiki/Standard-html) [Untranslated]
+      * [phtml](https://github.com/pi-engine/pi/wiki/Standard-phtml) [Untranslated]
+  * [API](https://github.com/pi-engine/pi/wiki/template-API) [Untranslated]
   * Backbone
-      * Form validate demo
+      * [Form validate demo](https://github.com/pi-engine/pi/wiki/Js-Backbone-demo) [Untranslated]
 * User manual
-  * Deployment
-  * Nginx Deployment
-  * Nginx Virtual Host
-
-## Pi Documentation TODO list
-* Framework TODO: by [linzongshu](https://github.com/linzongshu)
-    * Quick Starting with Pi Engine: by [linzongshu](https://github.com/linzongshu)
-    * Introduction of tables of Pi Engine: by [linzongshu](https://github.com/linzongshu)
-    * File Upload
-    * File Download
-    * Kernel APIs
-        * Event
-        * File
-        * Log
-        * Mail
-        * Markup
-        * Tag
-        * Url
-        * User
-    * Custom Setup -- resources setup
-    * Configuration of var/config folder
-    * Oauth
-* Front-end TODO: by @sexnothing
-  * Theme step by step: by [sexnothing](https://github.com/sexnothing)
-  * Module step by step: by [sexnothing](https://github.com/sexnothing)
-* Translation TODO: by @lavenderli
-  * Installation: by [linzongshu](https://github.com/linzongshu)
-  * Front-end documentation: by [lavenderli](https://github.com/lavenderli)
-  * Module development tutorials
-* User manual TODO:
+  * Installation: by [linzongshu](https://github.com/linzongshu) [Underway]
+  * [Deployment](https://github.com/pi-engine/pi/wiki/Pi-Deployment) [Achieved]
+  * [Nginx Deployment](https://github.com/pi-engine/pi/blob/master/doc/nginx.conf) [Achieved]
+  * [Nginx Virtual Host](https://github.com/pi-engine/pi/blob/master/doc/nginx-site.conf) [Achieved]
   * Module Installation
   * Theme Installation
   * Navigation Setup
@@ -113,4 +106,8 @@
       * Creating blocks
       * Creating pages
       * Dressing up
+
+## Wishes Pi Documentation list
+
+  
 
