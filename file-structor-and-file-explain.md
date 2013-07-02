@@ -210,18 +210,20 @@ return array(
 </pre>
 * 组成
    <pre>
-                ----------------------------------------------
-                |  title                    subline1,subline2 |            --> block header
-                ----------------------------------------------
-                |                                             |  
-                |                                             |
-                |                                             |
-                |                                             |
-                |                 content                     |            --> block body
-                |                                             |
-                |                                             |
-                |                                             |
-                -----------------------------------------------
+ &lt;!-- Block structure --&gt; 
+ ----------------------------------------------
+ |  title                    subline1,subline2 |            --&gt; block header
+ ----------------------------------------------
+ |                                             |
+ |                                             |
+ |                                             |
+ |            ／  module custom render         |
+ |    content                                  |
+ |            ﹨  widget module render         |            --&gt; block body
+ |                                             |
+ |                                             |
+ |                                             |
+ -----------------------------------------------
   </pre>
 * 代码：区块模板代码，在不同的主题下可以进行定制，可以根据项目需求，实现不同的区块。 
 * 多个：一个主题可同时存在多个block模板，如<code>block-noheader.phtml</code>，<code>block-tab.phtml</code>，然后针对不同的区域引用不同的区块模板，以实现样式多样性。
