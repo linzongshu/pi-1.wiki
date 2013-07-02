@@ -99,8 +99,18 @@
   * Theme step by step: by [sexnothing](https://github.com/sexnothing)
   * Module step by step: by [sexnothing](https://github.com/sexnothing)
 * Translation TODO: by @lavenderli
-    * Installation: by [linzongshu](https://github.com/linzongshu)
-    * Front-end documentation: by [lavenderli](https://github.com/lavenderli)
-    * Module development tutorials
-        
+  * Installation: by [linzongshu](https://github.com/linzongshu)
+  * Front-end documentation: by [lavenderli](https://github.com/lavenderli)
+  * Module development tutorials
+* User manual TODO:
+  * Module Installation
+  * Theme Installation
+  * Navigation Setup
+  * Permission Configuration
+  * Asset Publishing and Cache Flushing
+  * Module Configuration
+  * page Dressing up
+      * Creating blocks
+      * Creating pages
+      * Dressing up
 
