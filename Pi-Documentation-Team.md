@@ -55,11 +55,23 @@
       * Others (APIs/Localization/Updating/Cache)
       * Pi Engine Mechanism
 * Front-end development
+  * Front-end summary
   * Theme
+      * Concept and compose
+      * File structure and file explain
+      * Theme Advanced
   * Module
+      * Concept and compose
+      * File structure and file explain
+      * Advanced
   * Standard
+      * css
+      * js
+      * html
+      * phtml
   * API
   * Backbone
+      * Form validate demo
 * User manual
   * Deployment
   * Nginx Deployment
@@ -85,24 +97,10 @@
     * Oauth
 * Front-end TODO: by @sexnothing
   * Theme step by step: by [sexnothing](https://github.com/sexnothing)
-  * Module step by step
+  * Module step by step: by [sexnothing](https://github.com/sexnothing)
 * Translation TODO: by @lavenderli
     * Installation: by [linzongshu](https://github.com/linzongshu)
-    * Frontend summary
-    * Theme
-        * Concept and compose
-        * File structure and file explain
-        * Theme Advanced
-    * Module
-        * Concept and compose
-        * File structure and file explain
-        * Advanced
-    * Standard
-        * css
-        * js
-        * html
-        * phtml
-    * API
-    * Backbone
-        * Form validate demo
+    * Front-end documentation: by [lavenderli](https://github.com/lavenderli)
+    * Module development tutorials
+        
 
