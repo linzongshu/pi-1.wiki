@@ -10,7 +10,7 @@
 * [MarcoXoops](https://github.com/MarcoXoops)
 
 ## Guide to Doc Team
-* How to contribute to Pi Documentation
+* [How to contribute to Pi Documentation](https://github.com/pi-engine/pi/wiki/How-To-Contribute-To-Pi-Documentation)
 * How to translate a document
 * ...
 
