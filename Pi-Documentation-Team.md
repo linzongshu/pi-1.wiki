@@ -1,13 +1,13 @@
 ## Pi Doc Team
-* [@linzongshu](https://github.com/linzongshu)
-* [@sexnothing](https://github.com/sexnothing)
-* [@jixingyu](https://github.com/jixingyu)
-* [@lavenderli](https://github.com/lavenderli)
-* @huangpengquan
-* [@9sheng](https://github.com/9sheng)
-* [@voltan](https://github.com/voltan)
-* [@taiwen](https://github.com/taiwen)
-* [@MarcoXoops](https://github.com/MarcoXoops)
+* [linzongshu](https://github.com/linzongshu)
+* [sexnothing](https://github.com/sexnothing)
+* [jixingyu](https://github.com/jixingyu)
+* [lavenderli](https://github.com/lavenderli)
+* huangpengquan
+* [9sheng](https://github.com/9sheng)
+* [voltan](https://github.com/voltan)
+* [taiwen](https://github.com/taiwen)
+* [MarcoXoops](https://github.com/MarcoXoops)
 
 ## Guide to Doc Team
 * How to contribute to Pi Documentation
