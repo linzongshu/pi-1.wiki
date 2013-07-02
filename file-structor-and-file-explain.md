@@ -190,7 +190,7 @@ return array(
          * 代码： <code>$blocks = $this->blocks();</code>$blocks就是这个页面所有的区块数组。
          * 模板路径： <code>{theme name}/template/block.phtml</code>， 通过循环$blocks，block.phmtl每次引入，区块模板里面的$block变量就能读出当前区块的数据，并渲染内容。 
      * 拖拽 （dress up）
-         * 后台： <code>management->page->{module}->dress up</code>
+         * 后台： <code>Setting->page->{module}->dress up</code>
          * 如果没有找到相应的页面的话，可以通过新增页面，输入ControllerAction指定需要拖拽控制的页面。
   1. 底部一般写死，静态html，当然如果想动态维护，可以做成静态区块。
 
