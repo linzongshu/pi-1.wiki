@@ -280,7 +280,7 @@ return array(
  引用: <code>$this->paginationControl($paginator, 'sliding', 'paginator.phtml', array('class' => 'pagination-centered'))</code>第四个参数，可以不传，传了的话，就是给模板赋值一个类。 
 
 #### layout-simple.phtml
-如果一个页面不需要拖拽功能，或者说没有区块概念，可以直接在后台设置<code>$this->view()->setLayout('layout-simple')</code>
+如果一个页面不需要拖拽功能，或者说没有区块概念，后台程序<code>$this->view()->setLayout('layout-simple')</code>设置layout模板
 
 #### error-404.phtml
 #### error-denied.phtml
