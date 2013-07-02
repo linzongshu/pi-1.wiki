@@ -37,7 +37,7 @@
   * [Pagination](https://github.com/pi-engine/pi/wiki/Dev.Module-Pagination)
   * [Session](https://github.com/pi-engine/pi/wiki/Dev.Module-Session)
   * [Parameters](https://github.com/pi-engine/pi/wiki/Dev.Module-Parameters)
-  * [Databse](https://github.com/pi-engine/pi/wiki/Dev.Module-Database)
+  * [Database](https://github.com/pi-engine/pi/wiki/Dev.Module-Database)
   * [Form](https://github.com/pi-engine/pi/wiki/Dev.Module-Form)
 * Theme Design
   * [Theme Structure](https://github.com/pi-engine/pi/wiki/Dev.Theme-Structure)
