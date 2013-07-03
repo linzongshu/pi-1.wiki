@@ -70,10 +70,10 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 <pre>
 /* Base */
 body { 
-}
+}<br>
 h1,
 h2 {
-}
+}<br>
 p {
 }
 ....
@@ -87,7 +87,7 @@ p {
 ...
 /* Header */
 .header {
-}
+}<br>
 .user-link {
 }
 ...
@@ -97,7 +97,7 @@ p {
 ...
 /* Zone */
 .pi-zone-1 {
-}
+}<br>
 .pi-zone-2 {
 }
 ...
@@ -109,7 +109,7 @@ p {
 .footer {
 }
 ...
-/* Article module custom */
+/* Article module custom */<br>
 /* Widget module custom */
 ...
 </pre>
@@ -124,10 +124,10 @@ p {
 /* Common */;
 .article-mb {
 &nbsp;&nbsp;margin-bottom: 5px;
-}
+}<br>
 .article-mb-large {
 &nbsp;&nbsp;margin-bottom: 10px;
-}
+}<br>
 .article-hr {
 &nbsp;&nbsp;height: 0;
 &nbsp;&nbsp;border-top: 1px dashed #d5d5d5;
@@ -135,28 +135,28 @@ p {
 ...
 /* List page */;
 .article-list-item {
-}
+}<br>
 .article-list-title {
-}
+}<br>
 .article-list-posttime { 
 }
 ...
 /* Detail page */;
 .article-detail-title {
-}
+}<br>
 .article-detail-p {
 }
 ... 
 /* Classify page */
 .article-classify-item {
-}
+}<br>
 .article-classify-posttime {
 }
 /* Search page */
 .article-search-item {
-}
+}<br>
 .article-search-title {
-}
+}<br>
 .article-search-time {
 }
 //以上命名规范参照这个形式
