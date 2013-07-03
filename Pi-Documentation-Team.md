@@ -12,7 +12,25 @@
 ## Guide to Doc Team
 * [How to contribute to Pi Documentation](https://github.com/pi-engine/pi/wiki/How-To-Contribute-To-Pi-Documentation)
 * How to translate a document
-* ...
+
+## Pi Wiki Structure
+* Home
+    * FIRST OF ALL (Pi Documentation)
+        * Pi Doc Team
+        * Guide to Doc Team
+        * Pi Wiki Structure
+        * Different Language Version
+            * English(en)
+            * 中文简体(zh-cn)
+    * TODO
+* Introduction
+* User Guide
+* Developer Guide
+* Translator Guide
+* Tutorials
+* Front-end
+* Project
+* Wishes Pi Documentation List
 
 ## Pi Documentation List
 * Framework
@@ -109,7 +127,5 @@
       * Creating blocks
       * Creating pages
       * Dressing up
-
-## Wishes Pi Documentation list
 
   
