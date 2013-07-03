@@ -55,11 +55,21 @@ h3 {
 11. 层级使用`-`
 <pre>
 .block {
-}
+}<br>
 .block-header {
 }
 </pre>
-12. 中文特殊字体,通过英文、unicode 这种形式来表达中文字体，禁止出现中文！
+12. 每个规则都另起一行
+<pre>
+html {
+&nbsp;&nbsp;background: #fff;
+}<br>
+body {
+&nbsp;&nbsp;margin: auto;
+&nbsp;&nbsp;width: 50%;
+}
+</pre>
+13. 中文特殊字体,通过英文、unicode 这种形式来表达中文字体，禁止出现中文！
 <pre>
 font-family: '\5FAE\8F6F\96C5\9ED1', 'Microsoft Yahei';
 </pre>
