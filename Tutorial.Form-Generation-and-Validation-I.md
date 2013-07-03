@@ -295,7 +295,7 @@ _路径：usr/module/member/src/Controller/Front/LoginController.php_
                     return ;
                 }
                 $this->view()->setTemplate(false);
-                $this->view()->assgin('content', __('Success!'));
+                $this->view()->assign('content', __('Success!'));
                 return ;
             }
             $this->view()->assign('form', $form);
