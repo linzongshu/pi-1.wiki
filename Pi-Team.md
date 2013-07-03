@@ -2,7 +2,7 @@ Pi Engine is started as the next generation of Xoops and developed as a successo
 
 All Xoopsers and open source contributors are welcome.
 
-To join the team, please contact: infomax#gmail.com
+To join the development team, please contact [@taiwen](https://github.com/taiwen) at: infomax#gmail.com or checkout [Pi Documentation Team](https://github.com/pi-engine/pi/wiki/Pi-Documentation-Team) for contributing to Pi documentation.
 
 
 Team structure
