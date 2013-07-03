@@ -5,6 +5,7 @@
 
 # Introduction
 * [Pi Project](https://github.com/pi-engine/pi/blob/master/README.md)
+* [Pi Git Structure](https://github.com/pi-engine/pi/blob/master/README-GIT.md)
 * [Pi Team](https://github.com/pi-engine/pi/wiki/Pi-Team)
 * [Pi VI](https://github.com/pi-engine/pi/wiki/Pi-VI)
 
