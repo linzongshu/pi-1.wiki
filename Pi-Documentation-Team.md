@@ -60,6 +60,8 @@
           * User
       * Custom Setup -- resources setup
       * Configuration of var/config folder
+      * Configuration
+        * Event
       * Oauth
   * Development Tutorials
       * [Introduction and Setup](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I) [Untranslated]
