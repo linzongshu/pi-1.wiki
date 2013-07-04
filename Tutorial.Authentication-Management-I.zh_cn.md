@@ -122,7 +122,7 @@ Case 3定义了两个后台角色，其中一个角色继承自系统角色staff
                 'module-resource3'   => array(
                     'module'      => 'demo',
                     'title'       => __('Resource3'),
-                    'parent'      => 'module-resource3',
+                    'parent'      => 'module-resource2',
                 ),
             ),
         ),
