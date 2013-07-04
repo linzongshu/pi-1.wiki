@@ -144,4 +144,4 @@ _图1-8 安装成功_
 
 安装成功之后，就可能开始访问Pi Engine系统了，访问localhost/{Pi Engine package name}/www，就可以登陆前台页面，在首页登陆后，就可以看到导航栏里多了一个Admin Area菜单，这就是后台的入口。
 
-### [Introduction And Installation II](Tutorial.Introduction And Installation II)
+### [Introduction And Installation II](Tutorial.Introduction And Installation II.zh_cn)
