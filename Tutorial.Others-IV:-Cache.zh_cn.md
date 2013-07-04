@@ -1,3 +1,5 @@
+[English](https://github.com/pi-engine/pi/wiki/Tutorial.Others-IV%3A-Cache)
+
 4. 数据缓存
 ----------------
 
