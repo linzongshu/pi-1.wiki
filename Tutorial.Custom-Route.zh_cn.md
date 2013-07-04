@@ -152,7 +152,7 @@ _路径：usr/module/member/src/Route/Member.php_
 
 Pi\Mvc\Router\Http\Standard类为默认的路由类，因此我们需要将其作为父类并继承；Zend\Mvc\Router\Http\RouteMatch类主要用于保存解析成功的URL的参数；Zend\Stdlib\RequestInterface类保存了请求的相关信息，因此这三个类都需要引用。
 
-在类里定义了两个私有变量$prefix和$defaults，它们和route配置里的route和default字段功能一致，这两个字段的值也将会被配置里的两个值覆盖。需要说明的是，对于$prefix，如果URL里不想使用前缀，需要将其赋值为空字符串，同时route配置里也要去掉route字段，否则URL解析时将出错。
+在类里定义了两个保护变量$prefix和$defaults，它们和route配置里的route和default字段功能一致，这两个字段的值也将会被配置里的两个值覆盖。需要说明的是，对于$prefix，如果URL里不想使用前缀，需要将其赋值为空字符串，同时route配置里也要去掉route字段，否则URL解析时将出错。
 
 接下来，我们需要定义一个assemble()方法来覆盖父类的相同方法，这样在使用url()方法来组装URL时就会调用这个方法。assemble()方法的两个参数也是固定的，$params为组装URL时用到的参数。
 
