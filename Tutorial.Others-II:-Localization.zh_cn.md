@@ -1,3 +1,5 @@
+[English](https://github.com/pi-engine/pi/wiki/Tutorial.Others-II%3A-Localization)
+
 2. 本地化
 ---------------
 
