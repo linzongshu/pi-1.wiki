@@ -53,8 +53,7 @@
 * [Translation Skeleton](https://github.com/pi-engine/pi/blob/master/doc/readme-i18n.txt)
 
 # Tutorials
-* [Training Checklist](https://github.com/pi-engine/pi/wiki/Tutorial.Training-Checklist)
-* [Course Schedule](https://github.com/pi-engine/pi/wiki/Tutorial.Course-Schedule)
+* [Course Schedule](https://github.com/pi-engine/pi/wiki/Tutorial.Course-Schedule.zh_cn)
 * Courses
   * [Course 1: Introduction and Setup](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I.zh_cn)
   * [Course 2: Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I.zh_cn)
