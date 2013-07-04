@@ -1,3 +1,5 @@
+[English](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism)
+
 在基础部分中，我们已经介绍过Pi Engine的一些基本信息，以及简单介绍下了Pi Engine的运行机制，在这一章中，我们将会结合Pi Engine的源码更详细地介绍下整个Pi框架的运行机制，Pi Engine如何从一个URL请求开始，经过中间处理后最终将结果发回给浏览器端。
 
 之前我们已经提到过，Pi Engine的整个运行过程主要分为数据初始化和触发事件两部分，这里将详细介绍每一个运行过程中要完成的任务。
