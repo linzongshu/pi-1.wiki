@@ -56,17 +56,17 @@
 * [Training Checklist](https://github.com/pi-engine/pi/wiki/Tutorial.Training-Checklist)
 * [Course Schedule](https://github.com/pi-engine/pi/wiki/Tutorial.Course-Schedule)
 * Courses
-  * [Course 1: Introduction and Setup](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I)
-  * [Course 2: Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I)
-  * [Course 3: Form Generation and Validation](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I)
-  * [Course 4: Database Operation](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I)
-  * [Course 5: Theme and Block](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I)
-  * [Course 6: Navigation and Custom Navigation](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation)
-  * [Course 7: Custom Route](https://github.com/pi-engine/pi/wiki/Tutorial.Custom-Route)
-  * [Course 8: Authentication Management](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-I)
-  * [Course 9: Others (APIs/Localization/Updating/Cache)](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I:-Module-API)
+  * [Course 1: Introduction and Setup](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I.zh_cn)
+  * [Course 2: Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I.zh_cn)
+  * [Course 3: Form Generation and Validation](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I.zh_cn)
+  * [Course 4: Database Operation](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I.zh_cn)
+  * [Course 5: Theme and Block](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I.zh_cn)
+  * [Course 6: Navigation and Custom Navigation](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation.zh_cn)
+  * [Course 7: Custom Route](https://github.com/pi-engine/pi/wiki/Tutorial.Custom-Route.zh_cn)
+  * [Course 8: Authentication Management](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-I.zh_cn)
+  * [Course 9: Others (APIs/Localization/Updating/Cache)](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I:-Module-API.zh_cn)
 * Enhance
-  * [Course 11: Pi Engine Mechanism](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism)
+  * [Course 11: Pi Engine Mechanism](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism.zh_cn)
 
 # Front-end
   * [Course Schedule](https://github.com/pi-engine/pi/wiki/front-end-course-schedule)
