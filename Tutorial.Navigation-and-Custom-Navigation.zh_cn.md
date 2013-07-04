@@ -1,3 +1,5 @@
+[English](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation)
+
 1. 导航实现机制
 ---------------
 
