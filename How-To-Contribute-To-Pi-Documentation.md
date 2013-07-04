@@ -1,11 +1,16 @@
-* The documentation contribution flow chart
+## The documentation contribution flow chart
 
-![contribute to pi document](https://f.cloud.github.com/assets/2087430/735812/6793bedc-e301-11e2-9db4-39355f656b03.gif)
+![contribute to pi document](https://f.cloud.github.com/assets/2087430/747229/f087a636-e450-11e2-8489-9935a165ee56.gif)
+
+## Documentation status
 * Explanation of documentation status
   * No status: the document is needed, but not yet start
-  * Underway: someone has start to write the document
-  * Untranslated: the document is achieved, but not be translated
-  * Pending: the document is achieved and translated, but also need someone to verify it
-  * Achieved: the document is completely achieved
+  * In process: someone has started to write the documentation
+  * For review: the document is achieved, and needed someone to review it
+  * In review: the document is achieved, and someone is reviewing it
+  * Verified: the document is completely achieved, and have no mistake
 * Status transition
-  No status -> Underway -> Untranslated -> Pending -> Achieved
+  No status -> In process -> For review -> In review -> Verified
+
+**For more information of documentation format, please first read:** [Documentation Format](https://github.com/pi-engine/pi/wiki/Doc.Documentation-Format)
+
