@@ -225,4 +225,4 @@ Case 3定义了两个后台角色，其中一个角色继承自系统角色staff
 
 **注意：**这里定义了两个配置文件acl.php和page.php，由于page.php里引用到acl.php，因此安装时需要先安装acl.php配置，即在module.php里，acl.php的引用要在page.php之前。
 
-### [Tutorial.Authentication Management II](Tutorial.Authentication Management II)
+### [Tutorial.Authentication Management II](Tutorial.Authentication Management II.zh_cn)
