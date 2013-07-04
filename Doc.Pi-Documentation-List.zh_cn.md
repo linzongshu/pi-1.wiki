@@ -1,39 +1,38 @@
-## Pi Documentation List
-* **Framework**
-  * Introduction
-  * Pi VI
-  * Localization
+## Pi文档列表
+* **框架**
+  * 简介
+  * Pi视觉设计
+  * 框架本地化
       * System
       * Widget
       * Page
-  * Pi Flow Chart: by [jixingyu](https://github.com/jixingyu) [ _In process_ ] _maintainer: [jixingyu](https://github.com/jixingyu)_
-* **Module development**
-  * **Best Practices**
-      * Coding Standards
-      * Database Schema
-      * Code Review
-      * Pi Security
-  * **Development documentation**
-      * Module Workflow
-      * Module Structure
-      * Kernel APIs
-      * Configuration
-      * Authorization
-      * Custom setup
-      * Route
-      * I18n
-      * Pagination
+  * Pi流程图: by [jixingyu](https://github.com/jixingyu) [ _进行中_ ] _维护人: [jixingyu](https://github.com/jixingyu)_
+* **模块开发**
+  * **编程规范建议**
+      * 代码规范
+      * 数据库设计规范
+      * 代码审查
+      * Pi安全规范
+  * **开发文档**
+      * 模块开发流程
+      * 模块结构
+      * 核心APIs
+      * 模块配置
+      * 权限管理
+      * 自定义安装
+      * 自定义路由
+      * 本地化
+      * 分页
       * Session
-      * Parameters
-      * Database
-      * Form
-      * Theme Structure
-      * Theme Helpers
-      * Quick Starting with Pi Engine
-      * Introduction of tables of Pi Engine
-      * File Upload
-      * File Download
-      * Kernel APIs
+      * 获取传递的参数
+      * 数据库
+      * 表单
+      * 主题结构
+      * 主题Helpers
+      * Pi Engine数据表介绍
+      * 文件上传
+      * 文件下载
+      * 核心APIs
           * Event
           * File
           * Log
@@ -42,55 +41,56 @@
           * Tag
           * Url
           * User
-      * Custom Setup
-          * Resources Setup
-      * Configuration of var/config Folder
-      * Configuration
+      * 自定义安装
+          * 资源的自定义安装
+      * var/config配置文件
+      * 模块配置
         * Event
       * Oauth
   * **Development Tutorials**
-      * [Introduction and Setup](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I) [ _For review_ ] _maintainer: [linzongshu](https://github.com/linzongshu)_
-      * [Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I) [ _For review_ ] _maintainer: [linzongshu](https://github.com/linzongshu)_
-      * [Form Generation and Validation](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I) [ _For review_ ] _maintainer: [linzongshu](https://github.com/linzongshu)_
-      * [Database Operation](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I) [ _For review_ ] _maintainer: [linzongshu](https://github.com/linzongshu)_
-      * [Theme and Block](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I) [ _For review_ ] _maintainer: [linzongshu](https://github.com/linzongshu)_
-      * [Navigation and Custom Navigation](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation) [ _For review_ ] _maintainer: [linzongshu](https://github.com/linzongshu)_
-      * [Custom Route](https://github.com/pi-engine/pi/wiki/Tutorial.Custom-Route) [ _For review_ ] _maintainer: [linzongshu](https://github.com/linzongshu)_
-      * [Authentication Management](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-I) [ _For review_ ] _maintainer: [linzongshu](https://github.com/linzongshu)_
-      * [Others (APIs/Localization/Updating/Cache)](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I:-Module-API) [ _For review_ ] _maintainer: [linzongshu](https://github.com/linzongshu)_
-      * [Pi Engine Mechanism](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism) [ _For review_ ] _maintainer: [linzongshu](https://github.com/linzongshu)_
-* **Front-end development**
-  * [Front-end Summary](https://github.com/pi-engine/pi/wiki/Front-end-summary) [ _For review_ ] _maintainer: [sexnothing](https://github.com/sexnothing)_
-  * **Theme**
-      * [Concept and Compose](https://github.com/pi-engine/pi/wiki/concept-and-compose) [ _For review_ ] _maintainer: [sexnothing](https://github.com/sexnothing)_
-      * [File Structure and File Explain](https://github.com/pi-engine/pi/wiki/file-structor-and-file-explain) [ _For review_ ] _maintainer: [sexnothing](https://github.com/sexnothing)_
+      * Pi Engine简明教程
+      * [Pi简介及安装](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [模块设计](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [表单操作与验证](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [数据库操作](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [主题和区块](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [导航与自定义导航](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [自定义路由](https://github.com/pi-engine/pi/wiki/Tutorial.Custom-Route) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [权限操作](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-I) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [其他(接口/本地化/模块自定义更新/缓存)](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I:-Module-API) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [Pi Engine运行机制](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+* **前端开发**
+  * [前端简介](https://github.com/pi-engine/pi/wiki/Front-end-summary) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
+  * **主题**
+      * [概念和结构](https://github.com/pi-engine/pi/wiki/concept-and-compose) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
+      * [文件结构及说明](https://github.com/pi-engine/pi/wiki/file-structor-and-file-explain) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
       * Step by Step
-      * [Advanced](https://github.com/pi-engine/pi/wiki/Theme-advance) [ _For review_ ] _maintainer: [sexnothing](https://github.com/sexnothing)_
-  * **Module**
-      * [Concept and Compose](https://github.com/pi-engine/pi/wiki/module-concept-and-compose) [ _For review_ ] _maintainer: [sexnothing](https://github.com/sexnothing)_
-      * [File structure and File Explain](https://github.com/pi-engine/pi/wiki/module-file) [ _For review_ ] _maintainer: [sexnothing](https://github.com/sexnothing)_
+      * [提高](https://github.com/pi-engine/pi/wiki/Theme-advance) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
+  * **模块**
+      * [概念和结构](https://github.com/pi-engine/pi/wiki/module-concept-and-compose) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
+      * [文件结构及说明](https://github.com/pi-engine/pi/wiki/module-file) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
       * Step by Step
-      * [Advanced](https://github.com/pi-engine/pi/wiki/Module-advance) [ _For review_ ] _maintainer: [sexnothing](https://github.com/sexnothing)_
-  * **Standard**
-      * [CSS](https://github.com/pi-engine/pi/wiki/css-standard) [ _For review_ ] _maintainer: [sexnothing](https://github.com/sexnothing)_
-      * [JS](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml) [ _For review_ ] _maintainer: [sexnothing](https://github.com/sexnothing)_
-      * [HTML](https://github.com/pi-engine/pi/wiki/Standard-html) [ _For review_ ] _maintainer: [sexnothing](https://github.com/sexnothing)_
-      * [PHTML](https://github.com/pi-engine/pi/wiki/Standard-phtml) [ _For review_ ] _maintainer: [sexnothing](https://github.com/sexnothing)_
-  * [API](https://github.com/pi-engine/pi/wiki/template-API) [ _For review_ ] _maintainer: [sexnothing](https://github.com/sexnothing)_
+      * [提高](https://github.com/pi-engine/pi/wiki/Module-advance) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
+  * **规范**
+      * [CSS](https://github.com/pi-engine/pi/wiki/css-standard) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
+      * [JS](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
+      * [HTML](https://github.com/pi-engine/pi/wiki/Standard-html) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
+      * [PHTML](https://github.com/pi-engine/pi/wiki/Standard-phtml) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
+  * [API](https://github.com/pi-engine/pi/wiki/template-API) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
   * **Backbone**
-      * [Form Validate Demo](https://github.com/pi-engine/pi/wiki/Js-Backbone-demo) [ _For review_ ] _maintainer: [sexnothing](https://github.com/sexnothing)_
-* **User manual**
-  * [Installation](https://github.com/pi-engine/pi/wiki/Pi-Installation) [ _Verified_ ] _maintainer: [linzongshu](https://github.com/linzongshu)_
-  * [Deployment](https://github.com/pi-engine/pi/wiki/Pi-Deployment) [ _Verified_ ] _maintainer: [taiwen](https://github.com/taiwen)_
-  * [Nginx Deployment](https://github.com/pi-engine/pi/blob/master/doc/nginx.conf) [ _Verified_ ] _maintainer: [taiwen](https://github.com/taiwen)_
-  * [Nginx Virtual Host](https://github.com/pi-engine/pi/blob/master/doc/nginx-site.conf) [ _Verified_ ] _maintainer: [taiwen](https://github.com/taiwen)_
-  * Module Installation
-  * Theme Installation
-  * Navigation Setup
-  * Permission Configuration
-  * Asset Publishing and Cache Flushing
-  * Module Configuration
-  * Page Dressing Up
-      * Creating Blocks
-      * Creating Pages
-      * Dressing Up
+      * [表单验证实例](https://github.com/pi-engine/pi/wiki/Js-Backbone-demo) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
+* **用户手册**
+  * [安装](https://github.com/pi-engine/pi/wiki/Pi-Installation) [ _已验证_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+  * [部署](https://github.com/pi-engine/pi/wiki/Pi-Deployment) [ _已验证_ ] _维护人: [taiwen](https://github.com/taiwen)_
+  * [Nginx部署](https://github.com/pi-engine/pi/blob/master/doc/nginx.conf) [ _已验证_ ] _维护人: [taiwen](https://github.com/taiwen)_
+  * [Nginx虚拟主机](https://github.com/pi-engine/pi/blob/master/doc/nginx-site.conf) [ _已验证_ ] _维护人: [taiwen](https://github.com/taiwen)_
+  * 模块安装
+  * 主题安装
+  * 导航设置与安装
+  * 权限配置
+  * 静态文件发布及缓存清空
+  * 模块配置
+  * 页面组装
+      * 创建区块
+      * 创建页面
+      * 组装页面
