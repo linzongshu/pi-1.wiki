@@ -11,6 +11,7 @@
 
 ## Guide to Doc Team
 * [How to contribute to Pi Documentation](https://github.com/pi-engine/pi/wiki/How-To-Contribute-To-Pi-Documentation)
+* [Documentation Standard](https://github.com/pi-engine/pi/wiki/Doc.Documentation-Format)
 * How to translate a document
 
 ## Pi Wiki Structure
