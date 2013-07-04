@@ -234,5 +234,5 @@ _路径：usr/module/member/locale/en/form.csv_
 
 _图9-9 表单验证信息翻译结果_
 
-### [Others III Module Updating](https://github.com/pi-engine/pi/wiki/Tutorial.Others-III:-Module-Updating)
-### [Others IV Cache](https://github.com/pi-engine/pi/wiki/Tutorial.Others-IV:-Cache)
+### [Others III Module Updating](https://github.com/pi-engine/pi/wiki/Tutorial.Others-III:-Module-Updating.zh_cn)
+### [Others IV Cache](https://github.com/pi-engine/pi/wiki/Tutorial.Others-IV:-Cache.zh_cn)
