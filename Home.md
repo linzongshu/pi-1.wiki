@@ -11,7 +11,7 @@
 
 # User Guide
   * Setup
-    * [Installation](https://github.com/pi-engine/pi/wiki/Manual.Pi-Installation.zh_cn)
+    * [Installation](https://github.com/pi-engine/pi/wiki/Manual.Pi-Installation)
     * [Deployment](https://github.com/pi-engine/pi/wiki/Pi-Deployment)
   * Operation guide
     * [Nginx Deployment](https://github.com/pi-engine/pi/blob/master/doc/nginx.conf)
