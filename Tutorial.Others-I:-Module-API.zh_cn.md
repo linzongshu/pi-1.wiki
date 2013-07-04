@@ -1,3 +1,5 @@
+[English](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I%3A-Module-API)
+
 前面的章节里，将每个开发内容用比较长的篇幅作了详细的介绍，这一章将主要针对开发中还比较常见的一些问题作统一介绍，这些问题不需要太长的篇幅，因此将其汇总在一起，这章的内容主要包括：
 
 * 模块对外接口
