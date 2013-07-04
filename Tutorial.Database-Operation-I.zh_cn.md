@@ -1,3 +1,5 @@
+[English](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I)
+
 在上一章里，我们已经实现了获取用户提交的数据，并对数据作处理，但这些数据并没有保存下来，在这一章中，我们将介绍Pi Engine的数据库操作。
 
 Pi Engine对Zend的数据库操作的类进行了继承和扩展，更方便使用。当然数据库操作机制还是基于Zend的，因此一些更详细的增、删、改、查的方法也可以参考Zend的文档。
