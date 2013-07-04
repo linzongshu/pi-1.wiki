@@ -3,7 +3,7 @@
 基础篇
 -----------
 
-[第一章：Pi系统简介及安装](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I)
+[第一章：Pi系统简介及安装](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I.zh_cn)
 * 引言
 * Pi Engine的特点
 * Pi能做什么
@@ -18,7 +18,7 @@
     * www
 * 总体流程概要
 
-[第二章：模块设计](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I)
+[第二章：模块设计](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I.zh_cn)
 * 引言
     * 模块特点
     * 一些基本概念
@@ -32,7 +32,7 @@
 * AJAX
 * 代码规范
 
-[第三章：表单操作](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I)
+[第三章：表单操作](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I.zh_cn)
 * 引言
 * 生成一个基本的表单
     * 创建表单文件
@@ -46,7 +46,7 @@
     * 配置Filter
     * 自定义Validator类
 
-[第四章：数据库操作](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I)
+[第四章：数据库操作](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I.zh_cn)
 * 数据库类的调用机制
 * 配置模块数据库
     * 数据表配置
@@ -60,7 +60,7 @@
 * 一个实例
 * Model类的派生
 
-[第五章：主题与区块](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I)
+[第五章：主题与区块](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I.zh_cn)
 * 主题
   * 主题包目录结构
   * 创建一个主题
@@ -73,13 +73,13 @@
   * 创建区块模板
   * 显示区块
 
-[第六章：自定义导航](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation)
+[第六章：自定义导航](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation.zh_cn)
 * 导航实现机制
 * 固定导航
 * 通过Callback自定义导航
 * 后台控制导航自定义
 
-[第七章：自定义路由](https://github.com/pi-engine/pi/wiki/Tutorial.Custom-Route)
+[第七章：自定义路由](https://github.com/pi-engine/pi/wiki/Tutorial.Custom-Route.zh_cn)
 * 引言
   * 概念介绍
   * 路由机制
@@ -89,7 +89,7 @@
   * URL解析
 * 调用组装方法
 
-[第八章：权限控制](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-I)
+[第八章：权限控制](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-I.zh_cn)
 * 引言
   * Pi权限机制简介
   * 角色、资源及权限
@@ -100,7 +100,7 @@
 * 实例
 * API
 
-[第九章：其他](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I:-Module-API)
+[第九章：其他](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I:-Module-API.zh_cn)
 * 模块对外接口
   * 创建接口类
   * 接口调用
@@ -121,7 +121,7 @@
 提高篇
 --------------
 
-[第十一章：Pi的运行机制](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism)
+[第十一章：Pi的运行机制](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism.zh_cn)
 
 * 数据初始化
     * 初始化host - 了解单例模式的概念和实现
