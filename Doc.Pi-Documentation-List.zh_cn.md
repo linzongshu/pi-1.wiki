@@ -49,16 +49,16 @@
       * Oauth
   * **Development Tutorials**
       * Pi Engine简明教程
-      * [Pi简介及安装](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
-      * [模块设计](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
-      * [表单操作与验证](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
-      * [数据库操作](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
-      * [主题和区块](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
-      * [导航与自定义导航](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
-      * [自定义路由](https://github.com/pi-engine/pi/wiki/Tutorial.Custom-Route) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
-      * [权限操作](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-I) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
-      * [其他(接口/本地化/模块自定义更新/缓存)](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I:-Module-API) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
-      * [Pi Engine运行机制](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [Pi简介及安装](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I.zh_cn) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [模块设计](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I.zh_cn) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [表单操作与验证](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I.zh_cn) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [数据库操作](https://github.com/pi-engine/pi/wiki/Tutorial.Database-Operation-I.zh_cn) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [主题和区块](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I.zh_cn) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [导航与自定义导航](https://github.com/pi-engine/pi/wiki/Tutorial.Navigation-and-Custom-Navigation.zh_cn) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [自定义路由](https://github.com/pi-engine/pi/wiki/Tutorial.Custom-Route.zh_cn) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [权限操作](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-I.zh_cn) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [其他(接口/本地化/模块自定义更新/缓存)](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I:-Module-API.zh_cn) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+      * [Pi Engine运行机制](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism.zh_cn) [ _待检查_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
 * **前端开发**
   * [前端简介](https://github.com/pi-engine/pi/wiki/Front-end-summary) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
   * **主题**
