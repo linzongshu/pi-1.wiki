@@ -104,4 +104,4 @@ _图9-10 通过模块更新创建数据表_
 
 模块自定义安装和卸载也和更新一样，安装的类为Install，对应的事件为install.pre和install.post，分别为安装前和安装后；卸载的类为Uninstall，对应的事件为uninstall.pre和uninstall.post，需要注意的是，安装前（卸载前）和安装后（卸载后）都是针对数据表而言，如要插入一条数据，那么方法必须得附加给install.post事件，否则表还没创建是无法插入数据的。
 
-### [Others IV Cache](https://github.com/pi-engine/pi/wiki/Tutorial.Others-IV:-Cache)
+### [Others IV Cache](https://github.com/pi-engine/pi/wiki/Tutorial.Others-IV:-Cache.zh_cn)
