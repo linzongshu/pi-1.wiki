@@ -80,7 +80,7 @@
   * **Backbone**
       * Form Validate Demo
 * **User manual**
-  * Installation: by [linzongshu](https://github.com/linzongshu) [ _In process_ ] _maintainer: [linzongshu](https://github.com/linzongshu)_
+  * [Installation](https://github.com/pi-engine/pi/wiki/Manual.Pi-Installation) [ _For review_ ] _maintainer: [linzongshu](https://github.com/linzongshu)_
   * [Deployment](https://github.com/pi-engine/pi/wiki/Pi-Deployment) [ _Verified_ ] _maintainer: [taiwen](https://github.com/taiwen)_
   * [Nginx Deployment](https://github.com/pi-engine/pi/blob/master/doc/nginx.conf) [ _Verified_ ] _maintainer: [taiwen](https://github.com/taiwen)_
   * [Nginx Virtual Host](https://github.com/pi-engine/pi/blob/master/doc/nginx-site.conf) [ _Verified_ ] _maintainer: [taiwen](https://github.com/taiwen)_
