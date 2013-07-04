@@ -227,4 +227,4 @@ _路径：usr/theme/course/template/layout-content.phtml_
 
 另外，error-404.phtml, error-denied.phtml和error-exception.phtml分别用于页面找不到、无权限以及异常时输出错误信息，这部分的代码可参考default主题，这里就不再赘述。
 
-### [Tutorial.Theme and Block II](Tutorial.Theme and Block II)
+### [Tutorial.Theme and Block II](Tutorial.Theme and Block II.zh_cn)
