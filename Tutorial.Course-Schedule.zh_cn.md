@@ -1,3 +1,5 @@
+[English](https://github.com/pi-engine/pi/wiki/Tutorial.Course-Schedule)
+
 基础篇
 -----------
 
