@@ -1,3 +1,5 @@
+[English](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-II)
+
 3. 在member模块里应用权限控制
 --------------------------------------
 
