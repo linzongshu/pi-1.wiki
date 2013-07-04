@@ -2,12 +2,12 @@
 * **Adding A New Documentation**
   * The **documentation list** page must prefix with `Doc.` and suffix with language abbreviation, for example: Doc.Pi Documentation List.en
   * The link of documentation list page should be added in **Documentation of Different Language** section of **Pi Documentation Team** page
-  * New documentation must prefix with its type, and suffix with language abbreviation
+  * New documentation must prefix with its type, if language is not English, it need to suffix with language abbreviation
       * Module development documentation prefix with `Dev.`
       * Module development tutorial prefix with `Tutorial.`
       * Front-end development prefix with `Front.`
       * User manual prefix with `Manual.`
-      * For example: Dev.Module I18n.en
+      * For example: Dev.Module I18n
   * New documentation title must be added to **Pi Documentation List** page, and be added following information:
       * by [***]() [ _In process_ ] _maintainer: [***]()_ 
   * If the documentation language is not English, an English version link must be added at first line of the documentation, such as
@@ -21,7 +21,7 @@
 * **添加新文档**
   * **documentation list**页必须添加`Doc.`前缀，同时添加该语言的缩写作为后缀，例如: Doc.Pi Documentation List.zh-cn
   * Documentation list页的链接要加到 **Pi Documentation Team** 页面的 **Documentation of Different Language** 项
-  * 新增文档必须将其类型作为前缀，同时添加该语言的缩写作为后缀
+  * 新增文档必须将其类型作为前缀，如果文档非英文，同时需要添加该语言的缩写作为后缀
       * 模块开发文档前缀为`Dev.`
       * 模块开发教程前缀为`Tutorial.`
       * 前端开发文档前缀为`Front.`
