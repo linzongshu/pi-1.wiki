@@ -80,7 +80,7 @@
   * **Backbone**
       * [表单验证实例](https://github.com/pi-engine/pi/wiki/Js-Backbone-demo) [ _待检查_ ] _维护人: [sexnothing](https://github.com/sexnothing)_
 * **用户手册**
-  * [安装](https://github.com/pi-engine/pi/wiki/Pi-Installation) [ _已验证_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
+  * [安装](https://github.com/pi-engine/pi/wiki/Manual.Pi-Installation.zh_cn) [ _已验证_ ] _维护人: [linzongshu](https://github.com/linzongshu)_
   * [部署](https://github.com/pi-engine/pi/wiki/Pi-Deployment) [ _已验证_ ] _维护人: [taiwen](https://github.com/taiwen)_
   * [Nginx部署](https://github.com/pi-engine/pi/blob/master/doc/nginx.conf) [ _已验证_ ] _维护人: [taiwen](https://github.com/taiwen)_
   * [Nginx虚拟主机](https://github.com/pi-engine/pi/blob/master/doc/nginx-site.conf) [ _已验证_ ] _维护人: [taiwen](https://github.com/taiwen)_
