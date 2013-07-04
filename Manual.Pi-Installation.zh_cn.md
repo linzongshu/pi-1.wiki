@@ -1,4 +1,6 @@
-   **1 环境配置**
+[English](https://github.com/pi-engine/pi/wiki/Manual.Pi-Installation)
+
+ **1 环境配置**
 
    Pi Engine的安装需要一些必要的软件以及环境配置，下面列出了一些基本的软件及其版本：
 
