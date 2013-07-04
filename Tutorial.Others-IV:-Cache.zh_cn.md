@@ -76,7 +76,7 @@ read()方法就是外部访问的入口，这个方法的方法名和参数可�
 clear()方法用于清除指定namespace的数据。它将调用父类的clear()方法来完成缓存区的数据清除。它的参数需要与read()方法中loadData()的参数保持一致，即，若loadData()的参数是字符串，clear()的参数就是这个字符串，若loadData()的参数是数组，clear()的参数就是模块名。
 而flush()方法就是清空通过这个缓存类生成的所有缓存数据。
 
-这里我们介绍下数据在缓存区的保存形式，先说下命名空间，也就是上面提到的唯一标识。目前对于一般的缓存（非用户或语言环境），它的命名空间的形式为{Tag}_{registryKey}_{module name}，其中Tag为AbstractRegistry指定的前缀，一般为registry，registryKey由缓存类名和模块名组成，形式为{module name}_{class name}，这两部分在实例化这个类的时候都已经生成，而module name就是通过loadData()方法传递过来的参数（字符串或数组里的module字段值）。对于上面代码生成的命名空间就是registry_member_account_member，clear('member')方法将清除这个命名空间下的所有缓存数据。另外，read()方法还可以传递其他参数给loadData()，这些参数也会决定缓存数据保存在不同的缓存文件里（以文件系统为例）。比如这里没带参数，那么缓存文件就是{prefix}_registry_member_account_member-registry.dat，若带一个参数值为hello，那么缓存文件就是{prefix}_registry_member_account_member-_hello.dat。这样就能保证不同情况的数组保存在不同文件，若用同一个缓存文件，会导致读取的数据与设想的不匹配。
+这里我们介绍下数据在缓存区的保存形式，先说下命名空间，也就是上面提到的唯一标识。目前对于一般的缓存（非用户或语言环境），它的命名空间的形式为{Tag}_{registryKey}_{module name}，其中Tag为AbstractRegistry指定的前缀，一般为registry，registryKey由缓存类名和模块名组成，形式为{module name}_{class name}，这两部分在实例化这个类的时候都已经生成，而module name就是通过loadData()方法传递过来的参数（字符串或数组里的module字段值）。对于上面代码生成的命名空间就是registry_member_account_member，clear('member')方法将清除这个命名空间下的所有缓存数据。另外，read()方法还可以传递其他参数给loadData()，这些参数也会决定缓存数据保存在不同的缓存文件里（以文件系统为例）。比如这里没带参数，那么缓存文件就是{prefix}_registry_member_account_member-registry.dat，若带一个参数值为hello，那么缓存文件就是{prefix}_registry_member_account_member-_hello.dat。这样就能保证不同情况的数据保存在不同文件，若用同一个缓存文件，会导致读取的数据与设想的不匹配。
 
 **4.2 调用缓存接口**
 
