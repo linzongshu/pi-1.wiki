@@ -19,9 +19,9 @@
         * Pi Doc Team
         * Guide to Doc Team
         * Pi Wiki Structure
-        * Different Language Version
-            * [English(en)](https://github.com/pi-engine/pi/wiki/Doc.Pi-Documentation-List.en)
-            * [中文简体(zh-cn)](https://github.com/pi-engine/pi/wiki/Doc.Pi-Documentation-List.zh_cn)
+        * Documentation of Different Language 
+            * English(en)
+            * 中文简体(zh-cn)
     * TODO
 * Introduction
 * User Guide
@@ -31,3 +31,7 @@
 * Front-end
 * Project
 * Wishes Pi Documentation List
+
+## Documentation of Different Language 
+* [English(en)](https://github.com/pi-engine/pi/wiki/Doc.Pi-Documentation-List.en)
+* [中文简体(zh-cn)](https://github.com/pi-engine/pi/wiki/Doc.Pi-Documentation-List.zh_cn)
