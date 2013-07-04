@@ -303,4 +303,4 @@ _图3-6 表单扩展_
 
 开发者可以运用同样的方法来扩展其他表单，实现自定义功能。
 
-### [Form Generation and Validation III](Tutorial.Form Generation and Validation III)
+### [Form Generation and Validation III](Tutorial.Form Generation and Validation III.zh_cn)
