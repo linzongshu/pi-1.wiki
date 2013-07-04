@@ -1,3 +1,5 @@
+[English](https://github.com/pi-engine/pi/wiki/Tutorial.Theme-and-Block-I)
+
 主题
 ------------
 
