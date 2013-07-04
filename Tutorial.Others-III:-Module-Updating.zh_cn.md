@@ -1,3 +1,5 @@
+[English](https://github.com/pi-engine/pi/wiki/Tutorial.Others-III%3A-Module-Updating)
+
 3. 模块更新
 -----------------
 
