@@ -86,7 +86,7 @@
    * [html](https://github.com/pi-engine/pi/wiki/Standard-html)
    * [phtml](https://github.com/pi-engine/pi/wiki/Standard-phtml)
   * [API](https://github.com/pi-engine/pi/wiki/template-API)
-  * Ajax
+  * [AJAX and JSON request](https://github.com/pi-engine/pi/wiki/Dev.Front-Ajax)
   * Backbone
    * [Form validate demo](https://github.com/pi-engine/pi/wiki/Js-Backbone-demo)
 
