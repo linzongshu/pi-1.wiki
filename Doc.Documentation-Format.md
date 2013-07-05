@@ -1,4 +1,9 @@
-## Look at this for English users
+## Guide for English users
+* Naming conventions
+  * All page names should be in Camel case
+  * Page names should be started with a leading prefix, for instance ```Dev.Module Structure```
+    * ```Dev.```
+    * ```Tutorial.```
 * **Adding A New Documentation**
   * The **documentation list** page must prefix with `Doc.` and suffix with language abbreviation, for example: Doc.Pi Documentation List.en
   * The link of documentation list page should be added in **Documentation of Different Language** section of **Pi Documentation Team** page
