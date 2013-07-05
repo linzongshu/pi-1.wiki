@@ -68,7 +68,7 @@
   * [Course 11: Pi Engine Mechanism](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism.zh_cn)
 
 # Front-end
-  * [Course Schedule](https://github.com/pi-engine/pi/wiki/front-end-course-schedule)
+  * [Course Schedule](https://github.com/pi-engine/pi/wiki/Dev.Front-Course-schedule)
   * [Frontend summary](https://github.com/pi-engine/pi/wiki/Front-end-summary)
   * Theme
    * [Concept and compose](https://github.com/pi-engine/pi/wiki/concept-and-compose)
