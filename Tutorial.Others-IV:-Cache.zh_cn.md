@@ -69,7 +69,7 @@ _路径：usr/module/member/src/Registry/Account.php_
 
 在这段代码里，我们创建了Account类继承自AbstractRegistry类用于处理缓存，类里创建了$module私有变量，保存当前的模块名。
 
-类里共创建了三个私有方法：loadDynamic(), clear()和flush()。这个三个私有方法都覆盖了父类的同名方法，不能更改。loadDynamic()方法用于读取数据库，也在就是整个流程中，判断缓冲区没有缓存时执行的流程，这个方法的参数由read()方法里的loadData()传递过来的，我们在loadDynamic()方法里，将account表里所有的数据都读取出来。
+类里共创建了三个私有方法：loadDynamic(), clear()和flush()。这个三个私有方法都覆盖了父类的同名方法，不能更改。loadDynamic()方法用于读取数据库，也就是在整个流程中，判断缓冲区没有缓存时执行的流程，这个方法的参数由read()方法里的loadData()传递过来的，我们在loadDynamic()方法里，将account表里所有的数据都读取出来。
 
 read()方法就是外部访问的入口，这个方法的方法名和参数可以自定义，这里我们采用最简单的方式，不带任何参数。在read()方法里必须调用loadData()方法，这个方法是父类的方法，不需要覆盖，它会根据参数生成唯一标识，再根据这个唯一标识读取缓存，如果缓存不存在就调用loadDynamic()方法从数据区读取数据，最后再写入缓存区。loadData()的参数可以是字符串或数组，如果是数组，必须要有module字段。这里的compact()函数就是将$module变量的值赋给$options变量的module字段。
 
