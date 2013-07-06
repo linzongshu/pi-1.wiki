@@ -81,10 +81,10 @@
    * Step by step
    * [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-advance)
   * Standard
-   * [css](https://github.com/pi-engine/pi/wiki/Dev.Front-Css-standard)
-   * [js](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
-   * [html](https://github.com/pi-engine/pi/wiki/Dev.Front-Standard-html)
-   * [phtml](https://github.com/pi-engine/pi/wiki/Standard-phtml)
+   * [CSS](https://github.com/pi-engine/pi/wiki/Dev.Front-Css-Standard)
+   * [JavaScript](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
+   * [HTML](https://github.com/pi-engine/pi/wiki/Dev.Front-Standard-html)
+   * [PTHML](https://github.com/pi-engine/pi/wiki/Standard-phtml)
   * [API](https://github.com/pi-engine/pi/wiki/Dev.Front-Template-API)
   * [AJAX and JSON request](https://github.com/pi-engine/pi/wiki/Dev.Front-Ajax)
   * Backbone
