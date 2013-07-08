@@ -16,16 +16,14 @@ Step 1: Features and Requirements
 
 Step 2: Design
 ----------------
-**1: Detailed flowchart**
+**1: System Architecture**
 
 * Output: diagram (MS Visio)
+* Content:
+    * The internal architecture of the system
+    * The external architecture of the system and other related system
 
-**2: Meta design**
-
-* Output
-    * list
-
-**3: Controller && Action design**
+**2: Controller && Action design**
 * Output
     * List
     
@@ -37,24 +35,26 @@ Step 2: Design
             * AJAX:     No
             * Template: index-index.phtml
 
-**4: Database Design**
+**3: Block**
 * Output
-    * Table
-        * Name
-        * Type
-        * Length
-        * Default value
+    * List
         * Description
-    * Tables relationship
-        * Tools: Workbench
+        * Config list
+            * Name
+            * Type
+            * Description
+            * Default values
 
-* Table Template:
+* List Template
+    * RecentUser
+        * Description: List recently log in users
+        * Configs:
+            * list-count
+                * Description:    total list count
+                * Type:           text
+                * Default values: 40
 
-|Name|Type|Length|Default value|Description|
-|:--:|:--:|:----:|:-----------:|:---------:|
-| id |int |  10  |    NULL     |AUTO_INCREMENT PRIMARY UNIQUE|
-
-**5: Api design**
+**4: Api design**
 * Output
     * List
         * Package
@@ -77,7 +77,31 @@ Step 2: Design
 
     `$result = Pi::service('api')->demo->test('test);`
 
-**6: Config design**
+**5: Main Program Logical Flowchart**
+* Output: diagram (MS Visio)
+
+**6: Database Design**
+* Output
+    * Table
+        * Name
+        * Type
+        * Length
+        * Default value
+        * Description
+    * Tables relationship
+        * Tools: Workbench
+
+* Table Template:
+
+|Name|Type|Length|Default value|Description|
+|:--:|:--:|:----:|:-----------:|:---------:|
+| id |int |  10  |    NULL     |AUTO_INCREMENT PRIMARY UNIQUE|
+
+**7: System Component**
+* Output: list
+* Content: the special system resource used
+
+**8: Config design**
 * Output
     * List
         * Name
@@ -94,111 +118,6 @@ Step 2: Design
         * Category:      general
         * Type:          text
         * Default value: 40
-
-**7: Form design ?**
-* Output
-    * List
-        * Filename
-        * Section(admin or front)
-        * Name
-        * Title
-        * Description
-
-* List Template
-    * AddForm
-        * Section: admin
-
-**8: Block design**
-* Output
-    * List
-        * Description
-        * Config list
-            * Name
-            * Type
-            * Description
-            * Default values
-
-* List Template
-    * RecentUser
-        * Description: List recently log in users
-        * Configs:
-            * list-count
-                * Description:    total list count
-                * Type:           text
-                * Default values: 40
-
-**9: Page design**
-* Output
-    * List
-        * Name
-        * Access
-        * Block
-        * Controller
-        * Action
-        * Section
-
-**10 Resource design**
-* Output
-    * List
-        * Name
-        * Access
-        * Parent
-        * Section
-
-* List Template
-    * test
-        * Section: admin
-        * Access:  manager, staff
-
-**11 Navigation**
-* Output
-    * List
-        * Items
-            * Name
-            * Levels
-            * Url
-            * Controller
-            * Action
-            * Route
-            * Callback
-
-* List Template
-    * list
-        * Route:      admin
-        * Controller: index
-        * Action:     list
-        * Callback:   Module\\Demo\\Navigation::admin
-        * Levels:     1
-
-**12 Route design**
-* Output
-    * List
-        * Route Configuration
-            * Name
-            * Priority
-            * Prefix
-            * Type
-            * Options
-            * Default Action
-        * Custom urls
-            * Url
-            * Controller and action
-
-* List Template
-    * Route
-        * Name:     channel
-        * Type:     Module\\Channel\\Route\\Channel
-        * Priority: 100
-        * Options:
-            * Parameter Delimiter: '/'
-        * Default Action:
-            * Controller: index
-            * Action:     index
-
-    * Custom Urls
-       * domain/login
-           * Controller: index
-           * Action:     login
 
 Step 3: Coding
 ----------------
