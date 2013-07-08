@@ -86,11 +86,12 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 1. 通用命名规范
    * 所有基于脚本的选择器都使用`js-`为前缀。
      <pre>
-.js-delete
-.js-add
-.js-edit
-.js-update
-.js-cancel
+.js-delete      //delete action
+.js-add         //add action 
+.js-edit        //edit action
+.js-update      //update action 
+.js-cancel      //cancel btn
+.js-save        //save btn
 </pre>
 
 2. **主题**<br>
