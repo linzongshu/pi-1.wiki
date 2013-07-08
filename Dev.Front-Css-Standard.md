@@ -89,7 +89,8 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 .js-delete      //delete action
 .js-add         //add action 
 .js-edit        //edit action
-.js-update      //update action 
+.js-update      //update action
+.js-search      //search action 
 .js-cancel      //cancel btn
 .js-save        //save btn
 </pre>
