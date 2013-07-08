@@ -6,7 +6,7 @@
  1. [概念及组成](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-concept-and-compose)
  2. [文件结构以及文件说明](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file)
  3. step by step
- 4. 高级功能
+ 4. [高级功能](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance)
     * [主题继承，方便模板共用](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance#)
     * [主题覆盖模块开发者模板及 asset 文件](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance#-1)
     * [区块模板创建](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance#-2)
@@ -15,7 +15,7 @@
  1. [概念及组成](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-concept-and-compose)
  2. [文件结构以及文件说明](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-file)
  3. step by step
- 4. 高级功能
+ 4. [高级功能](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-advance)
     * [system 模块提供的常用组件](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-advance)
     * [widget 模块，常用网址组件自定义](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-advance)
 
