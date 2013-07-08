@@ -83,7 +83,16 @@ font-family: '\5FAE\8F6F\96C5\9ED1', 'Microsoft Yahei';
 unicode计算方法：使用chrome或firefox调试插件，直接在console控制台中输入  escape('宋体')，可返回一串字符串："%u5B8B%u4F53" 将其改写为 “\5B8B\4F53″ ，这就是宋体的 Unicode 编码 啦。
 
 ### css 命名规范
-1. **主题**<br>
+1. 通用命名规范
+   * 所有基于脚本的选择器都使用`js-`为前缀。
+     <pre>
+.js-delete
+.js-add
+.js-edit
+.js-update
+</pre>
+
+2. **主题**<br>
 <pre>
 /* Base */
 body { 
@@ -136,7 +145,7 @@ p {
   1. Base主要包含一些html标签重置样式。
   1. Common样式主要包含列表，按钮，表单，提示信息等样式。
 
-2. **模块**<br>
+3. **模块**<br>
 <pre>
 /* Common */;
 .article-mb {
