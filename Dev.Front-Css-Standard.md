@@ -90,6 +90,7 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 .js-add
 .js-edit
 .js-update
+.js-cancel
 </pre>
 
 2. **主题**<br>
