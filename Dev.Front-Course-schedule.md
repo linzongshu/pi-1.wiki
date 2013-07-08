@@ -1,6 +1,5 @@
 ### Pi前端概述
-1. [页面结构](https://github.com/pi-engine/pi/wiki/Page-structor#)
-1. [内容结构](https://github.com/pi-engine/pi/wiki/Page-structor#-1)
+1. [页面结构](https://github.com/pi-engine/pi/wiki/Dev.Front-Summary#)
 1. [内容提取](https://github.com/pi-engine/pi/wiki/Page-structor#-1)
 
 ### 主题开发
