@@ -88,13 +88,13 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 1. 通用命名规范
    * 所有基于脚本的选择器都使用`js-{module name}-`为前缀。(css文件中不能出现这个前缀的类名)
      <pre>
-.js-system-delete      //delete action
 .js-system-add         //add action 
-.js-system-edit        //edit action
+.js-system-delete      //delete action
 .js-system-update      //update action
 .js-system-search      //search action 
 .js-system-cancel      //cancel btn
 .js-system-save        //save btn
+.js-system-edit        //edit btn
 </pre>
 
 2. **主题**<br>
