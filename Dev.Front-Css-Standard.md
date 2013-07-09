@@ -95,6 +95,7 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 .system-js-cancel      //cancel btn
 .system-js-save        //save btn
 .system-js-edit        //edit btn
+.system-js-submit      //submit btn
 </pre>
 
 2. **主题**<br>
