@@ -86,15 +86,15 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 
 ### css 命名规范
 1. 通用命名规范
-   * 所有基于脚本的选择器都使用`js-{module name}-`为前缀。(css文件中不能出现这个前缀的类名)
+   * 所有基于脚本的选择器都使用`{module name}-js-`为前缀。(css文件中不能出现这个前缀的类名)
      <pre>
-.js-system-add         //add action 
-.js-system-delete      //delete action
-.js-system-update      //update action
-.js-system-search      //search action 
-.js-system-cancel      //cancel btn
-.js-system-save        //save btn
-.js-system-edit        //edit btn
+.system-js-add         //add action 
+.system-js-delete      //delete action
+.system-js-update      //update action
+.system-js-search      //search action 
+.system-js-cancel      //cancel btn
+.system-js-save        //save btn
+.system-js-edit        //edit btn
 </pre>
 
 2. **主题**<br>
