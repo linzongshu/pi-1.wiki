@@ -3,7 +3,9 @@
 * All module specific CSS class/ID names are highly suggested to be prefixed with module identifier, for instance ```article-```
 
 # Note
-Refer to [Google HTML/CSS Coding Standard](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml) for details. Following text is solely for Chinese explanation and might be incomplete or inappropriate.
+* Refer to [Google HTML/CSS Coding Standard](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml) for details. 
+* Refer to [more strict practices](http://specialmoves.github.io/coding-standards-front-end/) suggested by [@krisxoofoo](https://github.com/krisxoofoo).
+* Following text is solely for Chinese explanation and might be incomplete or inappropriate.
 
 ### 编码规范 
 1. 从内嵌资源中删掉协议
