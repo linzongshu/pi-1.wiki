@@ -50,7 +50,7 @@ from [Google+](https://plus.google.com/)
   * small：30*30
 
 * [Renren](http://www.renren.com/)
-  * maxium width:200,height adapt  
+  * maxium width:200,height adapt to width
   * 177*177
   * 152*152  
   * 100*100  
@@ -59,7 +59,7 @@ from [Google+](https://plus.google.com/)
   * 30*30 
 
 * [Douban](http://www.douban.com)
-  * large：maxium width 160,height adapt 
+  * large：maxium width 160,height adapt to width
   * small：48*48
 
 * [Baidu](http://www.baidu.com)
