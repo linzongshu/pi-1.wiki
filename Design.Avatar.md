@@ -1,20 +1,30 @@
 * Avatar sizes 
 
 XXLarge: 214*214
+
 XLarge: 120*120
+
 Large: 96*96
+
 Normal: 80*80
+
 Medium: 46*46
+
 Small: 28*28
+
 Xsmall: 24*24
+
 Mini（icon size）: 16*16
 
 from [Google+](https://plus.google.com/)
 
 Reference:
-[腾讯](http://wiki.open.qq.com/wiki/%E5%89%8D%E7%AB%AF%E9%A1%B5%E9%9D%A2%E8%A7%84%E8%8C%83)：
-空间头像尺寸有：100px，50px，30px 3种规格。
-朋友头像尺寸有：100px，60px，30px 3种规格。
+
+* [腾讯](http://wiki.open.qq.com/wiki/%E5%89%8D%E7%AB%AF%E9%A1%B5%E9%9D%A2%E8%A7%84%E8%8C%83)：
+
+  * 空间头像尺寸有：100px，50px，30px 3种规格。
+
+  * 朋友头像尺寸有：100px，60px，30px 3种规格。
 
 [微博](http://open.weibo.com/wiki/%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83)
 xlarge：180*180
