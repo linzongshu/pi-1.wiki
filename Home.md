@@ -53,6 +53,9 @@
 # Translator Guide
 * [Translation Skeleton](https://github.com/pi-engine/pi/blob/master/doc/readme-i18n.txt)
 
+# Design
+* [Avatar size](https://github.com/pi-engine/pi/wiki/Design.Avatar)
+
 # Tutorials
 * [Course Schedule](https://github.com/pi-engine/pi/wiki/Tutorial.Course-Schedule.zh_cn)
 * Courses
