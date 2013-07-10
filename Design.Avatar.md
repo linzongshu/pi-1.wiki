@@ -20,57 +20,56 @@ from [Google+](https://plus.google.com/)
 
 ## Reference
 * [Google+](https://plus.google.com/)
-  * 214*214  Used in accounts page
-  * 120*120  Used in personal profile page
-  * 96*96   Used in brief account info 
+  * 214*214  used on accounts page
+  * 120*120  used on personal profile page
+  * 96*96   used on brief account info 
   * 80*80  used on user list in "circles"&brief profile info
-  * 50*50  used in 
-  * 46*46  used on threads
+  * 50*50  used on top navigation bar 
+  * 46*46  used on followings's avatar on threads
   * 28*28  used on comments on threads
-  * 24*24 used on top navigation bar
-  * icon 16*16
+  * 24*24 used on top navigation bar on google homepage
+  * 16*16 commonly used icon size 
 
-* Gravatar:
+* [Gravatar](https://en.gravatar.com/site/implement/images/)
   * Default:80*80
 
-* Linkedin:
+* [Linkedin](http://www.linkedin.com/)
   * xlarge：200*200 
   * middle：60*60  40*40
   * small：20*20 
 
-* [腾讯](http://wiki.open.qq.com/wiki/%E5%89%8D%E7%AB%AF%E9%A1%B5%E9%9D%A2%E8%A7%84%E8%8C%83)：
+* [QQ](http://wiki.open.qq.com/wiki/%E5%89%8D%E7%AB%AF%E9%A1%B5%E9%9D%A2%E8%A7%84%E8%8C%83)：
 
-  * 空间头像尺寸有：100px，50px，30px 3种规格。
-  * 朋友头像尺寸有：100px，60px，30px 3种规格。
+  * qzone:100px，50px，30px 
+  * pengyou:100px，60px，30px 
 
-* [微博](http://open.weibo.com/wiki/%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83)
+* [Sina weibo](http://open.weibo.com/wiki/%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83)
   * xlarge：180*180
   * large：80*80
   * normal：50*50
   * small：30*30
 
-* [人人](http://www.renren.com/)
-  * 宽度最大为200，高度自适应  
-  * 177*177（包括外边框尺寸：189*189）
+* [Renren](http://www.renren.com/)
+  * maxium width:200,height adapt  
+  * 177*177
   * 152*152  
   * 100*100  
   * 56*56   
   * 50*50  
   * 30*30 
 
-* [豆瓣](http://www.douban.com)
-  * large：最大宽度160，高度根据比例缩放
+* [Douban](http://www.douban.com)
+  * large：maxium width 160,height adapt 
   * small：48*48
 
-* [百度]
+* [Baidu](http://www.baidu.com)
   * large：110*110;90*90 
   * middle：65*65;50*50 
 
-* [知乎](http://www.zhihu.com)
+* [Zhihu](http://www.zhihu.com)
   * large：100*100
   * middle：50*50；38*38
   * small：27*27；25*25
-
 
 ## Usecases
 
@@ -84,30 +83,28 @@ from [Google+](https://plus.google.com/)
   * change profile image--original,large,middle,small
 
 * timeline
-  * following头像——small
-     - hover后简介处的头像——middle 
-  * 用户推荐——small
-  * 关注者/被关注者列表——small
-    * 查看全部关注者/被关注者——small
-  * comment——small
-  * visitor——small
+  * following--small
+  * brief profile info--middle 
+  * recommended users list--small
+  * followers/following list--small
+  * comment--small
+  * recent visitor list--small
 
 * search users
-  - search advice--small
-  - search--middle
+  * search advice--small
+  * search results--middle
 
-使用其他站内服务
-  - 论坛头像
-  - 博客头像
-
-* 顶部导航个人中心——mini
+* top navigation bar——xsmall
 
 * notification
-  - 新增关注——small/mini
+  * new followers--small/xsmall
 
 * message
-  - sender&recipient‘s avatar——small
+  * sender&recipient‘s avatar--small
 
-* 第三方登陆——middle/small
+* other sevice
+  * forum
+  * blog 
 
+* third-party services--middle/small
 
