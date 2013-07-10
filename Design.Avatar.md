@@ -1,3 +1,6 @@
+Author: [@loidco](https://github.com/loidco)
+
+
 ## Avatar sizes 
 
 * XXLarge: 214*214
@@ -16,7 +19,7 @@
 
 * Mini（icon size）: 16*16
 
-from [Google+](https://plus.google.com/)
+From [Google+](https://plus.google.com/)
 
 ## Reference
 * [Google+](https://plus.google.com/)
@@ -50,7 +53,7 @@ from [Google+](https://plus.google.com/)
   * small：30*30
 
 * [Renren](http://www.renren.com/)
-  * maxium width:200,height adapt to width
+  * maxium width: 200, height adapt to width
   * 177*177
   * 152*152  
   * 100*100  
@@ -59,7 +62,7 @@ from [Google+](https://plus.google.com/)
   * 30*30 
 
 * [Douban](http://www.douban.com)
-  * large：maxium width 160,height adapt to width
+  * large：maxium width 160, height adapt to width
   * small：48*48
 
 * [Baidu](http://www.baidu.com)
@@ -73,38 +76,37 @@ from [Google+](https://plus.google.com/)
 
 ## Usecases
 
-* register
-  * Upload profile image--large
+* Register
+  * Upload profile image: large (original)
 
-* profile page
-  * avatar--large
+* Profile page
+  * avatar - large
 
-* setting
-  * change profile image--original,large,middle,small
+* Setting
+  * Change profile image: original, large, medium, small
 
-* timeline
-  * following--small
-  * brief profile info--middle 
-  * recommended users list--small
-  * followers/following list--small
-  * comment--small
-  * recent visitor list--small
+* Timeline
+  * Following: small
+  * Brief profile info: medium
+  * Recommended users list: small
+  * Followers/following list: small
+  * Comment: small
+  * Recent visitor list: small
 
-* search users
-  * search advice--small
-  * search results--middle
+* Search users
+  * Search advice: small
+  * Search results: medium
 
-* top navigation bar——xsmall
+* Top navigation bar: xsmall
 
-* notification
-  * new followers--small/xsmall
+* Notification
+  * New followers: small/xsmall
 
-* message
-  * sender&recipient‘s avatar--small
+* Message
+  * Sender & recipient‘s avatar: small
 
-* other sevice
-  * forum
-  * blog 
+* Other service
+  * Forum
+  * Blog 
 
-* third-party services--middle/small
-
+* Third-party services: medium/small
