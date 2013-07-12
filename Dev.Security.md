@@ -27,4 +27,6 @@
       * Generic: `$var = _request('var_name', 'int');` alias in a controller action: `$var = $this->params()->request('var_name', 'int');`
   * Filter a value: `$var = _filter($rawValue, 'email');`
   * Sanitize a value: `$value = _sanitize($rawValue, 'float', 'allow_thousand');`
+  * Escape a string: `$escapedText = _escape($rawText[, ''|'html'|'css'|'url']);
+  * Strip a string: `$strippedText = _strip($rawText[, ' '|'-']);
 * Auditing and monitoring 
