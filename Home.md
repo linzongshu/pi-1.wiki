@@ -1,5 +1,5 @@
 ***
-* [Documentation Team and Task Management](https://github.com/pi-engine/pi/wiki/Pi-Documentation-Team)
+* [Documentation Team and Task](https://github.com/pi-engine/pi/wiki/Pi-Documentation-Team)
 * [Wishlist and TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)
 
 
@@ -67,6 +67,8 @@
   * [Route](https://github.com/pi-engine/pi/blob/master/doc/readme-route.txt)
   * [Taxonomy](https://github.com/pi-engine/pi/blob/master/doc/readme-taxonomy.txt)
   * [Template](https://github.com/pi-engine/pi/blob/master/doc/readme-template.txt)
+* API
+  * [Pi API Index](https://github.com/pi-engine/pi/wiki/Dev.API-Index)
 
 # Translator Guide
 * [Translation Skeleton](https://github.com/pi-engine/pi/blob/master/doc/readme-i18n.txt)
