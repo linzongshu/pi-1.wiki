@@ -1,24 +1,27 @@
-**Pi Development Best Practice**
+Pi Development Best Practices
+=============================
 
-* Coding Standards
-  * PHP Standard
-    * [PSR compliant](https://github.com/php-fig/fig-standards)    
-    * [Zend Framework](http://framework.zend.com/wiki/display/ZFDEV2/Coding+Standards)
-  * [HTML Standard](https://github.com/pi-engine/pi/wiki/Dev.Code-Standard-HTML)
-  * [CSS Standard](https://github.com/pi-engine/pi/wiki/Dev.Front-Css-Standard)
-  * [JavaScript Standard](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
-  * All code must be strictly compliant to its corresponding standards, no warning/notice messages allowed
+Coding Standards
+----------------
+* PHP Standard
+  * [PSR compliant](https://github.com/php-fig/fig-standards)    
+  * [Zend Framework](http://framework.zend.com/wiki/display/ZFDEV2/Coding+Standards)
+* [HTML Standard](https://github.com/pi-engine/pi/wiki/Dev.Code-Standard-HTML)
+* [CSS Standard](https://github.com/pi-engine/pi/wiki/Dev.Front-Css-Standard)
+* [JavaScript Standard](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
+* All code must be strictly compliant to its corresponding standards, no warning/notice messages allowed
 
 
 
-* Semantic Versioning Specification 
-  * For transparency and insight into our release cycle, and striving to maintain backward compatibility, Xoops/Pi Engine will be maintained under the [Semantic Versioning guidelines](http://semver.org/) as much as possible.
-  * Releases will be numbered in the following format:
+Semantic Versioning Specification 
+---------------------------------
+* For transparency and insight into our release cycle, and striving to maintain backward compatibility, Xoops/Pi Engine will be maintained under the [Semantic Versioning guidelines](http://semver.org/) as much as possible.
+* Releases will be numbered in the following format:
       `<major>.<minor>.<patch>`
-    And constructed with the following guidelines:
-     * Breaking backward compatibility bumps the major (and resets the minor and patch)
-     * New additions without breaking backward compatibility bumps the minor (and resets the patch)
-     * Bug fixes and misc changes bumps the patch
+  And constructed with the following guidelines:
+  * Breaking backward compatibility bumps the major (and resets the minor and patch)
+  * New additions without breaking backward compatibility bumps the minor (and resets the patch)
+  * Bug fixes and misc changes bumps the patch
 
 
 
