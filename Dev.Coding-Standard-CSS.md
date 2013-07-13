@@ -35,7 +35,7 @@ h3 {
 * Group style sheet sections together by using comments. Separate sections with new lines. [?](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml?showone=Section_Comments#Section_Comments)
 
 Rules considering PHP Coding Standards and [other projects](http://specialmoves.github.io/coding-standards-front-end/)
-* Use tabs for indentation: length of 4 spaces.
+* **Use tabs for indentation: length of 4 spaces.**
 * Prefix property value with tabbed spaces in a block:
 ```
 .download {
