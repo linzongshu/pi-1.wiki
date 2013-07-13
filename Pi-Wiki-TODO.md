@@ -1,3 +1,7 @@
+TODO
+----
+> Organized TODO list by Doc Team
+
 Wiki TODO list for documentation team:
 * Mail service usage
 * Module template inheritance (overriding) in theme
@@ -22,3 +26,7 @@ New Documentation
 * Configuration of var/config folder
 * File Download
 * Oauth
+
+Wishlist
+--------
+> Requests and wishlist from users
