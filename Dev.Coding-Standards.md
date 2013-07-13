@@ -1,4 +1,8 @@
 **Pi Development Best Practice**
+* Standard
+  * [CSS Standard](https://github.com/pi-engine/pi/wiki/Dev.Front-Css-Standard)
+  * [JavaScript Standard](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
+  * [HTML Standard](https://github.com/pi-engine/pi/wiki/Dev.Front-Standard-html)
 
 * Coding Standards
   * PHP - PSR compliant https://github.com/php-fig/fig-standards http://framework.zend.com/wiki/display/ZFDEV2/Coding+Standards
