@@ -1,3 +1,13 @@
+# Note
+* Refer to [Google HTML/CSS Coding Standard](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml) for details. 
+* Following text is solely for Chinese explanation and might be incomplete or inappropriate.
+
+## HTML5
+## XHTML
+## HTML4
+
+
+***
 
 1. 文档声明
 <pre>
