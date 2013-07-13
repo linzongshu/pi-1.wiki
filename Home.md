@@ -23,6 +23,7 @@
   * [Database Schema](https://github.com/pi-engine/pi/wiki/Dev.Database-Schema)
   * [Code Review](https://github.com/pi-engine/pi/wiki/Dev.Code-Review)
   * [Pi Security](https://github.com/pi-engine/pi/wiki/Dev.Security)
+  * [Variable Filtering](https://github.com/pi-engine/pi/wiki/Dev.Filtering)
   * [Development Tools](https://github.com/pi-engine/pi/wiki/Dev.Tools)
 * Engine Development
   * [Role Oriented Architecture (PPT)](https://github.com/pi-engine/pi/blob/master/doc/RoleOrientedAchitecture-20121201.pdf)
@@ -33,7 +34,7 @@
   * [Kernel APIs](https://github.com/pi-engine/pi/wiki/Dev.Kernel-APIs)
   * [Configuration](https://github.com/pi-engine/pi/wiki/Dev.Module-Configuration)
   * [Authorization](https://github.com/pi-engine/pi/wiki/Dev.Module-Authorization)
-  * [Custom setup](https://github.com/pi-engine/pi/wiki/Dev.Module-Installation)
+  * [Customization for installation](https://github.com/pi-engine/pi/wiki/Dev.Module-Installation)
   * [Route](https://github.com/pi-engine/pi/wiki/Dev.Module-Route)
   * [I18n](https://github.com/pi-engine/pi/wiki/Dev.Module-I18n)
   * [Pagination](https://github.com/pi-engine/pi/wiki/Dev.Module-Pagination)
@@ -41,6 +42,23 @@
   * [Parameters](https://github.com/pi-engine/pi/wiki/Dev.Module-Parameters)
   * [Database](https://github.com/pi-engine/pi/wiki/Dev.Module-Database)
   * [Form](https://github.com/pi-engine/pi/wiki/Dev.Module-Form)
+* Front-end Development
+  * [Course Schedule](https://github.com/pi-engine/pi/wiki/Dev.Front-Course-schedule)
+  * [Frontend summary](https://github.com/pi-engine/pi/wiki/Dev.Front-Summary)
+  * Theme
+    * [Concept and compose](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-concept-and-compose)
+    * [File structor and file explain](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file)
+    * Step by step
+    * [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance)
+  * Module template
+    * [Concept and compose](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-concept-and-compose)
+    * [File structure and file explain](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-file)
+    * Step by step
+    * [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-advance)
+  * [Template API](https://github.com/pi-engine/pi/wiki/Dev.Front-Template-API)
+  * [AJAX and JSON request](https://github.com/pi-engine/pi/wiki/Dev.Front-Ajax)
+  * Backbone
+    * [Form validate demo](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-Backbone-demo)
 * Theme Design
   * [Theme Structure](https://github.com/pi-engine/pi/wiki/Dev.Theme-Structure)
   * [Theme Helpers](https://github.com/pi-engine/pi/wiki/Dev.Theme-Helpers)
@@ -71,28 +89,6 @@
 * Enhance
   * [Course 11: Pi Engine Mechanism](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism.zh_cn)
 
-# Front-end
-  * [Course Schedule](https://github.com/pi-engine/pi/wiki/Dev.Front-Course-schedule)
-  * [Frontend summary](https://github.com/pi-engine/pi/wiki/Dev.Front-Summary)
-  * Theme
-   * [Concept and compose](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-concept-and-compose)
-   * [File structor and file explain](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file)
-   * Step by step
-   * [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance)
-  * Module
-   * [Concept and compose](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-concept-and-compose)
-   * [File structor and file explain](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-file)
-   * Step by step
-   * [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-advance)
-  * Standard
-   * [CSS](https://github.com/pi-engine/pi/wiki/Dev.Front-Css-Standard)
-   * [JavaScript](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
-   * [HTML](https://github.com/pi-engine/pi/wiki/Dev.Front-Standard-html)
-   * [PHTML](https://github.com/pi-engine/pi/wiki/Standard-phtml)
-  * [API](https://github.com/pi-engine/pi/wiki/Dev.Front-Template-API)
-  * [AJAX and JSON request](https://github.com/pi-engine/pi/wiki/Dev.Front-Ajax)
-  * Backbone
-   * [Form validate demo](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-Backbone-demo)
 
 # Projects
 * Module list
