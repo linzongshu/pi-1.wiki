@@ -6,8 +6,8 @@ Coding Standards
 * PHP Standard
   * [PSR compliant](https://github.com/php-fig/fig-standards)    
   * [Zend Framework](http://framework.zend.com/wiki/display/ZFDEV2/Coding+Standards)
-* [HTML Standard](https://github.com/pi-engine/pi/wiki/Dev.Code-Standard-HTML)
-* [CSS Standard](https://github.com/pi-engine/pi/wiki/Dev.Front-Css-Standard)
+* [HTML Standard](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-HTML)
+* [CSS Standard](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS)
 * [JavaScript Standard](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
 * All code must be strictly compliant to its corresponding standards, no warning/notice messages allowed
 
