@@ -1,7 +1,6 @@
 ***
-* **[FIRST OF ALL](https://github.com/pi-engine/pi/wiki/Pi-Documentation-Team)**
+* **[Documentation Team and Task Management](https://github.com/pi-engine/pi/wiki/Pi-Documentation-Team)**
 * _[TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
-* [Development Tools](https://github.com/pi-engine/pi/wiki/Development-Tools)
 
 
 # Introduction
@@ -24,6 +23,7 @@
   * [Database Schema](https://github.com/pi-engine/pi/wiki/Dev.Database-Schema)
   * [Code Review](https://github.com/pi-engine/pi/wiki/Dev.Code-Review)
   * [Pi Security](https://github.com/pi-engine/pi/wiki/Dev.Security)
+  * [Development Tools](https://github.com/pi-engine/pi/wiki/Dev.Tools)
 * Engine Development
   * [Role Oriented Architecture (PPT)](https://github.com/pi-engine/pi/blob/master/doc/RoleOrientedAchitecture-20121201.pdf)
   * [Backoffice Readme](https://github.com/pi-engine/pi/blob/master/doc/readme-backoffice.txt)
