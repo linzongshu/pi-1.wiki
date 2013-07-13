@@ -7,6 +7,8 @@ Wiki TODO list for documentation team:
 * Module template inheritance (overriding) in theme
 * Theme template inheritance
 * Translation manual: build a translation file; translate a file
+* Pi API Index [in process](https://github.com/pi-engine/pi/wiki/Dev.API-Index)
+
 
 Documentation need to be modified
 * Kernel APIs
