@@ -1,6 +1,6 @@
 ***
 * [Documentation Team and Task Management](https://github.com/pi-engine/pi/wiki/Pi-Documentation-Team)
-* [Wishlist and TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)_
+* [Wishlist and TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo)
 
 
 # Introduction
