@@ -14,4 +14,4 @@
 * Abandoned: _Indent by 2 spaces at a time._ [?](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml?showone=Indentation#Indentation) -> [?](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-HTML#amended-rules)
 
 ## Amended Rules
-* Use tabs for indentation: length of **4 spaces.** [?](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP) [?](http://specialmoves.github.io/coding-standards-front-end/)
+* Use tabs for indentation: length of **4 spaces.** [?](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP)|[?](http://specialmoves.github.io/coding-standards-front-end/)
