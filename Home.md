@@ -18,17 +18,20 @@
     * [Nginx Virtual Host](https://github.com/pi-engine/pi/blob/master/doc/nginx-site.conf)
 
 # Developer Guide
-* Best Practices
+
+## Best Practices
   * [Coding Standards](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standards)
   * [Database Schema](https://github.com/pi-engine/pi/wiki/Dev.Database-Schema)
   * [Code Review](https://github.com/pi-engine/pi/wiki/Dev.Code-Review)
   * [Pi Security](https://github.com/pi-engine/pi/wiki/Dev.Security)
   * [Variable Filtering](https://github.com/pi-engine/pi/wiki/Dev.Filtering)
   * [Development Tools](https://github.com/pi-engine/pi/wiki/Dev.Tools)
-* Engine Development
+
+## Framework/Engine Development
   * [Role Oriented Architecture (PPT)](https://github.com/pi-engine/pi/blob/master/doc/RoleOrientedAchitecture-20121201.pdf)
   * [Backoffice Readme](https://github.com/pi-engine/pi/blob/master/doc/readme-backoffice.txt)
-* Module Development
+
+## Module Development
   * [Module Workflow](https://github.com/pi-engine/pi/wiki/Dev.Module-Workflow)
   * [Module Structure](https://github.com/pi-engine/pi/wiki/Dev.Module-Structure)
   * [Kernel APIs](https://github.com/pi-engine/pi/wiki/Dev.Kernel-APIs)
@@ -42,32 +45,40 @@
   * [Parameters](https://github.com/pi-engine/pi/wiki/Dev.Module-Parameters)
   * [Database](https://github.com/pi-engine/pi/wiki/Dev.Module-Database)
   * [Form](https://github.com/pi-engine/pi/wiki/Dev.Module-Form)
-* Front-end Development
+
+## Front-end Development
   * [Course Schedule](https://github.com/pi-engine/pi/wiki/Dev.Front-Course-schedule)
-  * [Frontend summary](https://github.com/pi-engine/pi/wiki/Dev.Front-Summary)
-  * Theme
-    * [Concept and compose](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-concept-and-compose)
-    * [File structor and file explain](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file)
-    * Step by step
-    * [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance)
-  * Module template
-    * [Concept and compose](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-concept-and-compose)
-    * [File structure and file explain](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-file)
-    * Step by step
-    * [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-advance)
-  * [Template API](https://github.com/pi-engine/pi/wiki/Dev.Front-Template-API)
-  * [AJAX and JSON request](https://github.com/pi-engine/pi/wiki/Dev.Front-Ajax)
-  * Backbone
-    * [Form validate demo](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-Backbone-demo)
-* Theme Design
+  * [Front-end summary](https://github.com/pi-engine/pi/wiki/Dev.Front-Summary)
+
+### Theme Development
+  * [Concept and compose](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-concept-and-compose)
+  * [File and structure](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file)
+  * Step by step
+  * [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance)
   * [Theme Structure](https://github.com/pi-engine/pi/wiki/Dev.Theme-Structure)
   * [Theme Helpers](https://github.com/pi-engine/pi/wiki/Dev.Theme-Helpers)
-* Readme Readings
+
+### Module Template
+* [Concept and compose](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-concept-and-compose)
+* [File structure and file explain](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-file)
+* Step by step
+* [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-advance)
+
+### Front API
+* [Template API](https://github.com/pi-engine/pi/wiki/Dev.Front-Template-API)
+* [Template Helper](https://github.com/pi-engine/pi/wiki/Dev.Front-Template-Helper)
+
+### Advanced 
+  * [AJAX and JSON request](https://github.com/pi-engine/pi/wiki/Dev.Front-Ajax)
+  * [Form validate with Backbone](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-Backbone-demo)
+
+## Readme Readings
   * [Permission](https://github.com/pi-engine/pi/blob/master/doc/readme-permission.txt)
   * [Route](https://github.com/pi-engine/pi/blob/master/doc/readme-route.txt)
   * [Taxonomy](https://github.com/pi-engine/pi/blob/master/doc/readme-taxonomy.txt)
   * [Template](https://github.com/pi-engine/pi/blob/master/doc/readme-template.txt)
-* API
+
+## API Index
   * [Pi API Index](https://github.com/pi-engine/pi/wiki/Dev.API-Index)
 
 # Translator Guide
@@ -77,8 +88,9 @@
 * [Avatar size](https://github.com/pi-engine/pi/wiki/Design.Avatar)
 
 # Tutorials
-* [Course Schedule](https://github.com/pi-engine/pi/wiki/Tutorial.Course-Schedule.zh_cn)
-* Courses
+
+## Courses
+  * [Course Schedule](https://github.com/pi-engine/pi/wiki/Tutorial.Course-Schedule.zh_cn)
   * [Course 1: Introduction and Setup](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I.zh_cn)
   * [Course 2: Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I.zh_cn)
   * [Course 3: Form Generation and Validation](https://github.com/pi-engine/pi/wiki/Tutorial.Form-Generation-and-Validation-I.zh_cn)
@@ -88,12 +100,11 @@
   * [Course 7: Custom Route](https://github.com/pi-engine/pi/wiki/Tutorial.Custom-Route.zh_cn)
   * [Course 8: Authentication Management](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-I.zh_cn)
   * [Course 9: Others (APIs/Localization/Updating/Cache)](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I:-Module-API.zh_cn)
-* Enhance
   * [Course 11: Pi Engine Mechanism](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism.zh_cn)
 
-
 # Projects
-* Module list
+
+## Module list
   * [System](https://github.com/pi-engine/pi/wiki/Module.system)
   * [__Press__](https://github.com/pi-engine/pi/wiki/Module.press)
   * [Demo](https://github.com/pi-engine/pi/wiki/Module.demo)
