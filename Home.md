@@ -3,21 +3,20 @@
 Notation
 * Status
   * _NULL_ - Continuously in edit but ready for use
-  * **V - Complete and ready for use**
-  * R - Content ready for review
-  * **E - Edit in process**
-  * S - Structure ready, call for content contributors
-  * **C - Call for comments and contributors**
-  * ? - Not decided or not started
-  * X - Deprecated
-  * > - External link
+  * **[V] - Complete and ready for use**
+  * [R] - Content ready for review
+  * **[E] - Edit in process**
+  * **[C] - Call for comments and contributors**
+  * [?] - Not decided or not started
+  * [X] - Deprecated
+  * [>] - External link
 * i18n
   * _NULL_ - English
-  * en - English
-  * fa - Persian
-  * fr - French
-  * zh-cn - Simplified Chinese
-  * zh-tw - Traditional Chinese
+  * [en] - English
+  * [fa] - Persian
+  * [fr] - French
+  * [zh-cn] - Simplified Chinese
+  * [zh-tw] - Traditional Chinese
 * [Documentation Team and Task](https://github.com/pi-engine/pi/wiki/Pi-Documentation-Team) [E]
 * [Wishlist and TODO](https://github.com/pi-engine/pi/wiki/Pi-Wiki-Todo) 
 
@@ -99,7 +98,7 @@ Notation
 * [Template](https://github.com/pi-engine/pi/blob/master/doc/readme-template.txt) [>]
 
 ## API Index
-* [Pi API Index](https://github.com/pi-engine/pi/wiki/Dev.API-Index) [S]
+* [Pi API Index](https://github.com/pi-engine/pi/wiki/Dev.API-Index) [C]
 
 # Translator (I18n) Guide
 * [I18n Skeleton](https://github.com/pi-engine/pi/blob/master/doc/readme-i18n.txt) [>]
