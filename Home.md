@@ -13,11 +13,11 @@
 
 # User Guide
 
-## Setup
+## Installation and Setup
 * [Installation](https://github.com/pi-engine/pi/wiki/Manual.Pi-Installation)
 * [Deployment](https://github.com/pi-engine/pi/wiki/Pi-Deployment)
 
-## Operation guide
+## Operation Guide
 * [Nginx Deployment](https://github.com/pi-engine/pi/blob/master/doc/nginx.conf)
 * [Nginx Virtual Host](https://github.com/pi-engine/pi/blob/master/doc/nginx-site.conf)
 
@@ -115,7 +115,7 @@
 
 ## Module list
   * [System](https://github.com/pi-engine/pi/wiki/Module.system)
-  * [__Press__](https://github.com/pi-engine/pi/wiki/Module.press)
+  * [_Press_](https://github.com/pi-engine/pi/wiki/Module.press)
   * [Demo](https://github.com/pi-engine/pi/wiki/Module.demo)
   * [Page](https://github.com/pi-engine/pi/wiki/Module.page)
   * [_OAuth_](https://github.com/pi-engine/pi/wiki/Module.oauth)
