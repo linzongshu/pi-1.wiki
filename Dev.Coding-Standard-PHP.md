@@ -1,0 +1,1 @@
+# PHP Coding Standard for Pi Engine
