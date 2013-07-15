@@ -46,6 +46,7 @@ return array(
     //当一个系统下建了多个主题，很有用。默认值为当前主题
     //可以注释掉这个属性。
     'parent'        => '{theme name}',
+
     //描述浏览器兼容性
     'browser'       => 'Internet Explorer: 6+; Chrome: 17+; Firefox: 10+; Safari: 5.1+; Opera: 9.8+;'
 );
@@ -301,4 +302,4 @@ return array(
 
 ####  asset/css/style.css
 
-每个主题必须有个样式文件，控制一个主题下的风格。详细介绍参照[css](https://github.com/pi-engine/pi/wiki/css-standard#css-)
+每个主题必须有个样式文件，控制一个主题下的风格。详细介绍参照[css](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS)
