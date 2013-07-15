@@ -1,3 +1,10 @@
+### 首要css规范
+1. 所有pi引擎的css代码命名必须以`pi-`为前缀。
+1. 所有模块的css代码命名必须以模块名命名，如：`article-`。
+1. 所有跟js有关的css类名使用`pi-js-`或者`{module name}-js-`为前缀。
+
+### 注意
+1. 详情见[Google HTML/CSS Coding Standard](google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml)
 
 ### 编码规范 
 1. 从内嵌资源中删掉协议
@@ -6,12 +13,12 @@
 &nbsp;&nbsp;background: url(//www.google.com/images/example);
 }
 </pre>
-2. tab设定为2个空格
-<pre>
+2. tab设定为4个空格
+```
 .example {
-&nbsp;&nbsp;color: blue;
+    color: blue;
 }
-</pre>
+```
 3. 全部使用小写
 <pre>
 color: #e5e5e5;
