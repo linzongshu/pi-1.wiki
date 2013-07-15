@@ -45,7 +45,9 @@ return array(
     //指定当前主题继承哪个主题，实现模板的继承，比如（err-404,err-exception, paginator模板继承）
     //当一个系统下建了多个主题，很有用。默认值为当前主题
     //可以注释掉这个属性。
-    'parent'        => '{theme name}'
+    'parent'        => '{theme name}',
+    //描述浏览器兼容性
+    'browser'       => 'Internet Explorer: 6+; Chrome: 17+; Firefox: 10+; Safari: 5.1+; Opera: 9.8+;'
 );
 </pre>
 
