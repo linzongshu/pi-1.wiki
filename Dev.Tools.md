@@ -15,3 +15,5 @@
    * Cross-browser compatibility
 * Misc
    *
+* Browser
+   * [compatibility](http://caniuse.com/)
