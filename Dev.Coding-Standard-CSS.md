@@ -31,21 +31,11 @@ h3 {
 * Always put a blank line (two line breaks) between rules. [?](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml?showone=Rule_Separation#Rule_Separation)
 * Use single ('') rather than double ("") quotation marks for attribute/property values. Do not use quotation marks in url(). [?](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml?showone=CSS_Quotation_Marks#CSS_Quotation_Marks)
 * Group style sheet sections together by using comments. Separate sections with new lines. [?](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml?showone=Section_Comments#Section_Comments)
+* Always use a single space between property and value. [?](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml?showone=Property_Name_Stops#Property_Name_Stops)
 * Abandoned: _Indent by 2 spaces at a time._ [?](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml?showone=Indentation#Indentation) -> [?](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS#amended-rules)
-* Abandoned: _Always use a single space between property and value._ [?](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml?showone=Property_Name_Stops#Property_Name_Stops) -> [?](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS#amended-rules)
 
 ## Amended Rules
 * Use tabs for indentation: length of **4 spaces.** [?](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP) | [?](http://specialmoves.github.io/coding-standards-front-end/)
-* Prefix property value with tabbed spaces (at least one space) in a block:
-```
-.download {
-    -webkit-transition: all 700ms ease;
-    -moz-transition:    all 700ms ease;
-    -ms-transition:     all 700ms ease;
-    o-transition:       all 700ms ease;
-    transition:         all 700ms ease;
-}
-```
 * Non-ASCII characters are forbidden, use encoded characters: `font-family: '\5FAE\8F6F\96C5\9ED1', 'Microsoft Yahei';`, not `font-family: '微软雅黑', 'Microsoft Yahei';`
 
 
