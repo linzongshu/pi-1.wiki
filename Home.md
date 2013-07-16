@@ -67,29 +67,29 @@ Notation
 * [Form](https://github.com/pi-engine/pi/wiki/Dev.Module-Form) [E]
 
 ## Front-end Development
-* [Course Schedule](https://github.com/pi-engine/pi/wiki/Dev.Front-Course-schedule) [E]
-* [Front-end summary](https://github.com/pi-engine/pi/wiki/Dev.Front-Summary) [E]
+* [Course Schedule](https://github.com/pi-engine/pi/wiki/Dev.Front-Course-schedule.zh_cn) [zh-cn|E]
+* [Front-end summary](https://github.com/pi-engine/pi/wiki/Dev.Front-Summary.zh_cn) [zh-cn|E]
 
 ### Theme Development
-* [Mechanism](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-concept-and-compose) [E]
-* [File skeleton and structure](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file) [E]
-* [Step by step](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Step-By-Step) [C]
-* [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance)  [E]
-* [Theme Structure](https://github.com/pi-engine/pi/wiki/Dev.Theme-Structure) [E]
+* [Mechanism](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-concept-and-compose.zh_cn) [zh-cn|E]
+* [File skeleton and structure](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn) [zh-cn|E]
+* [Step by step](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Step-By-Step.zh_cn) [zh-cn|C]
+* [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance.zh_cn)  [zh-cn|E]
+* [Theme Structure](https://github.com/pi-engine/pi/wiki/Dev.Theme-Structure.zh_cn) [zh-cn|E]
 
 ### Module Template
-* [Mechanism](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-concept-and-compose) [E]
-* [File skeleton and structure](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-file) [E]
-* [Step by step](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Step-By-Step) [C]
-* [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-advance) [E]
+* [Mechanism](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-concept-and-compose.zh_cn) [zh-cn|E]
+* [File skeleton and structure](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-file.zh_cn) [zh-cn|E]
+* [Step by step](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Step-By-Step.zh_cn) [zh-cn|C]
+* [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-advance.zh_cn) [zh-cn|E]
 
 ### Front API
-* [Template API](https://github.com/pi-engine/pi/wiki/Dev.Front-Template-API) [C]
-* [View Helper](https://github.com/pi-engine/pi/wiki/Dev.Front-View-Helper) [C]
+* [Template API](https://github.com/pi-engine/pi/wiki/Dev.Front-Template-API.zh_cn) [zh-cn|C]
+* [View Helper](https://github.com/pi-engine/pi/wiki/Dev.Front-View-Helper.zh_cn) [zh-cn|C]
 
 ### Advanced 
-* [AJAX and JSON request](https://github.com/pi-engine/pi/wiki/Dev.Front-Ajax) [C]
-* [Form validate with Backbone](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-Backbone-demo) [E]
+* [AJAX and JSON request](https://github.com/pi-engine/pi/wiki/Dev.Front-Ajax.zh_cn) [zh-cn|C]
+* [Form validate with Backbone](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-Backbone-demo.zh_cn) [E]
 
 ## Readme Readings
 * [Permission](https://github.com/pi-engine/pi/blob/master/doc/readme-permission.txt) [>]
