@@ -115,7 +115,7 @@ asset/css/style.css
 </table>
 ```
 以上代码不是固定的，写完代码后，可以在后台`Setting->System->Page->dress up`中看到生成的样式。原理就是使用table就行页面架子布局。位置的书写只要遵循table布局就行，区域支持0-99。
-1. 编辑layout-front.phtml，创建这个主题下页面的布局架子
+1. 编辑layout-front.phtml，创建这个主题下页面的布局架子。
 ```
 <?php
     $this->css()
@@ -126,4 +126,19 @@ asset/css/style.css
     <body>...</body>
 </html>
 ```
-具体如何书写这个页面的代码，可以参照'theme/default/'
+具体如何书写这个页面的代码，可以参照`theme/default/template/layout-front.phtml`里的代码。
+注意：`layout-front.phtml`与`page-zone.phtml`的代码一定要对应，比如:
+```
+//page-zone.phtml
+<td>{99}</td>
+
+//layout-front.phtml
+$blocks = $this->blocks();
+<?php if (!empty($blocks['99'])) { ?>
+<div class="container pi-zone-0">
+    <?php foreach ($blocks['99'] as $block) {
+        include 'block.phtml';
+    } ?>
+</div>
+<?php } ?>
+```
