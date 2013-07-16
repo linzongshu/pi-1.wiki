@@ -52,7 +52,7 @@ $.post('/session', {
 ```
 
 ### Backbone
-[REST](http://en.wikipedia.org/wiki/Representational_state_transfer) ajax
+[RESTful](http://en.wikipedia.org/wiki/Representational_state_transfer) ajax
 
 1. **get**
 ```
