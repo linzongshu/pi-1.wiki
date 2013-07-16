@@ -144,4 +144,4 @@ $blocks = $this->blocks();
 ```
 
 1. 编辑block.phtml代码，创建区块的模板，完全可以直接复制`defualt theme`里面block的代码。因为这个区块模板代码支持的功能全面。<br>
-修改完以上3个文件过后，就可以尝试对 **System Module Homepage** 进行dress up,查看相应的效果，以及`layout`的稳定性。
+修改完以上3个文件过后，就可以尝试对 **System Module Homepage** 进行dress up,查看相应的效果，以测试`layout-front.phtml`布局的稳定性。
