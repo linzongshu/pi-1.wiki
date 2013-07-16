@@ -106,7 +106,8 @@ var systemModule = new Module({
 // If instead, you'd only like the changed attributes to be sent to the server, you can use patch
 systemModule.save();
 ```
-1. **patch**
+1. **patch**<br>
+**Note:**  pi maybe not support this http method now
 ```
 var Module = Backbone.Model.extend({
   urlRoot: '/module'
