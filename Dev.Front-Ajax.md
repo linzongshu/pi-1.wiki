@@ -57,7 +57,7 @@ $.post('/session', {
 1. **get**
 ```
 var Module = Backbone.Model.extend({
- urlRoot: '/module'
+  urlRoot: '/module'
 });
 var systemModule = new Module({
   id: 1,
@@ -70,7 +70,7 @@ systemModule.fetch()
 1. **post**
 ```
 var Module = Backbone.Model.extend({
- urlRoot: '/module'
+  urlRoot: '/module'
 });
 var systemModule = new Module({
   title: 'system'
@@ -82,7 +82,7 @@ systemModule.save();
 1. **delete**
 ```
 var Module = Backbone.Model.extend({
- urlRoot: '/module'
+  urlRoot: '/module'
 });
 var systemModule = new Module({
   id: '1',
@@ -95,7 +95,7 @@ systemModule.destroy();
 1. **put**
 ```
 var Module = Backbone.Model.extend({
- urlRoot: '/module'
+  urlRoot: '/module'
 });
 var systemModule = new Module({
   id: '1',
@@ -109,7 +109,7 @@ systemModule.save();
 1. **patch**
 ```
 var Module = Backbone.Model.extend({
- urlRoot: '/module'
+  urlRoot: '/module'
 });
 var systemModule = new Module({
   id: '1',
@@ -118,8 +118,8 @@ var systemModule = new Module({
 });
 // it will request patch '/module/1' with only `title` attribute to tell server to save the `title`
 systemModule.save({
- title: 'system1'
+  title: 'system1'
 }, {
- patch: true
+  patch: true
 });
 ```
