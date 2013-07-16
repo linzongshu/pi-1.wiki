@@ -10,14 +10,14 @@
 主题开发者可以在主题下面覆盖模块的模板，特别是widget模块，以覆盖widget模块的slideshow为demo。
 
 1. 在当前theme下面创建`module widget`。
-<pre>
+````
 ├── asset/
 │     └── css/
-│         └── focus-pic.css
+│         └── slideshow.css
 ├── template/
 │     ├── block/
-│         └── __carousel-slideshow.phtml
-</pre>
+│         └── carousel-bootstrap.phtml
+````
 
 1. 修改主题下的模块代码。
 <pre>
