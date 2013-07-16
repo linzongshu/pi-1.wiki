@@ -44,3 +44,48 @@ $.post('/session', {
   }
 });
 ```
+
+### Backbone
+[REST](http://en.wikipedia.org/wiki/Representational_state_transfer) ajax
+
+1. get
+```
+var Module = Backbone.Model.extend({
+ urlRoot: '/module'
+});
+var systemModule = new Module({
+  id: 1,
+  title: 'system'
+});
+// it will request '/module/1' to get data 
+systemModule.fetch()
+```
+
+1. post
+```
+var Module = Backbone.Model.extend({
+ urlRoot: '/module'
+});
+var systemModule = new Module({
+  title: 'system'
+});
+// it will request post '/module' to tell server to save data 
+systemModule.save()
+```
+
+1. delete
+```
+var Module = Backbone.Model.extend({
+ urlRoot: '/module'
+});
+var systemModule = new Module({
+  id: '1',
+  title: 'system'
+});
+// it will request delete '/module' to tell server to delete data 
+systemModule.destroy()
+```
+
+1. put
+
+1. patch
