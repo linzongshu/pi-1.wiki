@@ -14,7 +14,7 @@ return array(
     'browser'       => 'ie8+ , firefox, chrome'
 );
 ```
-1. 进入`Operation->System->Theme->Availables`就能看见需要安装的主题，点击安装，则会提示缺少相应的文件，创建相应的文件,此时就能安装主题了。
+1. 进入`Operation->System->Theme->Availables`就能看见需要安装的主题，点击安装，则会提示缺少相应的文件，创建相应的文件,此时就能安装主题了。安装完主题过后，进入`Theme in action`,点击apply按钮，应用自己的主题。
 ```
 template/layout-front.phtml 
 template/layout-simple.phtml 
@@ -135,10 +135,13 @@ asset/css/style.css
 //layout-front.phtml
 $blocks = $this->blocks();
 <?php if (!empty($blocks['99'])) { ?>
-<div class="container pi-zone-0">
+<div class="container pi-zone-99">
     <?php foreach ($blocks['99'] as $block) {
         include 'block.phtml';
     } ?>
 </div>
 <?php } ?>
 ```
+
+1. 编辑block.phtml代码，创建区块的模板，完全可以直接复制`defualt theme`里面block的代码。
+修改完以上3个文件过后，就可以尝试对**System Module Homepage**进行dress up,查看相应的效果，以及`layout`的稳定性。
