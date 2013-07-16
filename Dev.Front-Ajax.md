@@ -124,3 +124,22 @@ systemModule.save({
   patch: true
 });
 ```
+**skill:** if your server donot support `patch` method, you can use put to replace it like next code
+```
+var Module = Backbone.Model.extend({
+  urlRoot: 'module'
+});
+var systemModule = new Module({
+  id: '1',
+  title: 'system',
+  version: '0.0.0',
+  name: 'system'
+});
+// it will request put '/module/1' to tell server to edit data 
+systemModule.save({
+  title: 'system1',
+  version: '0.0.1'
+}, {
+  data: 'title=system1&version=0.0.1' // changed attributes to be sent to the server
+});
+```
