@@ -22,7 +22,7 @@
 1. 修改主题下的模块代码。
 <pre>
 &lt;?php
-  $this->css($this->assetModule('asset/css/focus-pic.css', 'widget'));
+  $this->css($this->assetModule('asset/css/slideshow.css', 'widget'));
   ...
 </pre>
 注意：
