@@ -1,4 +1,4 @@
-1. 创建主题文件夹`twelve`文件
+1. 创建主题文件夹`twelve`文件 (文件夹名字不能包含`-`)
 ```
 cd usr/theme
 mkdir twelve     //创建twelve文件
@@ -9,6 +9,7 @@ return array(
     'type'          => 'front',
     'title'         => 'twelve',
     'author'        => 'author',
+    'screenshot'    => 'image/screenshot.png'  // 主题截图可以在主题完成后再截图
     'description'   => '12 columns, making for a 940px wide container',
     'browser'       => 'ie8+ , firefox, chrome'
 );
@@ -71,4 +72,58 @@ asset/css/style.css
 .gutter-small {
 }
 ```
-
+1. 编辑page-zone.phtml,创建该主题下的页面架子。
+```
+<table>
+    <thead>
+        <tr>
+            <td colspan="3">{0}</td>
+        </tr>
+    </thead>
+    <tfoot>
+        <tr>
+            <td colspan="3">{99}</td>
+        </tr>
+    </tfoot>
+    <tbody>
+        <tr>
+            <td>{1}</td>
+            <td>
+                <table>
+                    <tr>
+                        <td colspan="2">{2}</td>
+                    </tr>
+                    <tr>
+                        <td>{3}</td>
+                        <td>{4}</td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">{content}</td>
+                    </tr>
+                    <tr>
+                        <td>{5}</td>
+                        <td>{6}</td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">{7}</td>
+                    </tr>
+                </table>
+            </td>
+            <td>{8}</td>
+        </tr>
+    </tbody>
+</table>
+```
+以上代码不是固定的，写完代码后，可以在后台`Setting->System->Page->dress up`中看到生成的样式。原理就是使用table就行页面架子布局。位置的书写只要遵循table布局就行，区域支持0-99。
+1. 编辑layout-front.phtml，创建这个主题下页面的布局架子
+```
+<?php
+    $this->css()
+?>
+<!DOCTYPE HTML>
+<html lang="<?php echo $locale; ?>">
+    <head>...</head>
+    <body>...</body>
+</html>
+```
+具体如何书写这个页面的代码，可以参照'theme/default/'
