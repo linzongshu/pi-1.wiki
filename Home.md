@@ -75,7 +75,7 @@ Notation
 * [File skeleton and structure](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn) [zh-cn|E]
 * [Step by step](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Step-By-Step.zh_cn) [zh-cn|C]
 * [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance.zh_cn)  [zh-cn|E]
-* [Theme Structure](https://github.com/pi-engine/pi/wiki/Dev.Theme-Structure.zh_cn) [zh-cn|E]
+* [Theme Structure](https://github.com/pi-engine/pi/wiki/Dev.Theme-Structure) [E]
 
 ### Module Template
 * [Mechanism](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-concept-and-compose.zh_cn) [zh-cn|E]
