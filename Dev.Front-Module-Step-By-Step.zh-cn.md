@@ -24,7 +24,8 @@ public function indexAction() {
 ```
 1. 把模板中的假数据变成php变量。
 
-1. 如果一个模板中有交互，可以创建一个`{controller}-{action}.js`文件，在模板中通过`script标签引入`
+1. 如果一个模板中有交互，可以创建一个`{controller}-{action}.js`文件，在模板中通过`script标签引入`。<br>
+建议使用`Backbone`进行交互的开发。
 ```
 <script src="<?php echo $this->assetModule('scripts/demo-index.js'); ?>"></script>
 <script>
