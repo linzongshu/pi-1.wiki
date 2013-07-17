@@ -1,4 +1,4 @@
-## jQuery common interactive code
+## jQuery Common Interactive Code
 ```
 var App = {
     init: function() {
