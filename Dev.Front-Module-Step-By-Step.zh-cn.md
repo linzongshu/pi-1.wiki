@@ -1,0 +1,24 @@
+## 模块程序
+对于模块程序的开发教程可以参考[Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I.zh_cn)
+
+## 模块模板
+1. 先按照设计图把基本的静态样子做出来
+1. 如果后台程序写好后，找到对应的Controller文件里面的Action方法，看后台提供了哪些数据变量。比如demo模块的前台首页
+```
+//usr/module/demo/src/Controller/Front/IndexController
+public function indexAction() {
+    $data = array(
+        'data'      => 'Pi-Zend',
+        'module'    => $this->params('module'),
+        'title'     => __('Demo page'),
+    );
+    $this->view()->assign($data);
+}
+//程序如果没有设置模板，则对应的模板是template/front/{controller}-{action}.phtml。
+```
+1. 在模板中调试变量
+```
+<?php
+    d($data);
+?>
+```
