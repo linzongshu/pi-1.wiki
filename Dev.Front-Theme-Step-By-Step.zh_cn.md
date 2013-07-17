@@ -145,3 +145,10 @@ $blocks = $this->blocks();
 
 1. 编辑block.phtml代码，创建区块的模板，完全可以直接复制`defualt theme`里面block的代码。因为这个区块模板代码支持的功能全面。<br>
 修改完以上3个文件过后，就可以尝试对 **System Module Homepage** 进行dress up,查看相应的效果，以测试`layout-front.phtml`布局的稳定性。
+
+1. error, error-404, error-denied出错模板，都可以定制成自己的样式。
+   * error模板在程序出错的时候会出现。
+   * eror-404会url找不到的情况下出现。
+   * error-denied会在拒绝访问的情况下出现。
+
+1. 对于其他几个layout模板，在default theme的config.php都有对应的说明。
