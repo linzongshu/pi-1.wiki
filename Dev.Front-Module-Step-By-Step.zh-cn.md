@@ -39,8 +39,8 @@ demoIndexAction({
 1. js模板，默认使用underscore的模板。把js模板直接写在当前的模板文件中。
 ```
 <script type="text/template" id="item-template">
-<h4><%= title %></h4>
-<p><%- body %></p>
+    <h4><%= title %></h4>
+    <p><%- body %></p>
 </script>
 //$('#item-template').html()获取模板的html代码, '='与'-'的区别是：前者直接输出数据，后者会将html代码替换成字符串。 
 ```
