@@ -42,3 +42,5 @@
 &lt;div class="block-noheader"&gt;&lt;/div&gt;
 </pre>
 如何制作主题block模板可以参考theme教程。然后在主题下的`layout-front.phtml`根据需求，引入不同的block模板。
+
+### 主题style.css定制模块样式
