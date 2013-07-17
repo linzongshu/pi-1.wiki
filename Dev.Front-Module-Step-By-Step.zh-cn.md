@@ -39,6 +39,15 @@ demoIndexAction({
 1. js模板，默认使用underscore的模板。把js模板直接写在当前的模板文件中。
 ```
 <script type="text/template" id="item-template">
-<script>
-//$('#item-template').html()获取模板的html代码
+<h4><%= title %></h4>
+<p><%- body %></p>
+</script>
+//$('#item-template').html()获取模板的html代码, '='与'-'的区别是：前者直接输出数据，后者会将html代码替换成字符串。 
 ```
+**Note:** js模板的命名规范是{var}-template,必须以-template结尾。
+
+1. 利用数据模型渲染js模板
+```
+this.$el.html(_.template(this.template, this.model.toJSON()));
+```
+**Note:** 以上只是示例代码，实际需求可能需要额外处理。
