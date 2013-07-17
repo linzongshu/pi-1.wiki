@@ -35,3 +35,10 @@ demoIndexAction({
 });
 </script>
 ```
+
+1. js模板，默认使用underscore的模板。把js模板直接写在当前的模板文件中。
+```
+<script type="text/template" id="item-template">
+<script>
+//$('#item-template').html()获取模板的html代码
+```
