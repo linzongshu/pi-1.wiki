@@ -29,8 +29,8 @@
 ### css
 一个模块的css一般都需要包含2个css文件，一个<code>front.css</code> ,一个<code>admin.css</code>，为了避免模块样式跟主题样式冲突，模块的css文件名字都必须以模块名开头，如article模块，使用article-{name}。
 #### front.css
-<pre>
-/* common */;
+```
+/* Common */
 .article-mb {
   margin-bottom: 5px;
 }
@@ -43,15 +43,7 @@
 }
 ...
 
-/* block */;
-.article-hottopic {
-}
-.article-hottopic-p {
-}
-.article-hottopic-title {
-}
-
-/* list page */;
+/* List page */
 .article-list-item {
 }
 .article-list-title {
@@ -60,26 +52,27 @@
 }
 ...
 
-/* detail page */;
+/* Detail page */
 .article-detail-title {
 }
 .article-detail-p {
 }
 ... 
 
-/* classify page */
+/* Classify page */
 .article-classify-item {
 }
 .article-classify-posttime {
 }
 
-/* search page */
+/* Search page */
 .article-search-item {
 }
 .article-search-title {
 }
 .article-search-time {
 }
+
 //以上命名规范参照这个形式
 .{module name}-{page name}-{what} {
   
@@ -87,19 +80,19 @@
 .{module name}-{block name}-{what} {
   
 }
-</pre>
+```
 
 #### admin.css
 一般情况下，一个模块的后台不需要写样式，使用默认的bootstrap即可完成任务，如果较复杂的后台则需要按前台规范来写。
-<pre>
-/* add page */
+```
+/* Add page */
 .tag-add-btn {
 }
-/* list page */
+/* List page */
 .tag-list-item {
 }
 ...
-</pre>
+```
 
 ### js
 一般情况都使用Backbone来书写js。包括<code>Model</code>，<code>View</code>两层即可。
@@ -282,4 +275,3 @@ class IndexController extends ActionController
 &lt;h2&gt;&lt;?php echo $title; ?&gt;&lt;/h2&gt;
 </pre>
 最后访问{site}/{module name}/{controller}/{action}就能看到这个页面
-
