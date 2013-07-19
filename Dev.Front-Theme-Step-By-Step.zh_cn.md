@@ -39,15 +39,17 @@ style.css, admin.css ===> layout-admin.phtml
     d($block);
 ?>
 ```
+
 1. **修改开发模式**
 ```
 //var/config/engine.php
 //production or development
-'environment'   => 'development'
-``` 
+'environment'   => 'development'。
+```
 就能发现主题下面的调试模式的代码没了。
 
 ## Bulid your own theme
+
 
 ## Advanced
 
