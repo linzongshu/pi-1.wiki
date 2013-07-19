@@ -72,7 +72,7 @@ return array(
     'browser'       => 'ie8+ , firefox, chrome'
 );
 ```
-**Note:** 文件夹名字不能包含`-`
+**Note:** 文件夹名字只能包含字母和数字
 
 1. 进入`Operation->System->Theme->Availables`就能看见需要安装的主题，点击安装，则会提示缺少相应的文件，创建相应的文件,此时就能安装主题了。安装完主题过后，进入`Theme in action`,点击apply按钮，应用自己的主题。
 ```
