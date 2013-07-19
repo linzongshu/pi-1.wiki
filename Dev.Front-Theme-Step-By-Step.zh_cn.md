@@ -44,9 +44,16 @@ style.css, admin.css ===> layout-admin.phtml
 ```
 //var/config/engine.php
 //production or development
-'environment'   => 'development'。
+'environment'   => 'development'
 ```
-就能发现主题下面的调试模式的代码没了。
+就能发现主题下面的调试模式的代码没了。有些模板可能在不同的开发模式想要不同的效果，你可以这样判断
+```
+if ('production' == Pi::environment()) {
+    ...
+} else {
+    ...
+}
+```
 
 ## Bulid your own theme
 
