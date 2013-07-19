@@ -23,8 +23,13 @@ public function indexAction() {
 ?>
 ```
 1. 把模板中的假数据变成php变量。
-
-1. 如果一个模板中有交互，可以创建一个`{controller}-{action}.js`文件，在模板中通过`script`标签引入。<br>
+1. 模块模板中引入css
+```
+<?php
+    $this->css($this->assetModule('css/front.css'));
+?>
+```
+1. 模块模板中引入js，创建一个与模板文件名字对应的`{template name}.js`文件<br>
 建议使用`Backbone`进行交互的开发。
 ```
 <script src="<?php echo $this->assetModule('scripts/demo-index.js'); ?>"></script>
