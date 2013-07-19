@@ -212,4 +212,5 @@ $blocks = $this->blocks();
    * error-denied会在拒绝访问的情况下出现。
 
 1. 对于其他几个layout模板，在default theme的config.php都有对应的说明。
+
 ## Advanced
