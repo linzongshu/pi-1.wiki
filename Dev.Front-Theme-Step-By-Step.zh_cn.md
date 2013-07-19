@@ -1,3 +1,18 @@
+## Play with default
+1. 修改style.css和front.css
+```
+```
+1. 修改page-zone.phtml
+
+1. 修改layout-front.phtml
+
+1. 修改block.phtml
+
+## Bulid your own theme
+
+## Advanced
+
+
 1. 创建主题文件夹`twelve`文件
 ```
 cd usr/theme
