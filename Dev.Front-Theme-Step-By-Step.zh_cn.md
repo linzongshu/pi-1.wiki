@@ -1,7 +1,6 @@
 ## Play with default
 1. 修改style.css和front.css
-```
-```
+
 1. 修改page-zone.phtml
 
 1. 修改layout-front.phtml
