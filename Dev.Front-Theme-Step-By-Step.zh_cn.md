@@ -123,13 +123,13 @@ asset/css/style.css
 .pi-footer {
 }
 /* Component:  To be determined */      
-.list {
+.pi-list {
 }
-.list-large {
+.pi-list-large {
 }
-.gutter {
+.pi-gutter {
 }
-.gutter-small {
+.pi-gutter-small {
 }
 ```
 1. 编辑page-zone.phtml,创建该主题下的页面架子。
