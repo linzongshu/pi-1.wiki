@@ -52,3 +52,5 @@ demoIndexAction({
 this.$el.html(_.template(this.template, this.model.toJSON()));
 ```
 **Note:** 以上只是示例代码，实际需求可能需要额外处理。
+
+### 区块模板
