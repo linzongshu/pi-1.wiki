@@ -101,20 +101,9 @@ Notation
 ## API Index
 * [Pi API Index](https://github.com/pi-engine/pi/wiki/Dev.API-Index) [C]
 
-# Translator (I18n) Guide
-* [I18n Skeleton](https://github.com/pi-engine/pi/blob/master/doc/readme-i18n.txt) [>]
-* [Translate a file](https://github.com/pi-engine/pi/wiki/Dev.I18n-How-To-Translate) [C]
-* [Make a translatable file](https://github.com/pi-engine/pi/wiki/Dev.I18n-How-To-Make-Translation-File) [C]
+## Tutorials
 
-# Design
-* [UI Guide](https://github.com/pi-engine/pi/wiki/Design.UI-Guide) [C]
-* [UE Guide](https://github.com/pi-engine/pi/wiki/Design.UE-Guide) [C]
-* [View Components](https://github.com/pi-engine/pi/wiki/Design.View-Component) [C]
-* [Avatar size](https://github.com/pi-engine/pi/wiki/Design.Avatar) [V]
-
-# Tutorials
-
-## Courses
+### Courses
 * [Course Schedule](https://github.com/pi-engine/pi/wiki/Tutorial.Course-Schedule.zh_cn) [zh-cn|V]
 * [Course 1: Introduction and Setup](https://github.com/pi-engine/pi/wiki/Tutorial.Introduction-And-Installation-I.zh_cn) [zh-cn|V]
 * [Course 2: Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I.zh_cn) [zh-cn|V]
@@ -126,3 +115,44 @@ Notation
 * [Course 8: Authentication Management](https://github.com/pi-engine/pi/wiki/Tutorial.Authentication-Management-I.zh_cn) [zh-cn|V]
 * [Course 9: Others (APIs/Localization/Updating/Cache)](https://github.com/pi-engine/pi/wiki/Tutorial.Others-I:-Module-API.zh_cn) [zh-cn|V]
 * [Course 11: Pi Engine Mechanism](https://github.com/pi-engine/pi/wiki/Toturial.Pi-Engine-Mechanism.zh_cn) [zh-cn|V]
+
+# Translator (I18n) Guide
+* [I18n Skeleton](https://github.com/pi-engine/pi/blob/master/doc/readme-i18n.txt) [>]
+* [Translate a file](https://github.com/pi-engine/pi/wiki/Dev.I18n-How-To-Translate) [C]
+* [Make a translatable file](https://github.com/pi-engine/pi/wiki/Dev.I18n-How-To-Make-Translation-File) [C]
+
+# Design
+* [UI Guide](https://github.com/pi-engine/pi/wiki/Design.UI-Guide) [C]
+* [UE Guide](https://github.com/pi-engine/pi/wiki/Design.UE-Guide) [C]
+* [View Components](https://github.com/pi-engine/pi/wiki/Design.View-Component) [C]
+* [Avatar size](https://github.com/pi-engine/pi/wiki/Design.Avatar) [V]
+
+
+# Products
+
+## Finished
+### Modules
+* [Page](https://github.com/pi-engine/pi/wiki/Module.page)
+* [Tag](https://github.com/pi-engine/pi/wiki/Module.tag)
+* [Translation](https://github.com/pi-engine/pi/wiki/Module.translation)
+* [Widget](https://github.com/pi-engine/pi/wiki/Module.widget)
+
+### Themes
+* [Default](https://github.com/pi-engine/pi/wiki/Theme.default)
+* [Pi](https://github.com/pi-engine/pi/wiki/Theme.pi)
+
+### Services
+* [User APIs](https://github.com/pi-engine/pi/wiki/Service.user)
+
+### Addons
+
+## On-going development
+### Modules
+* [Article](https://github.com/pi-engine/pi/wiki/Module.article)
+* [User](https://github.com/pi-engine/pi/wiki/Module.user)
+
+### Themes
+### Services
+* [Media APIs](https://github.com/pi-engine/pi/wiki/Service.media)
+
+### Addons
