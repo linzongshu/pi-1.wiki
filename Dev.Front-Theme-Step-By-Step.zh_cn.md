@@ -1,11 +1,33 @@
 ## Play with default
-1. 修改style.css和front.css
+1. **修改style.css和front.css**<br>
+default theme中asset包含`style.css`,`admin.css`,`front.css`。
+```
+style.css, front.css ===> layout-front.phtml
+style.css, admin.css ===> layout-admin.phtml
+// style.css包含了前后台公用的样式组件
+// front.css前台模板样式
+// admin.css后台模板样式  
+```
+修改front.css中的类，如`.pi-block`，改完对应的css后，进入系统首页，就能看到相应的效果。
+1. **修改page-zone.phtml**<br>
+进入后台**Setting->Pages->Homepage dress up**就能看见当前主题下的一个架子
+```
+//调整区域的位置，如:1和8区域换位置。
+<tr>
+    <td>{8}</td>
+     ...
+    <td>{1}</td>
+</tr>
+```
+刷新页面，就能发现页面架子的区域发生变化。可以在**System homepage**中多拖拽几个区块，以测试界面效果。
 
-1. 修改page-zone.phtml
+1. **修改layout-front.phtml**
+```
 
-1. 修改layout-front.phtml
+```
+一旦改了page-zone.phtml的模板，相应的layout-front.phtml也需要作出调整。调整完代码后，可以查看**System homepage**，就能发现对应的变化。
 
-1. 修改block.phtml
+1. **修改block.phtml**
 
 ## Bulid your own theme
 
