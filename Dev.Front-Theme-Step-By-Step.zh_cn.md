@@ -56,11 +56,6 @@ if ('production' == Pi::environment()) {
 ```
 
 ## Bulid your own theme
-
-
-## Advanced
-
-
 1. 创建主题文件夹`twelve`文件
 ```
 cd usr/theme
@@ -217,3 +212,4 @@ $blocks = $this->blocks();
    * error-denied会在拒绝访问的情况下出现。
 
 1. 对于其他几个layout模板，在default theme的config.php都有对应的说明。
+## Advanced
