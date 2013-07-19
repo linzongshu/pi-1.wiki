@@ -23,7 +23,7 @@ style.css, admin.css ===> layout-admin.phtml
 
 1. **修改layout-front.phtml**
 ```
-
+<div></div>
 ```
 一旦改了page-zone.phtml的模板，相应的layout-front.phtml也需要作出调整。调整完代码后，可以查看**System homepage**，就能发现对应的变化。
 
