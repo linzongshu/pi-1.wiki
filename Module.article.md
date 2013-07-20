@@ -1,6 +1,6 @@
-
-## Repo
-   * [Module article](https://github.com/pi-module/article)
+## References
+   * Repo: [Module article](https://github.com/pi-module/article)
+   * [Features by voltan](https://github.com/pi-module/article/wiki/Module.article)
 
 ## Requirement
 * Article
