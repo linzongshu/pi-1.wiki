@@ -585,7 +585,7 @@ The construct default MAY be omitted from a switch statement, but the code MUST 
 ## Inline Documentation
 
 ### Documentation Format
-All documentation blocks ("docblocks") MUST be compatible with the phpDocumentor format. Describing the phpDocumentor format is beyond the scope of this document. For more information, visit: http://phpdoc.org/
+All documentation blocks ("docblocks") MUST be compatible with the phpDocumentor format. Describing the phpDocumentor format is beyond the scope of this document. For more information, visit [PHPDoc reference](http://www.phpdoc.org/docs/latest/for-users/phpdoc-reference.html).
 
 All class files MUST contain a "file-level" docblock at the top of each file and a "class-level" docblock immediately above each class. Examples of such docblocks can be found below.
 
