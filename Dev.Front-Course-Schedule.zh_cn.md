@@ -30,7 +30,7 @@
     * [Backbone](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-Backbone-demo.zh_cn)
  3. [HTML 代码规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-HTML)
 
-### [模板常用 API](https://github.com/pi-engine/pi/wiki/Dev.Front-Template-API)
+### [模板常用 API](https://github.com/pi-engine/pi/wiki/Dev.Front-Template-API.zh_cn)
 1. `asset load`：静态资源加载
 1. `blocks`：页面区块获取 
 1. `config`：配置获取
