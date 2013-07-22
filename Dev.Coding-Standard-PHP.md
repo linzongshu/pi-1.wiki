@@ -664,14 +664,11 @@ Every file that contains PHP code MUST have a docblock at the top of the file th
 /**
  * Pi Engine (http://pialog.org/)
  *
- * @link      http://github.com/pi-engine/pi for the canonical source repository
+ * @link      http://code.pialog.org for the Pi Engine source repository
  * @copyright Copyright (c) Pi Engine (http://pialog.org/)
  * @license   http://www.pialog.org/license.txt New BSD License
- * @package   Pi\[PackageName]
- * @author    [Author Name] <[author_email_address]>
  */
 ```
-_Note: Change above author name and email to your own._
 
 ### Classes
 Every class MUST have a docblock that contains these phpDocumentor tags at a minimum:
@@ -685,8 +682,11 @@ Every class MUST have a docblock that contains these phpDocumentor tags at a min
  * <code>
  *   $someCodeForUseExample;
  * </code>
+ *
+ * @author    [Author Name] <[author_email_address]>
  */
 ```
+_Note: Change above author name and email to your own._
 
 ### Functions
 Every function, including object methods, MUST have a docblock that contains at a minimum:
