@@ -20,10 +20,11 @@
  1. [step by step](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Step-By-Step.zh_cn)
 
 ### 前端代码规范
- 1. [css 代码规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS)
-    * [编码规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS) 
-    * [css 命名规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS#-1)
-    * [文件划分及命名规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS#-2)
+ 1. [css 代码规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS.zh_cn)
+    * [全局规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS.zh_cn#%E9%A6%96%E8%A6%81css%E8%A7%84%E8%8C%83)
+    * [编码规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS.zh_cn#%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83) 
+    * [css 命名规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS.zh_cn#%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83)
+    * [文件划分及命名规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS.zh_cn#%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83)
  2. js 代码规范
     * 常规 js 代码
     * Backbone
