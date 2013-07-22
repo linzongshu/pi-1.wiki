@@ -89,7 +89,7 @@ Notation
 
 ### Advanced 
 * [AJAX and JSON request](https://github.com/pi-engine/pi/wiki/Dev.Front-Ajax) [E]
-* [Form validate with Backbone](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-Backbone-demo.zh_cn) [zh-cn|E]
+* [Backbone](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-Backbone.zh_cn) [zh-cn|E]
 * [jQuery](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-jQuery)
 
 ## Readme Readings
