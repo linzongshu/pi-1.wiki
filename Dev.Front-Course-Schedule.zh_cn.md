@@ -26,8 +26,8 @@
     * [css 命名规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS.zh_cn#%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83)
     * [文件划分及命名规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS.zh_cn#%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83)
  2. js 代码规范
-    * 常规 js 代码
-    * Backbone
+    * [jQuery](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-jQuery)
+    * [Backbone](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-Backbone-demo.zh_cn)
  3. [HTML 代码规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-HTML)
 
 ### [模板常用 API](https://github.com/pi-engine/pi/wiki/Dev.Front-Template-API)
