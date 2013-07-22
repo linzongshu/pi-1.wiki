@@ -89,8 +89,8 @@ Notation
 
 ### Advanced 
 * [AJAX and JSON request](https://github.com/pi-engine/pi/wiki/Dev.Front-Ajax) [E]
-* [Backbone](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-Backbone) [E]
 * [jQuery](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-jQuery)
+* [Backbone](https://github.com/pi-engine/pi/wiki/Dev.Front-Js-Backbone) [E]
 
 ## Readme Readings
 * [Permission](https://github.com/pi-engine/pi/blob/master/doc/readme-permission.txt) [>]
