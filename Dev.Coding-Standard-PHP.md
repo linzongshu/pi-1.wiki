@@ -679,6 +679,7 @@ Every class MUST have a docblock that contains these phpDocumentor tags at a min
  * Long description for class (if any)...
  *
  * Sample code:
+ *
  * <code>
  *   $someCodeForUseExample;
  * </code>
