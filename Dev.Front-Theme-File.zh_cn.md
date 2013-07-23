@@ -29,24 +29,14 @@ template/error-denied.phtml       （拒绝访问模板）
 asset/css/style.css               （主题风格样式文件）
 </pre>
 
-下面介绍主题包中的几个文件。
-* [config.php](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#configphp)
-* [page-zone.phtml](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#page-zonephtml)
-* [layout-front.phtml](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#layout-frontphtml)
-* [block.phtml](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#blockphtml)
-* [paginator.phtml](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#paginatorphtml)
-* [layout-simple.phtml](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#layout-simplephtml)
-* [layout-admin.phtml](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#layout-adminphtml)
-* [asset/css/style.css](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#assetcssstylecss)
-
-
+下面具体介绍主题包中的部分文件。
 #### config.php
 <pre>
 return array(
     // 版本号
     'version'       => '0.0.0',
 
-    // 当前主题类型， 一般为front,或者admin,或者both
+    // 当前主题类型(front/admin/both)
     'type'          => 'front',
 
     // 主题标题
@@ -55,7 +45,7 @@ return array(
     // 作者信息
     'author'        => 'Taiwen Jiang',
 
-    //截图, 相对于asset路径，如果没有注释掉这段代码，使用系统默认的static/image/screenshot.png
+    //截图，相对于asset路径。如果注释掉这段代码，使用系统默认的static/image/screenshot.png
     'screenshot'    => 'image/screenshot.png',
 
     // License or theme images and scripts
@@ -65,7 +55,7 @@ return array(
     'description'   => 'PI Engine official theme',
 
     //指定当前主题继承哪个主题，实现模板的继承，比如（err-404,err-exception, paginator模板继承）
-    //当一个系统下建了多个主题，很有用。默认值为当前主题
+    //当一个系统下建了多个主题，很有用。默认值为当前主题。
     //可以注释掉这个属性。
     'parent'        => '{theme name}',
 
@@ -103,10 +93,10 @@ return array(
     &lt;/tr&gt;
 &lt;/table&gt;
 </pre>
-* 作用：后台操作 <code>setting --> pages --> dress up </code>， 前台根据它写layout-front模板代码。选择一个front页面进行dress up，程序通过Controller Action找到对应的页面就行页面拖拽。注意：只有前台页面能进行dress up。 
-* 原理： 利用table布局，实现一个主题下的layout，后台操作读取这个layout,进行拖拽操作。 
-* 标识：{num} 和 {content}分别代表区块区域和模块区域，一个区块区域可放1个或者多个区块或者没有区块。
-* 实践：可以调整区域位置和模块区域的位置，修改这个文件后，后台读取这个文件重新生成布局，注意： 一个主题下面的layout-front和page-zone.phtml需要对应上。
+* 作用：后台操作<code>setting --> pages --> dress up </code>，前台根据它写layout-front模板代码。选择一个front页面进行dress up，程序通过Controller Action找到对应的页面就行页面拖拽。注意：只有前台页面能进行dress up。 
+* 原理：利用table布局，实现一个主题下的layout，后台操作读取这个layout，进行拖拽操作。 
+* 标识：{num}和{content}分别代表区块区域和模块区域，一个区块区域可放1个或者多个区块或者没有区块。
+* 实践：可以调整区域位置和模块区域的位置，修改这个文件后，后台读取这个文件重新生成布局。注意：一个主题下面的layout-front和page-zone.phtml需要对应上。
 根据以上page-zone模板代码，实际产生的后台效果
 ![page-zone](https://f.cloud.github.com/assets/3860758/661312/07df72ca-d72f-11e2-9ea7-bc1587d29018.jpg)
 
@@ -203,19 +193,19 @@ return array(
   1. 顶部一般在一个主题下是写死的，静态html。
   1. 导航
      * 菜单
-         * 代码： <code>$navigation = $this->nav('front') </code>，<code>echo $navigation->menu()</code>
-         * 后台操作： <code>operation->system->navigation</code>，导航可维护。
-     * 面包屑： `$navigation->breadcrumbs()`, 后台控制，前台判断是否输出，有则输出，没有就不输出。
+         * 代码：<code>$navigation = $this->nav('front') </code>，<code>echo $navigation->menu()</code>
+         * 后台操作：<code>operation->system->navigation</code>，导航可维护。
+     * 面包屑：`$navigation->breadcrumbs()`，后台控制，前台判断是否输出，有则输出，没有就不输出。
   1. 页面内容
      * 模块
          * 后台ControllerAction控制程序<code>$this->view()->setTemplate({name})</code>设定模块前台模板，模块模板文件路径：<code>{module name}/template/front/{controller}-{action}.phtml</code>，如果模块的模板名字是{controller}-{action}.phtml规范的话，则可以不用调用setTemplate这个方法，程序自动去调用指定的模块。 
          * 模块程序通过<code>$this->view()->assign(array('title' => $title))</code>给模板设置值，前台模板就可以调用$title这个变量，调试这个变量使用<code>d($title);</code>。 
          * 最后模块的这个模板就生成了模块内容。
      * 区块
-         * 代码： <code>$blocks = $this->blocks();</code>$blocks就是这个页面所有的区块数组。
-         * 模板路径： <code>{theme name}/template/block.phtml</code>， 通过循环$blocks，block.phmtl每次引入，区块模板里面的$block变量就能读出当前区块的数据，并渲染内容。 
+         * 代码：<code>$blocks = $this->blocks();</code>$blocks就是这个页面所有的区块数组。
+         * 模板路径：<code>{theme name}/template/block.phtml</code>，通过循环$blocks，block.phmtl每次引入，区块模板里面的$block变量就能读出当前区块的数据，并渲染内容。 
      * 拖拽 （dress up）
-         * 后台： <code>Setting->page->{module}->dress up</code>
+         * 后台：<code>Setting->page->{module}->dress up</code>
          * 如果没有找到相应的页面的话，可以通过新增页面，输入ControllerAction指定需要拖拽控制的页面。
   1. 底部一般写死，静态html，当然如果想动态维护，可以做成静态区块。
 
@@ -310,17 +300,16 @@ return array(
 #### error-404.phtml
 #### error-denied.phtml
 #### error-exception.phtml
-提示： 可以通过不同的模式生成不同的模板内容
+提示：可以使用以下代码控制在不同模式下生成不同的模板内容。例如，网站实际使用过程中不需要输出详细的错误信息，但调试时会需要这些信息，使用如下代码则可以在两种模式之间切换。
 <pre>
 &lt;div&gt; production &lt;/div&gt;
 &lt;?php if ('production' == Pi::environment()) return; ?&gt;
 &lt;div&gt; development... &lt;/div&gt;
 </pre>
 
-
 ####  layout-admin.phtml
 
-一般开发者开发的都是前台主题，如果后台主题想定制，可以增加这个模板，然后在后台设置
+一般开发者开发的都是前台主题，如果后台主题想定制，可以增加这个模板，然后在后台设置。
 
 ####  asset/css/style.css
 
