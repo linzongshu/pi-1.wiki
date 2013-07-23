@@ -1,16 +1,14 @@
-## Play with default
-首先，开发者可以尝试在default theme中修改部分代码并查看效果，来了解主题包内各个文件的作用范围。Default theme存放在```usr/theme/default```目录下。<br>
-需要了解主题包内的目录结构，[请点击这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn)<br>
+## 1. Play with default
+首先，开发者可以尝试在default theme中修改部分代码并查看效果，来了解主题包内各个文件的作用范围。Default theme存放在`usr/theme/default`目录下。<br>
+需要了解主题包内的目录结构，[请点击这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn)。
 ### 修改CSS文件
-default theme中asset包含`style.css`,`admin.css`,`front.css`。
+Default theme的`asset/css`文件夹内包含了`style.css`，`admin.css`，`front.css`三个样式文件。<br>
+其中，`style.css`包含了前后台公用的样式组件；`front.css`是前台模板样式，`admin.css`是后台模板样式。
 ```
 style.css, front.css ===> layout-front.phtml
 style.css, admin.css ===> layout-admin.phtml
-// style.css包含了前后台公用的样式组件
-// front.css前台模板样式
-// admin.css后台模板样式  
 ```
-修改front.css中的类，如`.pi-block`，改完对应的css后，进入系统首页，就能看到相应的效果。
+修改`front.css`中的类，如`.pi-block`，改完对应的css后，进入系统前台首页，就能看到相应的效果。
 ### 修改page-zone.phtml
 进入后台 **Setting->Pages->Homepage dress up** 就能看见当前主题下的一个架子
 ```
@@ -57,7 +55,7 @@ if ('production' == Pi::environment()) {
 }
 ```
 
-## Bulid your own theme
+## 2. Bulid your own theme
 1. 创建主题文件夹`twelve`文件
 ```
 cd usr/theme
@@ -215,7 +213,7 @@ $blocks = $this->blocks();
 
 1. 对于其他几个layout模板，在default theme的config.php都有对应的说明。
 
-## Advanced
+## 3. Advanced
 ### 主题继承
 主题继承的目的就是实现多主题共存下，模板的继承。相应的配置在`{theme name}/config.php`的`parent`属性，如果不填，默认继承`default`主题。如果为空的话，这个主题就必须包含`template/layout-content.phtml template/paginator.phtml template/error-exception`等等模板，在主题安装的时候能看到相应的提示信息。
 比如，创建2个主题a，b。然后设置b主题的`parent`属性为a,b主题的模板就都可以继承a里面相应的模板。主题`config.php`
