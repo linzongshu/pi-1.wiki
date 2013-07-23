@@ -1,22 +1,44 @@
-### 文件结构
+### 主题包目录结构
+主题包主要包含asset、template、locale、module、config.php，目录结构如下：
 <pre>
   {theme name}/
-  ├── asset/
-  │   ├── js/
+  ├── asset/            （资源文件）
   │   ├── css/
-  │   │    └── style.css           （主题风格样式文件）
   │   ├── image/
-  ├── template/
-  │   ├── layout-front.phtml       （区块功能，配合后台实现拖拽功能）
-  │   ├── layout-simple.phtml      （只有模块内容，没有区块功能）
-  │   ├── block.phtml              （区块模板）
-  │   ├── error-404.phtml          （404页面）
-  │   ├── page-zone.phtml          （页面布局框架页面，给后台dress up使用的模板，指定区域的位置）
-  ├── config.php                   （主题配置文件）
-  └── locale/                      （翻译文件）
+  │   ├── js/
+  │   └── locale/
+  ├── locale/           （翻译文件）
+  │   ├── en/
+  │   └── zh-cn/
+  ├── module/           （模块主题文件）
+  ├── template/         （模板文件）
+  └── config.php        （主题配置文件）
 </pre>
 
 ### 文件说明
+对于一个主题包，至少要包含以下文件。
+<pre>
+template/layout-front.phtml       （区块功能，配合后台实现拖拽功能）
+template/layout-simple.phtml      （只有模块内容，没有区块功能）
+template/layout-style.phtml       （带有样式的简单内容输出模板）
+template/layout-content.phtml     （不带样式的简单内容输出模板）
+template/paginator.phtml          （分页显示模板）
+template/error.phtml              （错误模板）
+template/error-404.phtml          （404模板）
+template/error-denied.phtml       （拒绝访问模板）
+asset/css/style.css               （主题风格样式文件）
+</pre>
+
+下面介绍主题包中的几个文件。
+* [config.php](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#configphp)
+* [page-zone.phtml](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#page-zonephtml)
+* [layout-front.phtml](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#layout-frontphtml)
+* [block.phtml](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#blockphtml)
+* [paginator.phtml](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#paginatorphtml)
+* [layout-simple.phtml](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#layout-simplephtml)
+* [layout-admin.phtml](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#layout-adminphtml)
+* [asset/css/style.css](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#assetcssstylecss)
+
 
 #### config.php
 <pre>
