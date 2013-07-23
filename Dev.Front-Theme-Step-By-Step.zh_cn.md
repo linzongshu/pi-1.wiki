@@ -1,5 +1,7 @@
 ## Play with default
-1. **修改style.css和front.css**<br>
+首先，开发者可以尝试在default theme中修改部分代码并查看效果，来了解主题包内各个文件的作用范围。Default theme存放在```usr/theme/default```目录下。<br>
+需要了解主题包内的目录结构，[请点击这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn)<br>
+### 修改CSS文件
 default theme中asset包含`style.css`,`admin.css`,`front.css`。
 ```
 style.css, front.css ===> layout-front.phtml
@@ -9,7 +11,7 @@ style.css, admin.css ===> layout-admin.phtml
 // admin.css后台模板样式  
 ```
 修改front.css中的类，如`.pi-block`，改完对应的css后，进入系统首页，就能看到相应的效果。
-1. **修改page-zone.phtml**<br>
+### 修改page-zone.phtml
 进入后台 **Setting->Pages->Homepage dress up** 就能看见当前主题下的一个架子
 ```
 //调整区域的位置，如:1和8区域换位置。
@@ -21,13 +23,13 @@ style.css, admin.css ===> layout-admin.phtml
 ```
 刷新页面，就能发现页面架子的区域发生变化。可以在 **System homepage** 中多拖拽几个区块，以测试界面效果。
 
-1. **修改layout-front.phtml**
+### 修改layout-front.phtml
 ```
 <div></div>
 ```
 一旦改了page-zone.phtml的模板，相应的layout-front.phtml也需要作出调整。调整完代码后，可以查看 **System homepage** ，就能发现对应的变化。
 
-1. **修改block.phtml**
+### 修改block.phtml
 ```
 // Note block-header
 <!-- <div class="clearfix pi-block-header">
@@ -40,7 +42,7 @@ style.css, admin.css ===> layout-admin.phtml
 ?>
 ```
 
-1. **修改开发模式**
+### 切换开发模式
 ```
 //var/config/engine.php
 //production or development
