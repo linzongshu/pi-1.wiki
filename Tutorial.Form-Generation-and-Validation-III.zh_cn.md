@@ -34,7 +34,7 @@ _路径：usr/module/member/src/Form/RegisterFilter.php_
                     array(
                         'name'         => 'Regex',
                         'options'      => array(
-                            'pattern'       => '/^[a-zA-Z0-9][a-zA-Z0-9-_]{4,24}$/',
+                            'pattern'       => '/^[a-zA-Z0-9][a-zA-Z0-9_]{4,24}$/',
                         ), 
                     ),
                     new \Module\Member\Validator\DuplicateUsername(),
