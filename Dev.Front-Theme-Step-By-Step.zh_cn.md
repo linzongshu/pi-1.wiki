@@ -10,16 +10,16 @@ style.css, admin.css ===> layout-admin.phtml
 ```
 修改`front.css`中的类，如`.pi-block`，改完对应的css后，进入系统前台首页，就能看到相应的效果。
 ### 修改page-zone.phtml
-进入后台 **Setting->Page->Pages** ，点击Homepage项后面的dress up就能看见当前主题下的一个架子
+进入后台 **Setting->Page->Pages** ，点击某项后的dress up就能看见当前主题下的架子
 ```
-//调整区域的位置，如:1和8区域换位置。
+//调整区域的位置，如:将1和8区域位置互换。
 <tr>
     <td>{8}</td>
      ...
     <td>{1}</td>
 </tr>
 ```
-刷新页面，就能发现页面架子的区域发生变化。可以在 **System homepage** 中多拖拽几个区块，以测试界面效果。
+刷新页面，就能发现页面架子的区域发生变化。可以在后台 **Setting->System->Pages**，选择dress up，多拖拽几个区块，以测试界面效果。
 
 ### 修改layout-front.phtml
 ```
