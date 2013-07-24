@@ -10,7 +10,7 @@ style.css, admin.css ===> layout-admin.phtml
 ```
 修改`front.css`中的类，如`.pi-block`，改完对应的css后，进入系统前台首页，就能看到相应的效果。
 ### 修改page-zone.phtml
-进入后台 **Setting->Pages->Homepage dress up** 就能看见当前主题下的一个架子
+进入后台 **Setting->Page->Pages** ，点击Homepage项后面的dress up就能看见当前主题下的一个架子
 ```
 //调整区域的位置，如:1和8区域换位置。
 <tr>
