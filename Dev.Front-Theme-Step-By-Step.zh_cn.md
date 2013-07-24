@@ -22,10 +22,8 @@ style.css, admin.css ===> layout-admin.phtml
 刷新页面，就能发现页面架子的区域发生变化。可以在后台 **Setting->System->Pages**，选择dress up，多拖拽几个区块，以测试界面效果。
 
 ### 修改layout-front.phtml
-```
-<div></div>
-```
-一旦改了page-zone.phtml的模板，相应的layout-front.phtml也需要作出调整。调整完代码后，可以查看 **System homepage** ，就能发现对应的变化。
+
+一旦改了page-zone.phtml的模板，相应的layout-front.phtml也需要作出调整。调整完代码后，可以在前台主页查看相应的变化。
 
 ### 修改block.phtml
 ```
