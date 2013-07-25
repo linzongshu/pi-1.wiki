@@ -49,6 +49,13 @@ $this->footScript()->appendFile('file1.js')->appendFile('file2.js');
 alert('多次引用，但是我只会被加载一次');
 &lt;?php $this-&gt;footScript()-&gt;captureTo('multiple'); ?&gt;
 
+&lt;!-- 页面底部脚本 --&gt;
+$script = "$(function() {
+	$('#da-slider').cslider({
+		autoplay	: true,
+	});
+});";
+$this->footScript()->appendScript($script);
 
 &lt;!-- ie条件引用 --&gt;
 $this->css(array(
@@ -57,7 +64,8 @@ $this->css(array(
         'conditional'   => 'IE 6',  // lt IE 8
     ),
 ));
-</pre> 
+</pre>
+
 ### blocks
 读出一个页面8个区域的所有区块。一般出现在`{theme name}/template/layout-front.phtml`。然后引入到页面中去。
 <pre>
