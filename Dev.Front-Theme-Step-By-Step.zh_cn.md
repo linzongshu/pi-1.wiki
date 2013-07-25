@@ -1,16 +1,16 @@
 ## 1. Play with default
-首先，开发者可以尝试在default theme中修改部分代码并查看效果，来了解主题包内各个文件的作用范围。Default theme存放在`usr/theme/default`目录下。<br>
+首先，开发者可以尝试修改default theme中的部分代码并查看效果，来了解主题包内各个文件的作用范围。Default theme存放在`usr/theme/default`目录下。<br>
 需要了解主题包内的目录结构，[请点击这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn)。
 ### 修改CSS文件
-Default theme的`asset/css`文件夹内包含了`style.css`，`admin.css`，`front.css`三个样式文件。<br>
-其中，`style.css`包含了前后台公用的样式组件；`front.css`是前台模板样式，`admin.css`是后台模板样式。
+Default theme的`asset/css`文件夹内包含了style.css，admin.css，front.css三个样式文件。<br>
+其中，style.css包含了前后台公用的样式组件；front.css是前台模板样式，admin.css是后台模板样式。
 ```
 style.css, front.css ===> layout-front.phtml
 style.css, admin.css ===> layout-admin.phtml
 ```
-修改`front.css`中的类，如`.pi-block`，改完对应的css后，进入系统前台首页，就能看到相应的效果。
+修改front.css中的类，如`.pi-block`，改完对应的css后，进入系统前台首页，就能看到相应的效果。
 ### 修改page-zone.phtml
-进入后台 **Setting->Page->Pages** ，点击某项后的dress up就能看见当前主题下的架子
+进入后台 **Setting->Page->Pages** ，点击某项后的dress up就能看见当前主题下的架子。
 ```
 //调整区域的位置，如:将1和8区域位置互换。
 <tr>
@@ -22,8 +22,25 @@ style.css, admin.css ===> layout-admin.phtml
 刷新页面，就能发现页面架子的区域发生变化。可以在后台 **Setting->System->Pages**，选择dress up，多拖拽几个区块，以测试界面效果。
 
 ### 修改layout-front.phtml
-
-一旦改了page-zone.phtml的模板，相应的layout-front.phtml也需要作出调整。调整完代码后，可以在前台主页查看相应的变化。
+一旦修改了page-zone.phtml的模板，相应的layout-front.phtml也需要做调整。根据在page-zone.phtml中修改的区域位置，在layout-front.phtml中找到对应位置修改。如：对应上例互换1和8区域位置。<br>
+```
+<!-- Left zone //-->
+<?php if (!empty($blocks['8'])) { ?>
+<td class="pi-zone-8">
+    <?php foreach ($blocks['8'] as $block) {
+        include $blockTemplate;
+    } ?>
+<?php } ?>
+...
+<!-- Right zone -->
+<?php if (!empty($blocks['1'])) { ?>
+<td class="pi-zone-1">
+    <?php foreach ($blocks['1'] as $block) {
+        include $blockTemplate;
+    } ?>
+<?php } ?>
+```
+调整完代码后，可以在前台主页查看相应的变化。
 
 ### 修改block.phtml
 ```
@@ -39,12 +56,8 @@ style.css, admin.css ===> layout-admin.phtml
 ```
 
 ### 切换开发模式
-```
-//var/config/engine.php
-//production or development
-'environment'   => 'development'
-```
-就能发现主题下面的调试模式的代码没了。有些模板可能在不同的开发模式想要不同的效果，你可以这样判断
+在开发过程中，开发人员可能需要看到调试信息，但是使用时却不需要看到这些信息，为了方便在这两种模式间切换，你可以使用以下方法。
+在模板中添加以下代码判断属于何种模式。
 ```
 if ('production' == Pi::environment()) {
     ...
@@ -52,9 +65,15 @@ if ('production' == Pi::environment()) {
     ...
 }
 ```
+打开`var/config/engine.php`文件，找到以下内容，修改`environment`变量的值。
+```
+//Run mode. Potential values: production - for production, debug - for users debugging, development - for developers, close - for maintenance
+'environment'   => 'development'
+```
 
 ## 2. Bulid your own theme
-1. 创建主题文件夹`twelve`文件
+### 创建主题包
+创建主题文件夹`twelve`文件
 ```
 cd usr/theme
 mkdir twelve     //创建twelve文件
@@ -72,7 +91,8 @@ return array(
 ```
 **Note:** 文件夹名字只能包含字母和数字
 
-1. 进入`Operation->System->Theme->Availables`就能看见需要安装的主题，点击安装，则会提示缺少相应的文件，创建相应的文件,此时就能安装主题了。安装完主题过后，进入`Theme in action`,点击apply按钮，应用自己的主题。
+### 安装主题
+进入`Operation->System->Theme->Availables`就能看见需要安装的主题，点击安装，则会提示缺少相应的文件，创建相应的文件,此时就能安装主题了。安装完主题过后，进入`Theme in action`,点击apply按钮，应用自己的主题。
 ```
 template/layout-front.phtml 
 template/layout-simple.phtml 
@@ -84,7 +104,7 @@ template/error-404.phtml
 template/error-denied.phtml 
 asset/css/style.css
 ```
-1. 编辑style.css
+### 编辑style.css
 ```
 /* Base */
 /* Layout */
@@ -130,7 +150,8 @@ asset/css/style.css
 .pi-gutter-small {
 }
 ```
-1. 编辑page-zone.phtml,创建该主题下的页面架子。
+### 编辑page-zone.phtml
+创建该主题下的页面架子。
 ```
 <table>
     <thead>
@@ -173,7 +194,8 @@ asset/css/style.css
 </table>
 ```
 以上代码不是固定的，写完代码后，可以在后台`Setting->System->Page->dress up`中看到生成的样式。原理就是使用table就行页面架子布局。位置的书写只要遵循table布局就行，区域支持0-99。
-1. 编辑layout-front.phtml，创建这个主题下页面的布局架子。
+### 编辑layout-front.phtml
+创建这个主题下页面的布局架子。
 ```
 <?php
     $this->css()
@@ -201,15 +223,18 @@ $blocks = $this->blocks();
 <?php } ?>
 ```
 
-1. 编辑block.phtml代码，创建区块的模板，完全可以直接复制`defualt theme`里面block的代码。因为这个区块模板代码支持的功能全面。<br>
-修改完以上3个文件过后，就可以尝试对 **System Module Homepage** 进行dress up,查看相应的效果，以测试`layout-front.phtml`布局的稳定性。
+### 编辑block.phtml代码
+创建区块的模板，完全可以直接复制defualt theme里面block的代码。因为这个区块模板代码支持的功能全面。<br>
+修改完以上3个文件过后，就可以尝试对 **System Module Homepage** 进行dress up,查看相应的效果，以测试layout-front.phtml布局的稳定性。
 
-1. error, error-404, error-denied出错模板，都可以定制成自己的样式。
+### error, error-404, error-denied出错模板
+都可以定制成自己的样式。
    * error模板在程序出错的时候会出现。
    * eror-404会url找不到的情况下出现。
    * error-denied会在拒绝访问的情况下出现。
 
-1. 对于其他几个layout模板，在default theme的config.php都有对应的说明。
+### 其他
+对于其他几个layout模板，在default theme的config.php都有对应的说明。
 
 ## 3. Advanced
 ### 主题继承
@@ -233,7 +258,7 @@ $blocks = $this->blocks();
 │         └── carousel-bootstrap.phtml
 ````
 
-1. 修改主题下的模块代码。
+2. 修改主题下的模块代码。
 <pre>
 &lt;?php
   $this->css($this->assetModule('asset/css/slideshow.css', 'widget'));
