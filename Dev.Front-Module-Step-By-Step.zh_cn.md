@@ -23,7 +23,7 @@ public function indexAction() {
 ?>
 ```
 1. 把模板中的假数据变成php变量。
-1. 模块模板中引入css
+1. 模块模板中引入css,css开发规范参照[css code standard](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS.zh_cn)
 ```
 <?php
     $this->css($this->assetModule('css/front.css'));
