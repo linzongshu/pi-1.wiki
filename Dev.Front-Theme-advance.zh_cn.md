@@ -1,5 +1,6 @@
 ### 主题继承
-主题继承的目的就是实现多主题共存下模板的继承。相应的配置在`{theme name}/config.php`的`parent`属性，如果不填写属性值，则默认继承default主题。如果配置文件中没有`parent`属性则不继承任何主题，这个主题就必须包含`template/layout-content.phtml`，`template/paginator.phtml`，`template/error-exception`等模板，如果缺少了必须的模板，在主题安装的时候会看到缺少必要文件的提示信息。<br>
+主题继承的目的就是实现多主题共存下模板的继承，相应的配置在`{theme name}/config.php`的`parent`属性。<br>
+如果不填写属性值，则默认继承default主题。如果配置文件中没有`parent`属性则不继承任何主题，这个主题就必须包含`template/layout-content.phtml`，`template/paginator.phtml`，`template/error-exception`等模板，如果缺少了必须的模板，在主题安装的时候会看到缺少必要文件的提示信息。<br>
 例如，创建两个主题a、b。<br>
 1. 设置b主题的`parent`属性为a，则b主题的模板就都可以继承a里面相应的模板。
 ```
