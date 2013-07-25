@@ -1,4 +1,4 @@
-### 主题包目录结构
+### File Structure
 主题包主要包含asset、template、locale、module、config.php，目录结构如下：
 <pre>
   {theme name}/
@@ -15,7 +15,7 @@
   └── config.php        （主题配置文件）
 </pre>
 
-### 文件说明
+### File Description
 对于一个主题包，至少要包含以下文件。
 <pre>
 template/layout-front.phtml       （区块功能，配合后台实现拖拽功能）
