@@ -234,7 +234,8 @@ $blocks = $this->blocks();
 
 ### 安装主题
 创建完以上文件之后，就可以安装应用该主题查看效果了。<br>
-进入 **Operation->System->Themes->Availables** 就能看见刚刚制作的主题twelve，点击安装。成功安装后，切换到`Theme in action`标签页，在 **Themes available to use** 中找到该主题，点击apply按钮，应用自己的主题。<br>
+进入 **Operation->System->Themes->Availables** 就能看见刚刚制作的主题twelve，点击安装。成功安装后，切换到`Theme in action`标签页，在Themes available to use中找到该主题，点击apply按钮，应用自己的主题。<br>
+这样，就成功制作了一个自己的主题包。<br>
 接下来可以尝试进入 **Setting->System->Pages->Homepage->Dress up** 进行dress up，查看前台显示效果，以测试layout-front.phtml布局的稳定性。
 
 ## 3. Advanced
