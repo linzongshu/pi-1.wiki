@@ -51,9 +51,13 @@ alert('多次引用，但是我只会被加载一次');
 
 
 &lt;!-- ie条件引用 --&gt;
-$this->headLink()->appendStylesheet('/path/to/some/styles.css', '', 'IE 8');  //ie8才引入
-$this->headLink()->appendStylesheet('/path/to/some/styles.css', '', 'lt IE 8');  //小于ie8
-$this->headScript()->appendFile('file.js', 'text/javascript', array('conditional' => 'IE 8')); 
+$this->css(array(
+    $this->assetTheme('css/style.css'),
+    $this->assetTheme('css/ie6.css') => array(
+        'conditional'   => 'IE 6',  // lt IE 8
+    ),
+    
+));
 </pre> 
 ### blocks
 读出一个页面8个区域的所有区块。一般出现在`{theme name}/template/layout-front.phtml`。然后引入到页面中去。
