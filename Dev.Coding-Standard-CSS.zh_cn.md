@@ -112,7 +112,7 @@ h2 {
 p {
 }
 ....
-/* Common */
+/* Components */
 .list {
 }
 ...
