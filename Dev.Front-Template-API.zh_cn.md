@@ -109,6 +109,7 @@ $this->escape($value);
 ?>
 ```
 ```
+//输出一个bootstrap样式的表单元素
 <?php
     $form->setAttribute('class', 'form-horizontal');
     echo $this->form()->openTag($form);
