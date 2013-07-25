@@ -95,6 +95,36 @@ $this->escape($value);
 </pre>
 
 ### form
+```
+<?php 
+    $form->setAttribute('class', 'form-horizontal');
+    $form->setAttributes(array(
+    ));
+
+    $element = $form->get('username'); 
+    $element->getMessages();    //获取表单元素错误信息
+    $element->getOption('label');  //获取label
+    $this->formElement($element)； //输出元素
+    $this->formElementErrors($element) //输出元素错误信息
+?>
+```
+```
+<?php
+    $form->setAttribute('class', 'form-horizontal');
+    echo $this->form()->openTag($form);
+    $this->FormElementErrors()->setMessageOpenFormat('<span class="help-inline">')->setMessageCloseString('</span>');
+?>
+<?php
+    $element = $form->get('username');  //输出一个bootstrap样式的表单元素
+    echo sprintf('<div class="control-group%s"><label class="control-label">%s</label><div class="controls">%s%s</div></div>',
+    $element->getMessages() ? ' error' : '',
+    $element->getOption('label'),
+    $this->formElement($element),
+    $this->formElementErrors($element));
+?>
+
+```
+
 ### headTitle
 设置页面title
 <pre>
