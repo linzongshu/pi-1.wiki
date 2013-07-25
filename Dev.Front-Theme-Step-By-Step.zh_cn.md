@@ -43,12 +43,15 @@ style.css, admin.css ===> layout-admin.phtml
 调整完代码后，可以在前台主页查看相应的变化。
 
 ### 修改block.phtml
+可以尝试注释部分代码后查看页面效果，例如，注释区块标题，刷新前台主页查看效果。
 ```
 // Note block-header
 <!-- <div class="clearfix pi-block-header">
     ...
 </div> -->
-
+```
+添加调试代码，刷新页面，可以在debug中看到调试信息。
+```
 // Debug $block
 <?php
     d($block);
