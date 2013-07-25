@@ -1,6 +1,6 @@
 ## 1. Play with default
 首先，开发者可以尝试修改default theme中的部分代码并查看效果，来了解主题包内各个文件的作用范围。Default theme存放在`usr/theme/default`目录下。<br>
-需要了解主题包内的目录结构，[请点击这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn)。
+需要了解主题包内的目录结构，[请点击这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#file-structure)。
 ### 修改CSS文件
 Default theme的`asset/css`文件夹内包含了style.css，admin.css，front.css三个样式文件。<br>
 其中，style.css包含了前后台公用的样式组件；front.css是前台模板样式，admin.css是后台模板样式。
@@ -19,7 +19,8 @@ style.css, admin.css ===> layout-admin.phtml
     <td>{1}</td>
 </tr>
 ```
-刷新页面，就能发现页面架子的区域发生变化。可以在后台 **Setting->System->Pages**，选择dress up，多拖拽几个区块，以测试界面效果。
+刷新页面，就能发现页面架子的区域发生变化。可以在后台 **Setting->System->Pages**，选择dress up，多拖拽几个区块，以测试界面效果。<br>
+page-zone.phtml的原理是使用table布局页面。位置的书写只要遵循table布局就行，区域支持0-99。
 
 ### 修改layout-front.phtml
 一旦修改了page-zone.phtml的模板，相应的layout-front.phtml也需要做调整。根据在page-zone.phtml中修改的区域位置，在layout-front.phtml中找到对应位置修改。如：对应上例互换1和8区域位置。<br>
@@ -75,39 +76,29 @@ if ('production' == Pi::environment()) {
 ```
 
 ## 2. Bulid your own theme
+在了解了主题包内各个文件的作用之后，可以尝试自己制作一个主题。
 ### 创建主题包
-创建主题文件夹`twelve`文件
+在此我们尝试制作一个名为twelve的主题包。首先，需要创建主题包所必须的目录及文件。文件目录及必须文件请参考[这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#file-structure)。<br>
+创建好目录结构之后，可以开始创建各个必须的文件。<br>
+**注意：** 文件夹名只能包含字母和数字。
+
+### 创建config.php配置文件
+创建配置文件`twelve/config.php`，添加以下内容。
 ```
-cd usr/theme
-mkdir twelve     //创建twelve文件
-vi config.php    //创建config.php配置文件
 <?php
 return array(
     'version'       => '0.0.1',
     'type'          => 'front',
     'title'         => 'twelve',
     'author'        => 'author',
-    'screenshot'    => 'image/screenshot.png'  // 主题截图可以在主题完成后再截图
+    'screenshot'    => 'image/screenshot.png',  // 主题截图可以在主题完成后再截图
     'description'   => '12 columns, making for a 940px wide container',
     'browser'       => 'ie8+ , firefox, chrome'
 );
 ```
-**Note:** 文件夹名字只能包含字母和数字
 
-### 安装主题
-进入`Operation->System->Theme->Availables`就能看见需要安装的主题，点击安装，则会提示缺少相应的文件，创建相应的文件,此时就能安装主题了。安装完主题过后，进入`Theme in action`,点击apply按钮，应用自己的主题。
-```
-template/layout-front.phtml 
-template/layout-simple.phtml 
-template/layout-style.phtml 
-template/layout-content.phtml 
-template/paginator.phtml 
-template/error.phtml 
-template/error-404.phtml 
-template/error-denied.phtml 
-asset/css/style.css
-```
-### 编辑style.css
+### 创建style.css样式文件
+创建样式文件`twelve/asset/css/style.css`，添加以下内容。
 ```
 /* Base */
 /* Layout */
@@ -153,8 +144,9 @@ asset/css/style.css
 .pi-gutter-small {
 }
 ```
-### 编辑page-zone.phtml
-创建该主题下的页面架子。
+
+### 创建page-zone.phtml
+创建该主题下的页面架子文件`twleve/template/page-zone.phtml`。
 ```
 <table>
     <thead>
@@ -196,9 +188,9 @@ asset/css/style.css
     </tbody>
 </table>
 ```
-以上代码不是固定的，写完代码后，可以在后台`Setting->System->Page->dress up`中看到生成的样式。原理就是使用table就行页面架子布局。位置的书写只要遵循table布局就行，区域支持0-99。
-### 编辑layout-front.phtml
-创建这个主题下页面的布局架子。
+
+### 创建layout-front.phtml
+创建这个主题下前台页面的布局架子文件`twleve/template/layout-front.phtml`。
 ```
 <?php
     $this->css()
@@ -209,8 +201,8 @@ asset/css/style.css
     <body>...</body>
 </html>
 ```
-具体如何书写这个页面的代码，可以参照`theme/default/template/layout-front.phtml`里的代码。
-注意：`layout-front.phtml`与`page-zone.phtml`的代码一定要对应，比如:
+具体如何书写这个页面的代码，可以参照`theme/default/template/layout-front.phtml`里的代码。<br>
+**注意：** layout-front.phtml与page-zone.phtml的代码一定要对应。例如:
 ```
 //page-zone.phtml
 <td>{99}</td>
@@ -226,18 +218,24 @@ $blocks = $this->blocks();
 <?php } ?>
 ```
 
-### 编辑block.phtml代码
-创建区块的模板，完全可以直接复制defualt theme里面block的代码。因为这个区块模板代码支持的功能全面。<br>
-修改完以上3个文件过后，就可以尝试对 **System Module Homepage** 进行dress up,查看相应的效果，以测试layout-front.phtml布局的稳定性。
+### 创建block.phtml代码
+创建区块模板，完全可以直接复制`theme/defualt/template/block.phtml`里面的代码。因为这个区块模板代码支持的功能全面。
 
-### error, error-404, error-denied出错模板
-都可以定制成自己的样式。
+### 创建出错模板
+在`template`文件夹内创建error.phtml，error-404.phtml，error-denied.phtml文件。<br>
+都可以定制成自己需要的样式。
    * error模板在程序出错的时候会出现。
    * eror-404会url找不到的情况下出现。
    * error-denied会在拒绝访问的情况下出现。
 
 ### 其他
-对于其他几个layout模板，在default theme的config.php都有对应的说明。
+在`template`文件夹内创建layout-simple.phtml，layout-style.phtml，layout-content.phtml，paginator.phtml文件。<br>
+对于这几个layout模板，在`theme/defualt/config.php`都有对应的简单说明，或查看[这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-File.zh_cn#file-description)。
+
+### 安装主题
+创建完以上文件之后，就可以安装应用该主题查看效果了。<br>
+进入 **Operation->System->Themes->Availables** 就能看见刚刚制作的主题twelve，点击安装。成功安装后，切换到`Theme in action`标签页，在 **Themes available to use** 中找到该主题，点击apply按钮，应用自己的主题。<br>
+接下来可以尝试进入 **Setting->System->Pages->Homepage->Dress up** 进行dress up，查看前台显示效果，以测试layout-front.phtml布局的稳定性。
 
 ## 3. Advanced
 ### 主题继承
