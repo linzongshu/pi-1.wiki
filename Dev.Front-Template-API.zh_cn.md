@@ -115,6 +115,7 @@ $this->escape($value);
     echo $this->form()->openTag($form);
     $this->FormElementErrors()->setMessageOpenFormat('<span class="help-inline">')->setMessageCloseString('</span>');
 ?>
+
 <?php
     $element = $form->get('username');  //输出一个bootstrap样式的表单元素
     echo sprintf('<div class="control-group%s"><label class="control-label">%s</label><div class="controls">%s%s</div></div>',
