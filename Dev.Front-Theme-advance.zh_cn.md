@@ -1,11 +1,19 @@
 ### 主题继承
-主题继承的目的就是实现多主题共存下模板的继承。相应的配置在`{theme name}/config.php`的`parent`属性，如果不填，默认继承default主题。如果为空的话，这个主题就必须包含`template/layout-content.phtml`，`template/paginator.phtml`，`template/error-exception`等模板，如果缺少了必须的模板，在主题安装的时候能看到提示信息。<br>
-例如，创建2个主题a、b。设置b主题的`parent`属性为a，b主题的模板就都可以继承a里面相应的模板。
-主题`config.php`
-<pre>
-'parent' => 'a' 或者
-去掉'parent'属性
-</pre>
+主题继承的目的就是实现多主题共存下模板的继承。相应的配置在`{theme name}/config.php`的`parent`属性，如果不填写属性值，则默认继承default主题。如果配置文件中没有`parent`属性则不继承任何主题，这个主题就必须包含`template/layout-content.phtml`，`template/paginator.phtml`，`template/error-exception`等模板，如果缺少了必须的模板，在主题安装的时候会看到缺少必要文件的提示信息。<br>
+例如，创建两个主题a、b。<br>
+1. 设置b主题的`parent`属性为a，则b主题的模板就都可以继承a里面相应的模板。
+```
+//  b/config.php
+'parent' => 'a'
+```
+2. 设置b主题的`parent`属性为空或者default，b主题就会继承default主题。
+```
+//  b/config.php
+'parent' => ''
+// or you can set it as default
+'parent' => 'default'
+```
+3. 删除b主题的`parent`属性，则b主题不继承任何主题，如果不在template文件夹中创建必须模板直接安装的话就会出现错误提示。
 
 ### 主题覆盖模块开发者模板及 asset 文件
 主题开发者可以在主题下面覆盖模块的模板，特别是widget模块，以覆盖widget模块的slideshow为demo。
