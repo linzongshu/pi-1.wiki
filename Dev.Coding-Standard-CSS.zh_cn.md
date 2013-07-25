@@ -112,8 +112,9 @@ h2 {
 p {
 }
 ....
-/* Components */
-.list {
+/* Common */
+.gutter {
+    margin: 0 10px;
 }
 ...
 /* Layout */
@@ -144,6 +145,9 @@ p {
 ...
 /* Footer */
 .footer {
+}
+/* Components */
+.list {
 }
 ...
 /* Article module custom */
