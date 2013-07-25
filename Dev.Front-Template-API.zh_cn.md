@@ -56,7 +56,6 @@ $this->css(array(
     $this->assetTheme('css/ie6.css') => array(
         'conditional'   => 'IE 6',  // lt IE 8
     ),
-    
 ));
 </pre> 
 ### blocks
