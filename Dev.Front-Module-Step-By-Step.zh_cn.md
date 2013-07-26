@@ -73,3 +73,19 @@ this.$el.html(_.template(this.template, this.model.toJSON()));
         ));
 ?>
 ```
+```
+//在模板中添加如下代码
+<?php
+    $email= $form->get('email');
+    $email->setAttributes(array(
+        'placeholder' => $email->getOption('label'),
+        'class' => 'span2'
+    ));
+?>
+<div class="control-group">
+    <div class="input-prepend">
+        <span class="add-on"><i class="icon-user"></i></span>
+        <?php echo $this->formElement($email); ?>
+    </div>
+</div>
+```
