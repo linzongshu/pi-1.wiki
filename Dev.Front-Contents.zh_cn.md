@@ -1,23 +1,24 @@
 ### Pi前端概述
 1. [页面结构](https://github.com/pi-engine/pi/wiki/Dev.Front-Summary.zh_cn#%E9%A1%B5%E9%9D%A2%E7%BB%93%E6%9E%84)
-1. [内容提取](https://github.com/pi-engine/pi/wiki/Dev.Front-Summary.zh_cn#%E9%A1%B5%E9%9D%A2%E7%BB%93%E6%9E%84)
+1. [内容提取](https://github.com/pi-engine/pi/wiki/Dev.Front-Summary.zh_cn#%E5%86%85%E5%AE%B9%E6%8F%90%E5%8F%96)
 
 ### 主题开发
- 1. [概念及组成](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-concept-and-compose.zh_cn)
- 1. [文件结构以及文件说明](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn)
- 1. [高级功能](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance.zh_cn)
-    * [主题继承，方便模板共用](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance#)
-    * [主题覆盖模块开发者模板及 asset 文件](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance#-1)
-    * [区块模板创建](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance#-2)
- 1. [step by step](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Step-By-Step.zh_cn)
+ 1. [概念及组成](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Concept-and-Compose.zh_cn)
+ 1. [文件结构以及文件说明](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-File.zh_cn)
+ 1. [高级功能](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Advance.zh_cn)
+    * [主题继承](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Advance.zh_cn#%E4%B8%BB%E9%A2%98%E7%BB%A7%E6%89%BF)
+    * [覆盖模块模板](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Advance.zh_cn#%E8%A6%86%E7%9B%96%E6%A8%A1%E5%9D%97%E6%A8%A1%E6%9D%BF)
+    * [创建区块模板](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Advance.zh_cn#%E5%8C%BA%E5%9D%97%E6%A8%A1%E6%9D%BF)
+ 1. [Step By Step](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Step-By-Step.zh_cn)
+    * [Play with default](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Step-By-Step.zh_cn#1-play-with-default)
+    * [Bulid your own theme](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Step-By-Step.zh_cn#2-bulid-your-own-theme)
+    * [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Step-By-Step.zh_cn#3-advanced)
     
 ### 模块前端开发 
- 1. [概念及组成](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-concept-and-compose.zh_cn)
- 1. [文件结构以及文件说明](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-file.zh_cn)
- 1. [高级功能](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-advance.zh_cn)
-    * [system 模块提供的常用组件](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-advance.zh_cn)
-    * [widget 模块，常用网址组件自定义](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-advance.zh_cn)
- 1. [step by step](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Step-By-Step.zh_cn)
+ 1. [概念及组成](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Concept-and-Compose.zh_cn)
+ 1. [文件结构以及文件说明](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-File.zh_cn)
+ 1. [高级功能](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Advance.zh_cn)
+ 1. [Step By Step](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Step-By-Step.zh_cn)
 
 ### 前端代码规范
  1. [css 代码规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS.zh_cn)
