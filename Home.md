@@ -79,9 +79,9 @@ Notation
 * [Theme Structure](https://github.com/pi-engine/pi/wiki/Dev.Theme-Structure) [E]
 
 ### Module Template
-* [Mechanism](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-concept-and-compose.zh_cn) [zh-cn|E]
-* [File Skeleton and Structure](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-file.zh_cn) [zh-cn|E]
-* [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-advance.zh_cn) [zh-cn|E]
+* [Mechanism](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Concept-and-Compose.zh_cn) [zh-cn|E]
+* [File Skeleton and Structure](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-File.zh_cn) [zh-cn|E]
+* [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Advance.zh_cn) [zh-cn|E]
 * [Step By Step](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Step-By-Step.zh_cn) [zh-cn|E]
 
 ### Front API
