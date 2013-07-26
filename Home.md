@@ -69,13 +69,14 @@ Notation
 ## Front-end Development
 * [Course Schedule](https://github.com/pi-engine/pi/wiki/Dev.Front-Course-schedule.zh_cn) [zh-cn|E]
 * [Front-end summary](https://github.com/pi-engine/pi/wiki/Dev.Front-Summary.zh_cn) [zh-cn|E]
+* [FAQ](https://github.com/pi-engine/pi/wiki/Dev.Front-FAQ.zh_cn) [zh-cn|E]
 
 ### Theme Development
 * [Mechanism](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-concept-and-compose.zh_cn) [zh-cn|E]
 * [File skeleton and structure](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn) [zh-cn|E]
 * [Advanced](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-advance.zh_cn)  [zh-cn|E]
-* [Theme Structure](https://github.com/pi-engine/pi/wiki/Dev.Theme-Structure) [E]
 * [Step by step](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Step-By-Step.zh_cn) [zh-cn|E]
+* [Theme Structure](https://github.com/pi-engine/pi/wiki/Dev.Theme-Structure) [E]
 
 ### Module Template
 * [Mechanism](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-concept-and-compose.zh_cn) [zh-cn|E]
