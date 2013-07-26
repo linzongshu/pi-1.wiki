@@ -44,6 +44,7 @@ widget/
   $this->css($this->assetModule('asset/css/slideshow.css', 'widget'));
   ...
 ```
+  3. 查看效果
 
 ### 区块模板
 一个主题下一般都会有区块模板，或者为了适应不同区域下，区块的不同样式，也可以做多个区块模板。
