@@ -33,6 +33,7 @@ widget/
  │     └── block/
  `         └── carousel-bootstrap.phtml
 ````
+
 2. 修改主题下的模块代码。
 <pre>
 &lt;?php
