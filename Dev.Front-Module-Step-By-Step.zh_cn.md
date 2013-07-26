@@ -59,7 +59,7 @@ this.$el.html(_.template(this.template, this.model.toJSON()));
 **Note:** 以上只是示例代码，实际需求可能需要额外处理。
 
 ### 区块模板
-1. 区块模板的路径在`{module name}/template/block/`文件夹下。  比如，修改系统模块的login区块：首先把这个区块_dress up_到系统首页中去，然后修改`system/template/block/login.phtml`这个模板.然后发现模板里面的表单元素是php生成的，如果需要添加一个表单元素，`system/src/Form/LoginForm.php`中，按照已有的代码，添加一个元素，比如：email
+1. 区块模板的路径在`{module name}/template/block/`文件夹下。  比如，修改系统模块的login区块：首先把这个区块 **dress up** 到系统首页中去，然后修改`system/template/block/login.phtml`这个模板.然后发现模板里面的表单元素是php生成的，如果需要添加一个表单元素，`system/src/Form/LoginForm.php`中，按照已有的代码，添加一个元素，比如：email
 ```
 <?php
         $this->add(array(
