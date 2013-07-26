@@ -49,6 +49,4 @@
 1. `widget`: 单个区块获取
 
 ### [常见问题](https://github.com/pi-engine/pi/wiki/Dev.Front-FAQ.zh_cn)
-1. 修改一个页面的前端代码。
-1. bootstrap表单生成。
-1. 多主题多模块系统共存。
+### [编辑中的问题](https://github.com/pi-engine/pi/wiki/Dev.Front-FAQ-Draft.zh_cn)
