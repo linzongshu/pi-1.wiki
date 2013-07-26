@@ -22,9 +22,9 @@ Pi系统的模块存放在`usr/module/{module name}`目录下，模块目录下�
 开发者可以在主题内创建相应文件夹以覆盖模块内主题文件。<br>
 在此以widget模块为例，在default theme内覆盖widget模块的slideshow。
 
-1. 创建文件
+1. 创建模块主题目录结构<br>
 创建`default/module/widget`目录，widget文件夹内文件结构如下。
-````
+<pre>
 widget/
  ├── asset/
  │     └── css/
@@ -32,17 +32,18 @@ widget/
  ├── template/
  │     └── block/
  `         └── carousel-bootstrap.phtml
-````
+</pre>
 
-2. 修改主题下的模块代码。
-<pre>
+2. 修改模块主题文件<br>
+开发者可以根据需要在以上目录结构中添加样式和模板文件以覆盖模板内主题文件。<br>
+注意：
+   1. 要使修改生效的话，必须先`asset`操作，然后清除后台的`asset`缓存即可以生效。
+   2. 如果覆盖的是模块区块的模板，比如上面这个demo，在引入css的时候，一定要指明第二个参数模块名字。
+```
 &lt;?php
   $this->css($this->assetModule('asset/css/slideshow.css', 'widget'));
   ...
-</pre>
-注意：
-   1. 要生效的话，必须先`asset`操作，然后清除后台的`asset`缓存即可以生效。
-   2. 如果覆盖的是模块区块的模板，比如上面这个demo，在引入css的时候，一定要指明第二个参数模块名字。
+```
 
 ### 区块模板
 一个主题下一般都会有区块模板，或者为了适应不同区域下，区块的不同样式，也可以做多个区块模板。
