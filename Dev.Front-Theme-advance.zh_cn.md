@@ -2,6 +2,7 @@
 主题继承的目的就是实现多主题共存下模板的继承，相应的配置在`{theme name}/config.php`的`parent`属性。<br>
 如果不填写属性值，则默认继承default主题。如果配置文件中没有`parent`属性则不继承任何主题，这个主题就必须包含`template/layout-content.phtml`，`template/paginator.phtml`，`template/error-exception`等模板，如果缺少了必须的模板，在主题安装的时候会看到缺少必要文件的提示信息。<br>
 例如，创建两个主题a、b。<br>
+
 1. 设置b主题的`parent`属性为a，则b主题的模板就都可以继承a里面相应的模板。
 ```
 //  b/config.php
@@ -16,20 +17,23 @@
 ```
 3. 删除b主题的`parent`属性，则b主题不继承任何主题，如果不在template文件夹中创建必须模板直接安装的话就会出现错误提示。
 
-### 主题覆盖模块开发者模板及 asset 文件
-主题开发者可以在主题下面覆盖模块的模板，特别是widget模块，以覆盖widget模块的slideshow为demo。
+### 覆盖模块模板
+Pi系统的模块存放在`usr/module/{module name}`目录下，模块目录下的asset和template文件夹内存放的是和主题相关的文件，如果在主题包内没有相应文件则会使用该目录下的主题文件。<br>
+开发者可以在主题内创建相应文件夹以覆盖模块内主题文件。<br>
+在此以widget模块为例，在default theme内覆盖widget模块的slideshow。
 
-1. 在当前theme下面创建`module widget`。
+1. 创建文件
+创建`default/module/widget`目录，widget文件夹内文件结构如下。
 ````
-├── asset/
-│     └── css/
-│         └── slideshow.css
-├── template/
-│     ├── block/
-│         └── carousel-bootstrap.phtml
+widget/
+ ├── asset/
+ │     └── css/
+ │         └── slideshow.css
+ ├── template/
+ │     └── block/
+ `         └── carousel-bootstrap.phtml
 ````
-
-1. 修改主题下的模块代码。
+2. 修改主题下的模块代码。
 <pre>
 &lt;?php
   $this->css($this->assetModule('asset/css/slideshow.css', 'widget'));
@@ -37,7 +41,7 @@
 </pre>
 注意：
    1. 要生效的话，必须先`asset`操作，然后清除后台的`asset`缓存即可以生效。
-   1. 如果覆盖的是模块区块的模板，比如上面这个demo，在引入css的时候，一定要指明第二个参数模块名字。
+   2. 如果覆盖的是模块区块的模板，比如上面这个demo，在引入css的时候，一定要指明第二个参数模块名字。
 
 ### 区块模板
 一个主题下一般都会有区块模板，或者为了适应不同区域下，区块的不同样式，也可以做多个区块模板。
