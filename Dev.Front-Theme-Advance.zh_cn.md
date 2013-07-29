@@ -44,20 +44,21 @@ widget/
   $this->css($this->assetModule('asset/css/slideshow.css', 'widget'));
   ...
 ```
-  3. 查看效果
 
 ### 区块模板
-一个主题下一般都会有区块模板，或者为了适应不同区域下，区块的不同样式，也可以做多个区块模板。
-<pre>
+主题下一般都会有区块模板，有时候为了适应不同区域下区块的不同样式，会需要做多个区块模板。<br>
+例如，在主题包`{theme name}/template`路径下创建如下两个区块模板。
+```
 //block.phtml
 &lt;div class="block"&gt;
    &lt;div class="block-header"&gt;&lt;/div&gt;
 &lt;/div>
-</pre>
-<pre>
+```
+```
 //block-noheader.phtml
 &lt;div class="block-noheader"&gt;&lt;/div&gt;
-</pre>
-如何制作主题block模板可以参考theme教程。然后在主题下的`layout-front.phtml`根据需求，引入不同的block模板。
+```
+具体如何制作区块模板可以参考theme教程。<br>
+制作好区块模板后可以在主题下的`{theme name}/template/layout-front.phtml`根据需求，引入不同的区块模板。
 
 ### 主题style.css定制模块样式
