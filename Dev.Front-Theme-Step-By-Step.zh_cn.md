@@ -239,49 +239,8 @@ $blocks = $this->blocks();
 接下来可以尝试进入 **Setting->System->Pages->Homepage->Dress up** 进行dress up，查看前台显示效果，以测试layout-front.phtml布局的稳定性。
 
 ## 3. Advanced
+熟悉了主题制作方法之后，还可以尝试以下方法进一步修改主题，使主题更加适合自己的网站。
 ### 主题继承
-主题继承的目的就是实现多主题共存下，模板的继承。相应的配置在`{theme name}/config.php`的`parent`属性，如果不填，默认继承`default`主题。如果为空的话，这个主题就必须包含`template/layout-content.phtml template/paginator.phtml template/error-exception`等等模板，在主题安装的时候能看到相应的提示信息。
-比如，创建2个主题a，b。然后设置b主题的`parent`属性为a,b主题的模板就都可以继承a里面相应的模板。主题`config.php`
-<pre>
-'parent' => 'a' 或者
-去掉'parent'属性
-</pre>
-
-### 主题覆盖模块开发者模板及 asset 文件
-主题开发者可以在主题下面覆盖模块的模板，特别是widget模块，以覆盖widget模块的slideshow为demo。
-
-1. 在当前theme下面创建`module widget`。
-````
-├── asset/
-│     └── css/
-│         └── slideshow.css
-├── template/
-│     ├── block/
-│         └── carousel-bootstrap.phtml
-````
-
-2. 修改主题下的模块代码。
-<pre>
-&lt;?php
-  $this->css($this->assetModule('asset/css/slideshow.css', 'widget'));
-  ...
-</pre>
-注意：
-   1. 要生效的话，必须先`asset`操作，然后清除后台的`asset`缓存即可以生效。
-   1. 如果覆盖的是模块区块的模板，比如上面这个demo，在引入css的时候，一定要指明第二个参数模块名字。
-
+### 覆盖模块模板
 ### 区块模板
-一个主题下一般都会有区块模板，或者为了适应不同区域下，区块的不同样式，也可以做多个区块模板。
-<pre>
-//block.phtml
-&lt;div class="block"&gt;
-   &lt;div class="block-header"&gt;&lt;/div&gt;
-&lt;/div>
-</pre>
-<pre>
-//block-noheader.phtml
-&lt;div class="block-noheader"&gt;&lt;/div&gt;
-</pre>
-如何制作主题block模板可以参考theme教程。然后在主题下的`layout-front.phtml`根据需求，引入不同的block模板。
-
-### 主题style.css定制模块样式
+### 定制模块样式
