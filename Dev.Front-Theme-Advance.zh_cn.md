@@ -50,13 +50,13 @@ widget/
 例如，在主题包`{theme name}/template`路径下创建如下两个区块模板。
 ```
 //block.phtml
-&lt;div class="block"&gt;
-   &lt;div class="block-header"&gt;&lt;/div&gt;
-&lt;/div>
+<div class="block">
+   <div class="block-header"></div>
+</div>
 ```
 ```
 //block-noheader.phtml
-&lt;div class="block-noheader"&gt;&lt;/div&gt;
+<div class="block-noheader"></div>
 ```
 具体如何制作区块模板可以参考theme教程。<br>
 制作好区块模板后可以在主题下的`{theme name}/template/layout-front.phtml`根据需求，引入不同的区块模板。
