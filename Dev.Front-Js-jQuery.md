@@ -18,10 +18,10 @@
         },
         bindEvents: function() {
             // event delegate
-            this.$el.on('clik', '.xx', this.submit);
+            this.$el.on('clik', '.xx', $.proxy(this.submit, this));
 
             // bind event to current element
-            this.$main.on('click', this.toggle);
+            this.$main.on('click', $.proxy(this.toggle, this));
             ...
         },
         render: function() {
@@ -29,7 +29,7 @@
             ...
         },
         toggle: function() {
-            App.$main.toggleClass('hide');
+            this.$main.toggleClass('hide');
         }
         ...
     }
