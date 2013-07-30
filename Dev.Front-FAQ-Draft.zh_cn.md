@@ -16,34 +16,49 @@
     echo $this->form()->openTag($form);
     $this->FormElementErrors()->setMessageOpenFormat('<span class="help-inline">')->setMessageCloseString('</span>');
 ?>
-<legend><?php echo $title; ?></legend>
+<legend><?php _e('Form title'); ?></legend>
 <?php
-    $element = $form->get('username');
+    $username = $form->get('username');
     echo sprintf('<div class="control-group%s"><label class="control-label">%s</label><div class="controls">%s%s</div></div>',
-    $element->getMessages() ? ' error' : '',
-    $element->getOption('label'),
-    $this->formElement($element),
-    $this->formElementErrors($element));
+    $username->getMessages() ? ' error' : '',
+    $username->getOption('label'),
+    $this->formElement($username),
+    $this->formElementErrors($username));
 ?>
 <?php
-    $element = $form->get('content');
-    $element->setAttributes(array(
+    $content = $form->get('content');
+    $content->setAttributes(array(
             'class' => 'span7',
             'rows' => '6'
     ));
     echo sprintf('<div class="control-group%s"><label class="control-label">%s</label><div class="controls">%s%s</div></div>',
-    $element->getMessages() ? ' error' : '',
-    $element->getOption('label'),
-    $this->formElement($element),
-    $this->formElementErrors($element));
+    $content->getMessages() ? ' error' : '',
+    $content->getOption('label'),
+    $this->formElement($content),
+    $this->formElementErrors($content));
 ?>
 <?php
-    $element = $form->get('submit');
-    $element->setAttribute('class', 'btn btn-primary');
-    echo sprintf('<div class="controls">%s</div>', $this->formSubmit($element));
+    $submit = $form->get('submit');
+    $submit->setAttribute('class', 'btn btn-primary');
+    echo sprintf('<div class="controls">%s</div>', $this->formSubmit($submit));
     echo $this->form()->closeTag($form); 
 ?>
 ```
-  * php code 
+  * php code (src/Form/)
+```
+<?php 
+    public function init() {
+        $this->add(array(
+            'name'          => 'username',
+            'attributes'    => array(
+                'type'  => 'text',
+            ),
+            'options'       => array(
+                'label' => __('Sent to'),
+            ),
+        ));
+        ...
+    }
+```
 
 1. 多主题多模块系统共存。
