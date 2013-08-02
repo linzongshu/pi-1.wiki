@@ -9,6 +9,7 @@ var UserModel = Backbone.Model.extend({
   validate: function(attrs, options) {
     var error = {};
     var msg;
+
     for (var i in attr) {
       msg = this.validateItem(i, attrs[i]);
         if (msg) {
@@ -50,6 +51,7 @@ var UserModel = Backbone.Model.extend({
 
 ### View
 交互以及业务逻辑代码主要在View层
+```
 var SignupView = Backbone.View.extend({
   className: 'modal-dialog modal-signup',
   events: {
@@ -72,6 +74,7 @@ var SignupView = Backbone.View.extend({
     var tar = $(e.target);
     var name = tar.attr('name');
     var attr = {};
+
     attr[name] = $.trim(tar.val());
     this.model.set(attr, {
       validate: true
