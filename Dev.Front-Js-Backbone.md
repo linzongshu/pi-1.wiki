@@ -2,132 +2,92 @@
 ## why
 使用Backbone的主要目的是代码可维护性好，逻辑清晰，易于交互的改动。下面以一个表单验证功能为例子
 ### Model
-<pre>
-var FormModel = Backbone.Model.extend({
-	validate: function(attrs, options) {                                 //model validate
-		var error = {};
-		if (!attrs.username) {
-			error.username = 'Please enter username';
-		} else if (attrs.username.length &lt; 6) {
-			error.username = 'Username is too short';
-		} else if (!/^\w{6,15}$/.test(attrs.username)) {
-			error.username = 'Username only include numbers and letters';
-		}
-		if (!attrs.email) {
-			error.email = 'Please enter email';
-		} else if (!/^[0-9a-z_][_.0-9a-z-]{0,31}@([0-9a-z][0-9a-z-]{0,30}\.){1,4}[a-z]{2,4}$/.test(attrs.email)) {
-			error.email = 'Please enter a valid email address';
-		}
-		if (typeof attrs.multiple != 'undefined' && !attrs.multiple.length) {
-			error.multiple = 'Please check one at lease';
-		}
-		if (!attrs.time) {
-			error.time = 'Please choose your time';
-		}
-		if (!attrs.select) {
-			error.select = 'Please choose your select';
-		}
-		if (!attrs.textarea) {
-			error.textarea = 'Please enter description';
-		} else if(attrs.textarea.length &lt; 20 ) {
-			error.textarea = 'Description should greater than 20 charset';
-		}
-	  return !_.isEmpty(error) && error;
-	},
-	urlRoot: '/model'                                                //model url
+```
+var UserModel = Backbone.Model.extend({
+  urlRoot: '/users',
+  idAttribute: 'username',
+  validate: function(attrs, options) {
+    var error = {};
+    var msg;
+    for (var i in attr) {
+      msg = this.validateItem(i, attrs[i]);
+        if (msg) {
+          error[i] = msg;
+        }
+    }
+    // If validate has return msg, it will trigger "invalid" event
+    return !_.isEmpty(error) && error;
+  },
+  validateItem: function(key, val) {
+    return this.validators[key] ? this.validators[key](val) : false;
+  },
+  initialize: function() {
+    var self = this;
+    //validators
+    this.validators = {
+      username: function(val) {
+         if (!val) {
+           return 'Please enter your username';
+         } else if () {
+         } else {
+         // Check attribute uniqueness
+           $.get('/users/check', {
+             username: val
+           }).done(function(res) {
+             if (!res.status) {
+               self.trigger('invalid', self, { username: 'Your username is already exist' });
+             }
+           });
+         }
+      },
+      email: function(val) {
+      },
+      ...
+    }
+  }
 });
-</pre>
+```
 
 ### View
 交互以及业务逻辑代码主要在View层
-<pre>
-var FormView = Backbone.View.extend({
-	el: $('#demo-form'),
-	template: $('#form-template').html(),               //template get
-	inputTemplate: $('#input-template').html(),         //partial template
-	events: {
-		'blur .js-username': 'setUsername',     //addEventListener
-		'blur .js-email': 'setEmail',
-		'click .js-multiple': 'setMultiple',
-		'change .js-select': 'setSelect',
-		'submit': 'submit'
-	},
-	initialize: function() {
-		this.model = new FormModel;
-		this.model.on('change', this.renderInput, this);      //add model change event
-		this.render();
-	},
-	render: function() {
-		this.$el.html(_.template(this.template, this.model.toJSON()));   //render template
-		this.$('[name=time]').datepicker({
-  		format: "yyyy-mm-dd"
-	  });
-		this.$('[data-toggle]').tooltip({
-			container: 'body'
-		});
-	},
-	renderInput: function() {
-    //when user input value, then validate this value, then render partial input view
-		this.model.isValid();
-		var error = this.model.validationError || {};
-		var changed = _.keys(this.model.changed);
-    // only validate one attribute
-		if (changed.length == 1) {
-			var name = changed[0];
-			return this.$('[name=' + name + ']').parents('.controls').find('.help-inline').html(_.template(this.inputTemplate, { error: error[name] || '' }));
-		}
-		for (var i in error) {
-			if (error.hasOwnProperty(i)) {
-			  this.$('[name=' + i + ']').parents('.controls').find('.help-inline').html(_.template(this.inputTemplate, { error: error[i] }));
-			}
-		}
-	},
-	setUsername: function() {
-    // when user blur input, set model user attribute as input val.
-    // it will trigger change event                        
-		this.model.set('username', this.getInputVal('username'));
-		// after you can also check uniqueness
-	},
-	setEmail: function() {
-		this.model.set('email', this.getInputVal('email'));
-	},
-	setMultiple: function() {
-		this.model.set('multiple', this.setMultipleVal());
-	},
-	setMultipleVal: function() {
-		var multipleVal = [];
-		this.$('[name=multiple]:checked').each(function() {
-			multipleVal.push($(this).val());
-		});
-		return multipleVal;
-	},
-	setSelect: function() {
-		this.model.set('select', this.getInputVal('select'));
-	},
-	submit: function(e) {
-		// prevent form submit
-		e.preventDefault();
-		
-		//save data to server
-    //if you don't set url, it will post '/model' or put '/model/model.id'
-		this.model.save({
-			username: this.getInputVal('username'),
-			email: this.getInputVal('email'),
-			sex: this.getInputVal('sex'),
-			time: this.getInputVal('time'),
-			multiple: this.setMultipleVal(),
-			select: this.getInputVal('select'),
-			textarea: this.getInputVal('textarea')
-		}, {
-			//url: ''
-		});
-		
-	},
-	getInputVal: function(name) {
-		return $.trim(this.$('[name=' + name + ']').val());
-	}
+var SignupView = Backbone.View.extend({
+  className: 'modal-dialog modal-signup',
+  events: {
+    'click .js-create': 'create',
+    'blur input': 'setVal',
+    'submit form': 'create'
+  },
+  initialize: function () {
+    this.model = new UserModel;
+    this.model.on('invalid', this.inputFail, this); //validate fail
+    this.model.on('change', this.inputSucc, this); //validate success
+  },
+  render: function () {
+    this.inputTemplate = this.$('#input-msg-template').html();
+    return this.el;
+  },
+  inputFail: function (model, error) {},
+  inputSucc: function (model, current) {},
+  setVal: function (e) {
+    var tar = $(e.target);
+    var name = tar.attr('name');
+    var attr = {};
+    attr[name] = $.trim(tar.val());
+    this.model.set(attr, {
+      validate: true
+    });
+  },
+  create: function (e) {
+    e.preventDefault();
+    this.$('input').trigger('blur');
+    if (!this.$('.text-danger').length) {
+      this.model.save().done(_.bind(this.signupSuccess, this));
+    }
+  },
+  signupSuccess: function (model, res) {}
 });
-</pre>
+```
+
 ### template
 <pre>
  &lt;%= value %&gt;...
