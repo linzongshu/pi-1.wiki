@@ -1,6 +1,9 @@
 * PHP
    * Debug
+     * [Xdebug](http://www.xdebug.org/)
    * Profiling
+     * [Webgrind](https://github.com/jokkedk/webgrind)
+     * [Valgrind](http://valgrind.org/)
    * Beautifiler/CSFixer
      * [PHP-CS-Fixer](https://github.com/fabpot/PHP-CS-Fixer)
      * [Flitch](https://github.com/DASPRiD/Flitch)
