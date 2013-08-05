@@ -61,9 +61,9 @@ $this->backbone(array(
 ```
 
 ### basePath
-获取网站首页的绝对路径
+获取绝对路径
 ```
-$this->basePath();
+$this->basePath();       // 缺省为获取网站首页的绝对路径
 $this->basepath($file);  // 获取 $file（相对网站首页的相对地址）的绝对路径
 ```
 
