@@ -67,9 +67,22 @@ $this->basePath();       // 缺省为获取网站首页的绝对路径
 $this->basepath($file);  // 获取 $file（相对网站首页的相对地址）的绝对路径
 ```
 
-### block
-
 ### blocks
+获取 page zone 页面10个区域（ 0 和 99, 1 到 8，0 和 99 有特殊含义）的所有区块，一般在 `{theme name}/template/layout-front.phtml` 使用。
+```
+<?php
+    $blocks = $this->blocks();
+    $blockTemplate = $this->template('block');
+?>
+<?php if (!empty($blocks[0])) { ?>
+    <div class="pi-zone-0">
+        <?php foreach ($blocks['0'] as $block) {
+            include $blockTemplate;
+        } ?>
+    </div>
+<?php } ?>
+...   // 此处省略 $blocks[1] 到 $blocks[8]，$blocks[99]
+```
 
 ### bootstrap
 
