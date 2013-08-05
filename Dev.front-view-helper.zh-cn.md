@@ -71,13 +71,13 @@ $this->basepath($file);  // 获取 $file（相对网站首页的相对地址）�
 获取 page zone 页面10个区域（ 0 和 99, 1 到 8，0 和 99 有特殊含义）的所有区块，一般在 `{theme name}/template/layout-front.phtml` 使用。
 ```
 <?php
-    $blocks = $this->blocks();
-    $blockTemplate = $this->template('block');
+    $blocks = $this->blocks();                  // 获取所有区块数据
+    $blockTemplate = $this->template('block');  // 获取区块模版页路径
 ?>
 <?php if (!empty($blocks[0])) { ?>
     <div class="pi-zone-0">
         <?php foreach ($blocks['0'] as $block) {
-            include $blockTemplate;
+            include $blockTemplate;             // 加载区块模版页并且通过循环来渲染$blocks['0']的每个区块数据
         } ?>
     </div>
 <?php } ?>
