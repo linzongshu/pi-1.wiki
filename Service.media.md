@@ -1,69 +1,54 @@
 ## Pi Media APIs
 
-### `add($meta, $options = array())`
+### `upload($meta, $options = array())`
 * `$meta`
   * `uid`: user id
-  * `name`:
   * `title`:
-  * `time`:
   * `path`: logical or absolute path to file
-  * `url`: URL of the file
-  * `type`: image, pdf, flash, video, audio, compress, text, html, file
-  * `content_type`:
-  * `size`:
-  * `attributes`:
-  * `attributes-image`: width, height
-  * `attributes-audio`: length
+  * `description`:
 * `$options`
+  * `dir`: folder of the file
+  * `types`: allowed file format
 
+### `getAttributes($id,$attribute)`
+* `$id`: file id
+* `$attribute`: name of attribute
+  
+### `getStatistics($id,$statistics)`
+* `$id`: file id
+* `$attribute`: name of statistics
+
+### `getUrl($id)`
+* `$id`: file id
+
+### `edit($title,$description,$path)`
+* `$title`: file title
+* `$description`: file description
+* `$path`: logical or absolute path to file
+
+### `download($id)`
+* `$id`: file id
+    
+### `delete($id)`
+* `$id`: file id
+
+### `search($title,$description,$time_upload)`
+* `$title`: file title
+* `$description`: file description
+* `$time_upload`: time for file to upload 
 
 ### `addImage($meta, $options = array())`
-* `$meta`
-  * `uid`: user id
-  * `name`:
-  * `title`:
-  * `time`:
-  * `path`: logical or absolute path to file
-  * `url`: URL of the file
-  * `content_type`:
-  * `size`:
-  * `width`:
-  * `height`:
-* `$options`
-  
-
-### `addFlash($meta, $options = array())`
-* `$meta`
-  * `uid`: user id
-  * `name`:
-  * `title`:
-  * `time`:
-  * `path`: logical or absolute path to file
-  * `url`: URL of the file
-  * `content_type`:
-  * `size`:
-  * `length`:
-* `$options`
-    
 
 ### `addFile($meta, $options = array())`
-* `$meta`
-  * `uid`: user id
-  * `name`:
-  * `title`:
-  * `time`:
-  * `path`: logical or absolute path to file
-  * `url`: URL of the file
-  * `content_type`:
-  * `size`:
-* `$options`
-     
-### `get($id)`
-     
-### `getPath($id)`
-     
-### `getUrl($id)`
-     
-### `getAttributes($id)`
-     
-### `delete($id, $deleteFile = false)`
+
+### `getImage($id)`
+
+### `resize($width,$height)`
+* `$width`: target width
+* `$height`: target height
+
+### `crop($x, $y, $width, $height)`
+* `$x`: x coordinates of starting point
+* `$y`: y coordinates of starting point
+* `$width`: remaining width
+* `$height`: remaining height
