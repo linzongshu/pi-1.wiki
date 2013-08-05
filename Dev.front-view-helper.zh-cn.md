@@ -77,7 +77,7 @@ $this->basepath($file);  // 获取 $file（相对网站首页的相对地址）�
 <?php if (!empty($blocks[0])) { ?>
     <div class="pi-zone-0">
         <?php foreach ($blocks['0'] as $block) {
-            include $blockTemplate;             // 加载区块模版页并且通过循环来渲染$blocks['0']的每个区块数据
+            include $blockTemplate;             // 加载区块模版页（通过循环来渲染$blocks['0']的每个区块数据）
         } ?>
     </div>
 <?php } ?>
