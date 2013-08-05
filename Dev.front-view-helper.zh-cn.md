@@ -2,9 +2,9 @@
 加载后台管理界面的导航
 ```
 $module = Pi::service('module')->current();  // 先取到当前后台管理界面处在哪个模块下
-$this->adminNav($module)->modes();           // 返回顶部的模式导航
-$this->adminNav($module)->side();            // 返回侧边栏的模块导航
-$this->adminNav($module)->top();             // 返回模块主内容的导航
+$this->adminNav($module)->modes();           // 加载顶部的模式导航
+$this->adminNav($module)->side();            // 加载侧边栏的模块导航
+$this->adminNav($module)->top();             // 加载模块主内容的导航
 ```
 ### assemble
 
