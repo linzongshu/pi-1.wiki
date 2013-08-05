@@ -241,6 +241,32 @@ $blocks = $this->blocks();
 ## 3. Advanced
 熟悉了主题制作方法之后，还可以尝试以下方法进一步修改主题，使主题更加适合自己的网站。
 ### 主题继承
+之前创建的twelve主题是没有继承任何主题的，现在可以在`twelve/config.php`中添加以下内容使twelve继承default主题。
+```
+'parent' => 'default'
+```
+或者也可以让twelve主题继承theme文件夹中的另一个主题pi
+```
+'parent' => 'pi'
+```
 ### 覆盖模块模板
+接下来我们在twelve主题内创建模块主题文件覆盖widget模块内的主题文件。
+
+1. 创建模块主题目录结构<br>
+创建`twelve/module/widget`目录，目录下文件结构如下。
+<pre>
+widget/
+ ├── asset/
+ │     └── css/
+ │         └── slideshow.css
+ ├── template/
+ │     └── block/
+ `         └── carousel-bootstrap.phtml
+</pre>
+
+2. 修改模块主题文件<br>
+根据需要添加样式文件和模板覆盖模块内主题文件，注意修改完成后需要重新发布并清空缓存。
+
 ### 区块模板
-### 定制模块样式
+1. 在`twleve/template`路径下根据需要创建新的区块模板
+2. 在`twleve/template/layout-front.phtml`中引入区块模板应用
