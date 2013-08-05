@@ -1,10 +1,10 @@
 ### adminNav
 加载后台管理界面的导航
 ```
-$module = Pi::service('module')->current();  // 先取到当前后台管理界面处在哪个模块下
+$module = Pi::service('module')->current();  // 先获取到当前后台管理界面处在哪个模块下
 $this->adminNav($module)->modes();           // 加载顶部的管理模式导航
 $this->adminNav($module)->side();            // 加载侧边栏的模块导航
-$this->adminNav($module)->top();             // 加载模块主内容的导航
+$this->adminNav($module)->top();             // 加载模块主内容里面的导航
 ```
 
 ### assemble
@@ -25,19 +25,47 @@ $this->adminNav($module)->top();             // 加载模块主内容的导航
 </body>
 </html>
 ```
+
 ### asset
-
-### assetCanonize
-
-### assetLocale
+生成静态文件路径
+```
+$cssUri = $this->asset('theme/default', 'css/style.css');  // 生成 default 主题下 css/style.css 路径
+$jsUri = $this->asset('module/demo', 'js/demo.js');        // 生成 demo 模块下 js/demo.js 路径
+```
 
 ### assetModule
+生成模块下的静态文件路径
+```
+$cssUri = $this->assetModule('css/style.css');          // 缺省为当前模块下
+$cssUri = $this->assetModule('css/style.css', 'demo');  // 第二个参数用于指定某个模块下
+```
 
 ### assetTheme
+生成主题下的静态文件路径
+```
+$cssUri = $this->assetTheme('css/style.css');            // 缺省为当前主题下
+$cssUri = $this->assetTheme('css/style.css', 'default'); // 第二个参数用于指定某个主题下
+```
 
 ### backbone
+加载 backbone 相关文件
+```
+$this->backbone();                                 // 缺省只加载 underscore-min.js 和 backbone.min.js
+$this->backbone('some.js');                        // 外加 some.js
+$this->backbone(array( 'some.css', 'some.js', ));  // 外加 some.css 和 some.js
+$this->backbone('some.js', array('conditional' => '...', 'position' => 'prepend'));
+$this->backbone(array(
+    'some.css' => array('media' => '...', 'conditional' => '...'),
+    'some.js',
+));
+```
 
 ### basePath
+获取网站首页的绝对路径
+```
+$this->basePath();
+$this->basepath($file);  // 获取 $file（相对网站首页的相对地址）的绝对路径
+```
 
 ### block
 
