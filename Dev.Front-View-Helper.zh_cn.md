@@ -8,7 +8,7 @@ $this->adminNav($module)->top();             // 加载模块主内容里面的�
 ```
 
 ### assemble
-生成页面元素，在主题模版页中使用 （第二个参数用于指定生成的html标签缩进多少个空格）
+生成页面元素，在主题模版页中使用 （第二个参数用于指定生成的 html 标签缩进多少个空格）
 ```
 <!DOCTYPE HTML>
 <html>
@@ -51,8 +51,8 @@ $cssUri = $this->assetTheme('css/style.css', 'default'); // 第二个参数用�
 加载 backbone 相关文件
 ```
 $this->backbone();                                 // 缺省只加载 underscore-min.js 和 backbone.min.js
-$this->backbone('some.js');                        // 外加 some.js
-$this->backbone(array( 'some.css', 'some.js', ));  // 外加 some.css 和 some.js
+$this->backbone('some.js');                        // 加载 underscore-min.js , backbone.min.js, some.js
+$this->backbone(array( 'some.css', 'some.js', ));  // 加载 underscore-min.js , backbone.min.js, some.css , some.js
 $this->backbone('some.js', array('conditional' => '...', 'position' => 'prepend'));
 $this->backbone(array(
     'some.css' => array('media' => '...', 'conditional' => '...'),
@@ -68,7 +68,7 @@ $this->basepath($file);  // 获取 $file（相对网站首页的相对地址）�
 ```
 
 ### blocks
-获取 page zone 页面10个区域（ 0 和 99, 1 到 8，0 和 99 有特殊含义）的所有区块，一般在 `{theme name}/template/layout-front.phtml` 使用。
+获取 page zone 页面 10 个区域（ 0 和 99, 1 到 8，0 和 99 有特殊含义）的所有区块，一般在 `{theme name}/template/layout-front.phtml` 使用。
 ```
 <?php
     $blocks = $this->blocks();                  // 获取所有区块数据
