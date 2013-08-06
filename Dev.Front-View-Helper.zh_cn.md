@@ -30,6 +30,7 @@ $this->adminNav($module)->top();             // 加载模块主内容里面的�
 生成静态文件路径。
 ```
 $cssUri = $this->asset('theme/default', 'css/style.css');  // 生成 default 主题下 css/style.css 路径
+
 $jsUri = $this->asset('module/demo', 'js/demo.js');        // 生成 demo 模块下 js/demo.js 路径
 ```
 
@@ -37,13 +38,15 @@ $jsUri = $this->asset('module/demo', 'js/demo.js');        // 生成 demo 模块
 生成模块下的静态文件路径。
 ```
 $cssUri = $this->assetModule('css/style.css');          // 缺省为当前模块下
+
 $cssUri = $this->assetModule('css/style.css', 'demo');  // 第二个参数用于指定某个模块下
 ```
 
 ### assetTheme
-生成主题下的静态文件路径
+生成主题下的静态文件路径。
 ```
 $cssUri = $this->assetTheme('css/style.css');            // 缺省为当前主题下
+
 $cssUri = $this->assetTheme('css/style.css', 'default'); // 第二个参数用于指定某个主题下
 ```
 
@@ -51,10 +54,13 @@ $cssUri = $this->assetTheme('css/style.css', 'default'); // 第二个参数用�
 加载 backbone 相关文件（文件放在 `www/static/vendor/backbone/`）。
 ```
 $this->backbone();                                 // 缺省只加载 underscore-min.js 和 backbone.min.js 
+
 $this->backbone('some.js');                        // 加载 underscore-min.js , backbone.min.js, some.js
+
 $this->backbone(array( 'some.css', 'some.js', ));  // 加载 underscore-min.js , backbone.min.js, some.css , some.js
 
 $this->backbone('some.js', array('conditional' => '...', 'position' => 'prepend'));
+
 $this->backbone(array(
     'some.css' => array('media' => '...', 'conditional' => '...'),
     'some.js',
@@ -63,9 +69,10 @@ $this->backbone(array(
 一个页面调用多次这个方法，不管是否传参，都只加载一次 `underscore-min.js` 和 `backbone.min.js`。
 
 ### basePath
-获取绝对路径
+获取绝对路径。
 ```
 $this->basePath();       // 缺省为获取网站首页的绝对路径
+
 $this->basepath($file);  // 获取 $file（相对网站首页的相对地址）的绝对路径
 ```
 
@@ -90,6 +97,7 @@ $this->basepath($file);  // 获取 $file（相对网站首页的相对地址）�
 加载 bootstrap 相关文件（文件放在 `www/static/vendor/bootstrap/`）。
 ```
 $this->bootstrap();                                  // 缺省只加载 css/bootstrap.min.css
+
 $this->bootstrap('css/some.css');                    // 加载 css/bootstrap.min.css, css/some.css
 
 /* 加载 css/bootstrap.min.css, css/font-awesome.min.css 和只对 IE7 可见的 css/font-awesome-ie7.min.css */
@@ -104,6 +112,7 @@ $this->bootstrap(array(
 $this->bootstrap(array('js/bootstrap-transition.js', 'js/bootstrap-carousel.js'));
 
 $this->bootstrap('some.js', array('conditional' => '...', 'position' => 'prepend'));
+
 $this->bootstrap(array(
     'some.css' => array('media' => '...', 'conditional' => '...'),
     'some.js',
