@@ -132,6 +132,20 @@ $this->bootstrap(array(
 ```
 
 ### css
+加载指定路径的 css 文件。
+```
+$this->css('some.css');              // 加载 some.css
+
+// 可以通过传递一个 css 路径数组来一次性加载多个 css 文件
+$this->css(array(
+    $this->assetTheme('css/style.css'),
+    $this->assetTheme('css/front.css'),
+));
+
+/* 加载 some.css，并把这个文件放在通过这个方法加载的 css 文件的最前面，第二个参数缺省为 append，即按调用的顺序加载
+   只有当第一个参数是字符串，而不是数组的情况下，才能传第二个参数来确定加载的位置 */
+$this->css('some.css', 'prepend');
+```
 
 ### escape
 
