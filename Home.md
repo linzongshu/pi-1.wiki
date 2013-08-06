@@ -40,7 +40,7 @@ Notation
 
 ## Best Practices
 * [Coding Standards](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standards) [V]
-  [PHP](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-Pi) |
+  * [PHP](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-Pi) |
   [HTML](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-HTML) |
   [CSS](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS) |
   [JavaScript](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
