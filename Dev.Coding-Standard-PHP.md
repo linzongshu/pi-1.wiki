@@ -11,7 +11,7 @@ For files that contain only PHP code, the closing tag ```?>``` MUST NOT be used.
 Indentation MUST consist of **4 spaces**. Tabs MUST NOT be used for indentation.
 
 ## Maximum Line Length
-The target line length is **80 characters**. Developers SHOULD strive keep each line of their code under 80 characters. The maximum length of any line of PHP code is **120 characters**.
+The target line length is **80 characters**. Developers SHOULD strive keep each line of their code under 80 characters. The maximum length of any line of PHP code is **120 characters**. (see Paul M. Jones explanation on [cognitive limitation](http://paul-m-jones.com/archives/276))
 
 ## Line Termination
 Line termination follows the Unix text file convention. Lines MUST end with a single linefeed (LF) character. Linefeed characters are represented as ordinal 10, or hexadecimal 0x0A.
