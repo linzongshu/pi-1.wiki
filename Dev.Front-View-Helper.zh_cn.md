@@ -121,6 +121,15 @@ $this->bootstrap(array(
 一个页面调用多次这个方法，不管是否传参，都只加载一次 `css/bootstrap.min.css`。
 
 ### breadcrumbs
+加载面包屑导航，链接之间可以设置分割线，比如：`<span class="pi-divider">/</span>` ，缺省为 `>`。
+```
+<?php $breadcrumbs = $this->nav('front')->breadcrumbs()->setSeparator('<span class="pi-divider">/</span>')->render(); ?>
+<?php if ($breadcrumbs) { ?>
+<div class="breadcrumb">
+   <?php echo $breadcrumbs; ?>
+</div>
+<?php } ?>
+```
 
 ### css
 
