@@ -40,6 +40,10 @@ Notation
 
 ## Best Practices
 * [Coding Standards](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standards) [V]
+  [PHP](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-Pi) |
+  [HTML](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-HTML) |
+  [CSS](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS) |
+  [JavaScript](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
 * [Database Schema](https://github.com/pi-engine/pi/wiki/Dev.Database-Schema) [V]
 * [Code Review](https://github.com/pi-engine/pi/wiki/Dev.Code-Review) [C]
 * [Pi Security](https://github.com/pi-engine/pi/wiki/Dev.Security) [E]
