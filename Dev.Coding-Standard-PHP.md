@@ -2,6 +2,8 @@
 
 Based on [Zend Framework 2 Coding Standards](http://framework.zend.com/wiki/display/ZFDEV2/Coding+Standards).
 
+[Selected Pi Coding Standard Rules](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-Pi)
+
 #PHP File Formatting
 
 ## General
