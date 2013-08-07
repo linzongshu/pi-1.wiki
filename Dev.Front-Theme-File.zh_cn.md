@@ -211,7 +211,7 @@ return array(
          * 代码：`$blocks = $this->blocks();`，$blocks就是这个页面所有的区块数组。
          * 模板路径：`{theme name}/template/block.phtml`。通过循环$blocks，block.phmtl每次引入，区块模板里面的$block变量就能读出当前区块的数据，并渲染内容。 
      * 拖拽 （dress up）
-         * 后台：**Setting->Page->Pages->Dress up**
+         * 后台： **Setting->Page->Pages->Dress up**
          * 如果没有找到相应的页面的话，可以通过新增页面，输入ControllerAction指定需要拖拽控制的页面。
   1. 底部一般写死，静态html，当然如果想动态维护，也可以做成静态区块。
 
@@ -298,7 +298,7 @@ return array(
     </ul>
 </div>
 ```
- 引用: `$this->paginationControl($paginator, 'sliding', 'paginator.phtml', array('class' => 'pagination-centered'))`第四个参数可选，如果有值，就是给模板赋值一个类。 
+引用：`$this->paginationControl($paginator, 'sliding', 'paginator.phtml', array('class' => 'pagination-centered'))`。第四个参数可选，如果有值，就是给模板赋值一个类。 
 
 #### layout-simple.phtml
 如果一个页面不需要拖拽功能，或者说没有区块概念，后台程序`$this->view()->setLayout('layout-simple')`设置layout模板
@@ -319,4 +319,4 @@ return array(
 
 ####  asset/css/style.css
 
-每个主题必须有个样式文件，控制一个主题下的风格。详细介绍参照[css](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS)
+每个主题必须有个样式文件，控制一个主题下的风格。详细介绍参照[css](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS)。
