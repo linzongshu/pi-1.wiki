@@ -2,7 +2,6 @@
 
 Check [full version](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP) for details.
 
-
 ### Files
 * Indentation MUST consist of **4 spaces**, not tabs.
 * Maximum line length is **80 characters**, no exceeding of **120 characters**.
@@ -87,92 +86,26 @@ class Foo
 }
 ```
 
-### Closure definitions:
-* Space MUST NOT be inserted between the "function" keyword and the opening parenthesis for the arguments.
-* A space MUST be added between any "use" statement and the opening parenthesis for its arguments.
-* Closures MUST retain the initial brace on the same line in which they are defined.
-```
-/**
- * Opening brace:
- */
-$foo = function($x)
-{
-    // WRONG
+* Closure definitions:
+
+```php
+
+$closureWithArgsAndVars = function ($arg1, $arg2) use ($var1, $var2) {
+    // body
 };
- 
-$foo = function($x) {
-    // RIGHT
-};
- 
-/**
- * Use statement declaration
- */
-$foo = function($x) use($y) {
-    // WRONG
-};
- 
-$foo = function($x) use ($y) {
-    // RIGHT
-};
- 
-/**
- * Indentation
- */
-$foo = array_map(function($x) {
-// WRONG
-return strtolower($x);
-}, $array);
- 
-$foo = array_map(function($x) {
-    // RIGHT
-    return strtolower($x);
-}, $array);
-```
 
-### Function/method usage
-
-* Function arguments MUST be separated by a single trailing space after the comma delimiter.
-
-### `if`, `elseif` and `else`
-
-* All `if`, `elseif` or `else` statements MUST use braces.
-* `if` and `elseif` constructs MUST have a single space before the opening parenthesis and a single space after the closing parenthesis.
-
-* For `if` and `elseif`, the opening brace MUST be written on the same line as the conditional statement.
-```
-if ($a != 2) {
-    $a = 2;
-}
-```
-
-
-* For multi-line `if` and `elseif`,  break the line prior to a logic operator, and pad the line such that it aligns under the first character of the conditional clause. The closing paren in the conditional will then be placed on a line with the opening brace, with one space separating the two, at an indentation level equivalent to the opening control statement.
-```
-if (($a == $b)
-    && ($b == $c)
-    || (Foo::CONST == $d)
+$longArgs_longVars = function (
+    $longArgument,
+    $longerArgument,
+    $muchLongerArgument
+) use (
+    $longVar1,
+    $longerVar2,
+    $muchLongerVar3
 ) {
-    $a = $d;
-}
+   // body
+};
 ```
-
-### Switch
-* `switch` statement MUST have a single space before the opening parenthesis and after the closing parenthesis.
-
-* Content under each `case` statement MUST be indented using an additional four spaces.
-```
-switch ($numPeople) {
-    case 1:
-        break;
- 
-    case 2:
-        break;
- 
-    default:
-        break;
-}
-```
-* The construct `default` MAY be omitted from a `switch` statement, but the code MUST contain a comment indicating deliberate omission in such cases.
 
 ### Inline Documentation
 
@@ -180,7 +113,7 @@ switch ($numPeople) {
 
 * All class files MUST contain a "file-level" docblock at the top of each file and a "class-level" docblock immediately above each class.
 
-* "file-level" docblock contains phpDocumentor tags at a minimum:
+* All class files MUST contain a "file-level" docblock at the top:
 ```
 /**
  * Pi Engine (http://pialog.org/)
@@ -191,7 +124,7 @@ switch ($numPeople) {
  */
 ```
 
-* "class-level" docblock contains phpDocumentor tags at a minimum:
+* Every class MUST have a "class-level" docblock containing phpDocumentor tags at a minimum:
 ```
 /**
  * Short description for class
@@ -204,17 +137,20 @@ switch ($numPeople) {
  *   $someCodeForUseExample;
  * </code>
  *
- * @author    [Author Name] <[author_email_address]>
+ * @author Author Name <[author_email_address]>
  */
 ```
 
-
-* Every function/method MUST have a docblock that contains at a minimum:
-  * A description of the function
-  * All of the arguments
-  * All of the possible return values (even `void`)
-
-* Use `@throws` for all known exception classes:
-```
-@throws exceptionclass [description]
+* Every function/method MUST have a docblock:
+```php
+    /**
+     * Load a service
+     *
+     * @param string    $name
+     * @param array     $options
+     * @return Service\AbstractService
+     * @throws \Exception
+     */
+    public function load($name, $options = array())
+    {
 ```
