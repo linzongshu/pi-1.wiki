@@ -1,8 +1,7 @@
 Pi Engine PHP Coding Standards
 ==============================
 
-_By [Taiwen Jiang](http://github.com/taiwen)_
-_Last Update: August 7th, 2013_
+_By [Taiwen Jiang](http://github.com/taiwen), last update: August 7th, 2013_
 
 * References
   * [PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md)
@@ -25,7 +24,25 @@ _Last Update: August 7th, 2013_
   * [Lines](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#lines)
   * [Indenting](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#indenting)
   * [Keywords and True/False/Null](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#keywords-and-truefalsenull)
-
+* [Namespace and Class Names](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#namespace-and-class-names)
+  * [Extends and Implements](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#extends-and-implements)
+* [Class Constants, Properties, and Methods](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#class-constants-properties-and-methods)
+  * [Constants](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#constants)
+  * [Properties](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#properties)
+  * [Methods](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#methods)
+  * [Method Arguments](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#method-arguments)
+  * [abstract, final and static](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#abstract-final-and-static)
+  * [Method and Function Calls](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#method-and-function-calls)
+* [Control Structures](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#control-structures)
+  * [if, elseif, else](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#if-elseif-else)
+  * [switch, case](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#switch-case)
+  * [while, do while](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#while-do-while)
+  * [for](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#for)
+  * [foreach](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#foreach)
+  * [try, catch](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#try-catch)
+* [Closures](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#closures)
+* [Inline Documentation](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#inline-documentation)
+ 
 
 ## Overview
 -----------
