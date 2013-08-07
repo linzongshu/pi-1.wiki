@@ -18,6 +18,8 @@ The target line length is **80 characters**. Developers SHOULD strive keep each 
 ## Line Termination
 Line termination follows the Unix text file convention. Lines MUST end with a single linefeed (LF) character. Linefeed characters are represented as ordinal 10, or hexadecimal 0x0A.
 
+Do not use carriage returns (CR) or the carriage return - linefeed combination (CRLF).
+
 Lines MUST NOT have whitespace characters preceding the linefeed character.
 
 # Naming Conventions
