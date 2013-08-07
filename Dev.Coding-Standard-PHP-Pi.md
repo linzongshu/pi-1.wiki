@@ -10,7 +10,7 @@ Check [full version](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PH
 * The closing `?>` tag MUST be omitted from files containing only PHP.
 
 ### Strings
-* When a string is literal, the apostrophe '`' or single quote `'` SHOULD be used.
+* When a string is literal, the apostrophe '\`' or single quote `'` SHOULD be used.
 * Variable substitution SHOULD use the form `$greeting = "Hello ${name}, welcome back!";`.
 
 ### Alignments
