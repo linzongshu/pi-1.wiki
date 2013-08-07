@@ -25,6 +25,8 @@ _By [Taiwen Jiang](http://github.com/taiwen), last update: August 7th, 2013_
   * [Lines](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#lines)
   * [Indenting](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#indenting)
   * [Keywords and True/False/Null](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#keywords-and-truefalsenull)
+  * [Strings](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP#strings)
+  * [Arrays](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP#strings)
 * [Namespace and Class Names](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#namespace-and-class-names)
   * [Extends and Implements](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#extends-and-implements)
 * [Class Constants, Properties, and Methods](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#class-constants-properties-and-methods)
@@ -224,7 +226,7 @@ The PHP constants `true`, `false`, and `null` MUST be in lower case.
 
 ### Strings
 
-When a string is literal, the apostrophe ``` or single quote `'` SHOULD be used.
+When a string is literal, the apostrophe '`' or single quote `'` SHOULD be used.
 
 Variable substitution SHOULD use the form `$greeting = "Hello ${name}, welcome back!";`.
 
