@@ -63,7 +63,7 @@ class ClassName
 }
 ```
 
-* Function/method definition with multi-line argument list with first element on the same line (**discouraged**)
+* Function/method definition with multi-line argument list with first element on the same line _discouraged_
 ```
 class Foo
 {
