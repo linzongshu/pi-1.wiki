@@ -1,8 +1,8 @@
 # Pi Development Best Practices
 
 ## Coding Standards
-* [PHP Standard](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP) [V]
-  * [PSR compliant](https://github.com/php-fig/fig-standards) [>]   
+* [PHP Standard](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-Pi) [V]
+  * [PSR compliant](https://github.com/php-fig/fig-standards/tree/master/accepted) [>]   
   * [Zend Framework](http://framework.zend.com/wiki/display/ZFDEV2/Coding+Standards) [>]
 * [HTML Standard](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-HTML) [E]
 * [CSS Standard](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS) [E]
