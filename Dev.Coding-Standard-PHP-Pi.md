@@ -9,9 +9,12 @@ Check [full version](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PH
 
 * Maximum line length is **80 characters**, no exceeding of **120 characters**.
 
-* Line termination use Unix convention with single Linefeed (LF).
+* Line termination use Unix convention with single Linefeed (LF), not CR or CRLF.
 
 * Lines MUST NOT have whitespace characters preceding the LF character.
+
+* Files MUST have a single extra blank line at the bottom.
+
 
 ### Naming conventions
 
