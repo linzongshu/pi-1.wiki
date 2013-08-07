@@ -263,6 +263,7 @@ return array(
 
 ### Controller
 以下展示一个程序流程：
+
 1. 在src文件夹内创建`Controller/Admin`，`Controller/Front`
 1. 以Front为例，创建IndexController
 ```
