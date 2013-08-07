@@ -21,7 +21,7 @@ $sql = "SELECT {{id}}, {{name}} FROM {{people}} "
      . "ORDER BY {{name}} ASC ";
 ```
 
-* Multi-line indexed arrays with first element on a new line: it MUST be padded at one indentation level greater than the line containing the array declaration, and all successive lines MUST have the same indentation and use a trailing comma for the last item in the array; the closing paren MUST be on a line by itself at the same indentation level as the line containing the array declaration:
+* Numerically indexed arrays with multi-line elements with first element on a new line.
 ```
 $sampleArray = array(
     1, 2, 3, 'Zend', 'Studio',
@@ -29,24 +29,14 @@ $sampleArray = array(
     56.44, $d, 500,
 );
 ```
+
+* Associative arrays with multi-line elements and first element on a new line: the various "=>" assignment operators SHOULD be padded such that they align, only one element per line.
 ```
 $sampleArray = array(
     'firstKey'  => 'firstValue',
     'secondKey' => 'secondValue',
 );
 ```
-
-* Multi-line indexed arrays with first element on the same line (_discouraged_): each successive line MUST be padded with spaces such that the beginning of each line is aligned with the initial element of the array:
-```
-$sampleArray = array(1, 2, 3, 'Zend', 'Studio',
-                     $a, $b, $c,
-                     56.44, $d, 500);
-```
-```
-$sampleArray = array('firstKey'  => 'firstValue',
-                     'secondKey' => 'secondValue');
-```
-
 
 * Namespaces and classes with multi-line `implements` keywords, pad those lines by one indentation level.
 ```php
