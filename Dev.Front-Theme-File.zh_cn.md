@@ -94,10 +94,13 @@ return array(
     </tr>
 </table>
 ```
-* 作用：后台操作<code>setting --> pages --> dress up </code>，前台根据它写layout-front模板代码。选择一个front页面进行dress up，程序通过Controller Action找到对应的页面就行页面拖拽。注意：只有前台页面能进行dress up。 
+* 后台操作： **Setting->Page->Pages->Dress up** 
+* 作用：前台根据它写layout-front模板代码。选择一个前台页面进行dress up，程序通过Controller Action找到对应的页面就行页面拖拽。
+注意：只有前台页面能进行dress up
 * 原理：利用table布局，实现一个主题下的layout，后台操作读取这个layout，进行拖拽操作。 
 * 标识：{num}和{content}分别代表区块区域和模块区域，一个区块区域可放1个或者多个区块或者没有区块。
-* 实践：可以调整区域位置和模块区域的位置，修改这个文件后，后台读取这个文件重新生成布局。注意：一个主题下面的layout-front和page-zone.phtml需要对应上。
+* 实践：可以调整区域位置和模块区域的位置，修改这个文件后，后台读取这个文件重新生成布局。<br>
+注意：一个主题下面的layout-front和page-zone.phtml需要对应上。<br>
 根据以上page-zone模板代码，实际产生的后台效果
 ![page-zone](https://f.cloud.github.com/assets/3860758/661312/07df72ca-d72f-11e2-9ea7-bc1587d29018.jpg)
 
@@ -194,21 +197,23 @@ return array(
   1. 顶部一般在一个主题下是写死的，静态html。
   1. 导航
      * 菜单
-         * 代码：<code>$navigation = $this->nav('front') </code>，<code>echo $navigation->menu()</code>
-         * 后台操作：<code>operation->system->navigation</code>，导航可维护。
+         * 代码：`$navigation = $this->nav('front')`，`echo $navigation->menu()`
+         * 后台操作： **Operation->System->Navigations** ，导航可维护。
      * 面包屑：`$navigation->breadcrumbs()`，后台控制，前台判断是否输出，有则输出，没有就不输出。
   1. 页面内容
      * 模块
-         * 后台ControllerAction控制程序<code>$this->view()->setTemplate({name})</code>设定模块前台模板，模块模板文件路径：<code>{module name}/template/front/{controller}-{action}.phtml</code>，如果模块的模板名字是{controller}-{action}.phtml规范的话，则可以不用调用setTemplate这个方法，程序自动去调用指定的模块。 
-         * 模块程序通过<code>$this->view()->assign(array('title' => $title))</code>给模板设置值，前台模板就可以调用$title这个变量，调试这个变量使用<code>d($title);</code>。 
-         * 最后模块的这个模板就生成了模块内容。
+         * 后台ControllerAction控制程序中通过以下语句设定模块前台模板`$this->view()->setTemplate({name})`<br>
+模块模板文件路径：`{module name}/template/front/{controller}-{action}.phtml`。如果模块的模板名字是{controller}-{action}.phtml规范的话，则可以不用调用setTemplate这个方法，程序自动去调用指定的模块。 
+         * 模块程序通过以下语句给模板设置值`$this->view()->assign(array('title' => $title))`<br>
+前台模板就可以调用$title这个变量，调试这个变量使用`d($title);`。 
+         * 最后模块所使用的模板生成了模块内容。
      * 区块
-         * 代码：<code>$blocks = $this->blocks();</code>$blocks就是这个页面所有的区块数组。
-         * 模板路径：<code>{theme name}/template/block.phtml</code>，通过循环$blocks，block.phmtl每次引入，区块模板里面的$block变量就能读出当前区块的数据，并渲染内容。 
+         * 代码：`$blocks = $this->blocks();`，$blocks就是这个页面所有的区块数组。
+         * 模板路径：`{theme name}/template/block.phtml`。通过循环$blocks，block.phmtl每次引入，区块模板里面的$block变量就能读出当前区块的数据，并渲染内容。 
      * 拖拽 （dress up）
-         * 后台：<code>Setting->page->{module}->dress up</code>
+         * 后台：**Setting->Page->Pages->Dress up**
          * 如果没有找到相应的页面的话，可以通过新增页面，输入ControllerAction指定需要拖拽控制的页面。
-  1. 底部一般写死，静态html，当然如果想动态维护，可以做成静态区块。
+  1. 底部一般写死，静态html，当然如果想动态维护，也可以做成静态区块。
 
 #### block.phtml
 ```
@@ -242,7 +247,7 @@ return array(
  -----------------------------------------------
 </pre>
 * 代码：区块模板代码，在不同的主题下可以进行定制，可以根据项目需求，实现不同的区块。 
-* 多个：一个主题可同时存在多个block模板，如<code>block-noheader.phtml</code>，<code>block-tab.phtml</code>，然后针对不同的区域引用不同的区块模板，以实现样式多样性。
+* 多个：一个主题可同时存在多个block模板，如block-noheader.phtml，block-tab.phtml，然后针对不同的区域引用不同的区块模板，以实现样式多样性。
 ```
 <?php if(isset($blocks['2'])) { ?>
 <div class="pi-zone-2">
@@ -293,10 +298,10 @@ return array(
     </ul>
 </div>
 ```
- 引用: <code>$this->paginationControl($paginator, 'sliding', 'paginator.phtml', array('class' => 'pagination-centered'))</code>第四个参数，可以不传，传了的话，就是给模板赋值一个类。 
+ 引用: `$this->paginationControl($paginator, 'sliding', 'paginator.phtml', array('class' => 'pagination-centered'))`第四个参数可选，如果有值，就是给模板赋值一个类。 
 
 #### layout-simple.phtml
-如果一个页面不需要拖拽功能，或者说没有区块概念，后台程序<code>$this->view()->setLayout('layout-simple')</code>设置layout模板
+如果一个页面不需要拖拽功能，或者说没有区块概念，后台程序`$this->view()->setLayout('layout-simple')`设置layout模板
 
 #### error-404.phtml
 #### error-denied.phtml
