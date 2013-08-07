@@ -86,10 +86,19 @@ class Foo
 }
 ```
 
+* Function/method call with multi-line arguments with first argument on new line: each subsequent lin is indented once, only one argument per line.
+
+```php
+$foo->bar(
+    $longArgument,
+    $longerArgument,
+    $muchLongerArgument
+);
+```
+
 * Closure definitions:
 
 ```php
-
 $closureWithArgsAndVars = function ($arg1, $arg2) use ($var1, $var2) {
     // body
 };
