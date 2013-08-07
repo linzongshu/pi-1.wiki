@@ -222,6 +222,57 @@ PHP [keywords][] MUST be in lower case.
 The PHP constants `true`, `false`, and `null` MUST be in lower case.
 
 
+### Strings
+
+When a string is literal, the apostrophe ``` or single quote `'` SHOULD be used.
+
+Variable substitution SHOULD use the form `$greeting = "Hello ${name}, welcome back!";`.
+
+When concatenating strings with the "." operator, each successive line SHOULD be padded with white space such that the "." operator is aligned under the "=" operator.
+```
+$sql = "SELECT {{id}}, {{name}} FROM {{people}} "
+     . "WHERE {{name}} = 'Susan' "
+     . "ORDER BY {{name}} ASC ";
+```
+
+### Arrays
+
+A trailing space MUST be added after each comma delimiter to improve readability.
+```
+$sampleArray = array(1, 2, 3, 'Pi', 'Engine');
+```
+
+Numerically indexed arrays with multi-line elements with first element on a new line.
+```
+$sampleArray = array(
+    1, 2, 3, 'Zend', 'Studio',
+    $a, $b, $c,
+    56.44, $d, 500,
+);
+```
+
+Numerically indexed arrays with multi-line elements with first element on the same line _discouraged_: each successive line MUST be padded with spaces such that the beginning of each line is aligned with the initial element.
+```
+$sampleArray = array(1, 2, 3, 'Zend', 'Studio',
+                     $a, $b, $c,
+                     56.44, $d, 500);
+```
+
+Associative arrays with multi-line elements and first element on a new line: the various "=>" assignment operators SHOULD be padded such that they align, only one element per line.
+```
+$sampleArray = array(
+    'firstKey'  => 'firstValue',
+    'secondKey' => 'secondValue',
+);
+```
+
+Associative arrays with multi-line elements and first element on same line _discouraged_: each successive line MUST be padded with white space such that both the keys and the values are aligned.
+```
+$sampleArray = array('firstKey'  => 'firstValue',
+                     'secondKey' => 'secondValue');
+```
+
+
 ## Namespace and Class Names
 ----------------------------
 
