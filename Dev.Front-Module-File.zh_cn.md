@@ -192,7 +192,8 @@ return array(
 后台导航是自动在后台渲染，它的作用是供模块后台管理程序的使用。一旦管理某个模块的时候，程序会自动创建模块导航，但是后台界面上，只会显示一级导航。
 
 ### 模块区块
-1. 在module.php增加属性`'block' => 'block.php'`。 在`{module name}/config`目录下创建block.php。 
+1. 在module.php增加属性`'block' => 'block.php'`。 
+2. 在`{module name}/config`目录下创建block.php。
 ```
 <? php
   return array(
@@ -223,9 +224,10 @@ return array(
     )
   ); 
 ```
-<strong>区块名字</strong>，在模块安装或者更新过后，在表<code>core_block</code>中的真正的名字是<code>{module name}-{block name}</code>，也就是说区块真正的名字是模块名+配置里面的名字。
-区块可配置， 一旦区块多了<code>config</code>属性，便可以在后台<code>setting->block->{module name}->edit</code>进行配置编辑。
-2. src目录下创建Block.php （区块程序）
+**区块名字** ，在模块安装或者更新过后，在表core_block中的真正的名字是`{module name}-{block name}`，也就是说区块真正的名字是模块名+配置里面的名字。<br>
+区块可配置，添加了config属性的区块，便可以在后台 **Setting->{module name}->Blocks->Edit** 进行配置编辑。
+
+3. 在`{module name}/src`目录下创建Block.php（区块程序）
 ```
 <? php
     namespace Module\{module Name};
@@ -245,23 +247,24 @@ return array(
       }
     }
 ```
-3. template/block目录下创建block-a.phtml。 
+4. 在`{module name}/template/block`目录下创建block-a.phtml。 
 ```
 //根据这个值，进行html代码的书写。
 <?php d($block); ?>
 <h3><?php echo $block['content']; ?></h3>
 ```
-4. 区块创建好了，如何应用到页面上呢？
-   * 通过php方法在页面中输出： <code>echo $this->widget('{block name}')</code>。
+
+5. 将创建好的区块应用到页面上
+   * 通过php方法在页面中输出：`echo $this->widget('{block name}')`
    * 通过dress up拖拽到指定页面中去。
 
 ### config.php
 模块后台参数配置，module.php增加配置<code>'config' => 'config.php'</code>
+
 ### Controller
 以下展示一个程序流程：
-
-1. 在src下创建<code>Controller/Admin</code>，<code>Controller/Front</code>
-1. 以Front为例，创建<code>IndexController</code>
+1. 在src文件夹内创建`Controller/Admin`，`Controller/Front`
+1. 以Front为例，创建IndexController
 ```
 <? php
 namespace Module\{module name}\Controller\Front;   
@@ -280,12 +283,12 @@ class IndexController extends ActionController
     }
 }
 ```
-一旦这个方法写好后，客户端请求<code>{site}/{module name}/{controller}/{action}</code>这个url，就能请求到这个方法。
-1. controller写好后，就是view渲染了，创建<code>template/front/{controller}-{action}.phtml</code>模板。
+写好这个方法后，客户端请求`{site}/{module name}/{controller}/{action}`这个url，就能请求到这个方法。
+1. controller写好后，就是view渲染了，创建`template/front/{controller}-{action}.phtml`模板。
 ```
 <!-- 加载当前模块的css -->
 <?php $this->css($this->assetModule('front.css')); ?>
 <!-- 模板html -->
 <h2><?php echo $title; ?></h2>
 ```
-最后访问{site}/{module name}/{controller}/{action}就能看到这个页面
+最后访问`{site}/{module name}/{controller}/{action}`就能看到这个页面
