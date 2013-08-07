@@ -1,6 +1,9 @@
 Pi Engine PHP Coding Standards
 ==============================
 
+_By [Taiwen Jiang](http://github.com/taiwen)_
+_Last Update: August 7th, 2013_
+
 * References
   * [PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md)
   * [PSR-1](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md)
@@ -9,7 +12,20 @@ Pi Engine PHP Coding Standards
   * [PHPDoc](http://www.phpdoc.org/docs/latest/for-users/phpdoc-reference.html)
 
 ## Table Of Contents
-* [Overview](#Overview)
+* [Overview](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#overview)
+  * [PSR-1](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#psr-1)
+  * [PSR-2](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#psr-2)
+  * [Example](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#example)
+* [Files](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#files)
+  * [Basic](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#basic)
+  * [PHP Tags](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#php-tags)
+  * [Character Encoding](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#character-encoding)
+  * [Side Effects](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#side-effects)
+* [Coding Style](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#coding-style)
+  * [Lines](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#lines)
+  * [Indenting](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#indenting)
+  * [Keywords and True/False/Null](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP-PSR#keywords-and-truefalsenull)
+
 
 ## Overview
 -----------
