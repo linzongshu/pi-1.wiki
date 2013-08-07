@@ -31,7 +31,8 @@ asset/css/style.css               （主题风格样式文件）
 
 下面具体介绍主题包中的部分文件。
 #### config.php
-<pre>
+```
+<? php
 return array(
     // 版本号
     'version'       => '0.0.0',
@@ -62,37 +63,37 @@ return array(
     //描述浏览器兼容性
     'browser'       => 'Internet Explorer: 6+; Chrome: 17+; Firefox: 10+; Safari: 5.1+; Opera: 9.8+;'
 );
-</pre>
+```
 
 #### page-zone.phtml
-<pre>
-&lt;table&gt;
-    &lt;tr&gt;
-        &lt;td&gt;{1}&lt;/td&gt;
-        &lt;td&gt;
-        &lt;table&gt;
-            &lt;tr&gt;
-                &lt;td colspan="2"&gt;{2}&lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr&gt;
-                &lt;td&gt;{3}&lt;/td&gt;
-                &lt;td&gt;{4}&lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr&gt;
-                &lt;td colspan="2"&gt;{content}&lt;/td&gt;
-            &lt;/tr&gt;
-            &lt;tr&gt;
-                &lt;td&gt;{5}&lt;/td&gt;
-                &lt;td&gt;{6}&lt;/td&gt;
-            &lt;/tr&gt;
-        &lt;/table&gt;&lt;/td&gt;
-        &lt;td&gt;{7}&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-        &lt;td colspan="3"&gt;{8}&lt;/td&gt;
-    &lt;/tr&gt;
-&lt;/table&gt;
-</pre>
+```
+<table>
+    <tr>
+        <td>{1}</td>
+        <td>
+        <table>
+            <tr>
+                <td colspan="2">{2}</td>
+            </tr>
+            <tr>
+                <td>{3}</td>
+                <td>{4}</td>
+            </tr>
+            <tr>
+                <td colspan="2">{content}</td>
+            </tr>
+            <tr>
+                <td>{5}</td>
+                <td>{6}</td>
+            </tr>
+        </table></td>
+        <td>{7}</td>
+    </tr>
+    <tr>
+        <td colspan="3">{8}</td>
+    </tr>
+</table>
+```
 * 作用：后台操作<code>setting --> pages --> dress up </code>，前台根据它写layout-front模板代码。选择一个front页面进行dress up，程序通过Controller Action找到对应的页面就行页面拖拽。注意：只有前台页面能进行dress up。 
 * 原理：利用table布局，实现一个主题下的layout，后台操作读取这个layout，进行拖拽操作。 
 * 标识：{num}和{content}分别代表区块区域和模块区域，一个区块区域可放1个或者多个区块或者没有区块。
@@ -101,85 +102,85 @@ return array(
 ![page-zone](https://f.cloud.github.com/assets/3860758/661312/07df72ca-d72f-11e2-9ea7-bc1587d29018.jpg)
 
 #### layout-front.phtml
-<pre class="prettyprint linenums">
-&lt;?php
-  &lt;!-- load translate file --&gt; 
+```
+<?php
+  <!-- load translate file --> 
   $this->i18nTheme('main');
 
-  &lt;!-- load theme css --&gt;
+  <!-- load theme css -->
   $this->css($this->assetTheme('css/style.css'), 'prepend'); 
-?&gt;
-&lt;!DOCTYPE HTML&gt;
-&lt;html lang="&lt;?php echo $locale; ?&gt;"&gt;
-&lt;head&gt;
-    &lt;!-- Charset --&gt;
-    &lt;meta charset="&lt;?php echo $charset; ?&gt;"&gt;
-&lt;/head&gt;
-&lt;body id="pi-&lt;?php echo Pi::service('module')->current(); ?&gt;" class="&lt;?php echo $locale; ?&gt;"&gt;
-  &lt;!-- header --&gt;
-  &lt;div class="header"&gt;
-  &lt;/div&gt;
+?>
+<!DOCTYPE HTML>
+<html lang="<?php echo $locale; ?>">
+<head>
+    <!-- Charset -->
+    <meta charset="<?php echo $charset; ?>">
+</head>
+<body id="pi-<?php echo Pi::service('module')->current(); ?>" class="<?php echo $locale; ?>">
+  <!-- header -->
+  <div class="header">
+  </div>
 
-  &lt;!-- naviagtion --&gt;
-  &lt;div class="container nav"&gt;
-    &lt;?php 
-      $navigation = $this-&gt;nav('front');
-      echo $navigation-&gt;menu(); 
-    ?&gt;
-  &lt;/div&gt;
-  &lt;?php
+  <!-- naviagtion -->
+  <div class="container nav">
+    <?php 
+      $navigation = $this->nav('front');
+      echo $navigation->menu(); 
+    ?>
+  </div>
+  <?php
     /* breadcrumbs */
-    $breadcrumbs = $navigation->breadcrumbs()->setSeparator('<span class="divider">&gt;</span>')->render();
+    $breadcrumbs = $navigation->breadcrumbs()->setSeparator('>')->render();
     if ($breadcrumbs) {
-      echo "&lt;div class='breadcrumb'&gt;$breadcrumbs&lt;/div&gt;";
+      echo "<div class='breadcrumb'>$breadcrumbs</div>";
     } 
-  ?&gt;
-  &lt;!-- page content --&gt;
-  &lt;?php
-      $blocks = $this-&gt;blocks();
-  ?&gt;
-  &lt;div class="container"&gt;
-    &lt;div class="row"&gt;
-      &lt;?php if (isset($blocks['1'])) {?&gt;
-      &lt;div class="pi-zone-1"&gt;
-          &lt;?php foreach ($blocks['1'] as $key =&gt; $block) {
+  ?>
+  <!-- page content -->
+  <?php
+      $blocks = $this->blocks();
+  ?>
+  <div class="container">
+    <div class="row">
+      <?php if (isset($blocks['1'])) {?>
+      <div class="pi-zone-1">
+          <?php foreach ($blocks['1'] as $key => $block) {
               include 'block.phtml';
-          } ?&gt;
-      &lt;/div&gt;
-      &lt;?php } ?&gt;
-      &lt;div&gt;
-          &lt;?php if(isset($blocks['2'])) { ?&gt;
-          &lt;div class="pi-zone-2"&gt;
-              &lt;?php foreach ($blocks['2'] as $key =&gt; $block) {
+          } ?>
+      </div>
+      <?php } ?>
+      <div>
+          <?php if(isset($blocks['2'])) { ?>
+          <div class="pi-zone-2">
+              <?php foreach ($blocks['2'] as $key => $block) {
                   include 'block.phtml';
-              } ?&gt;
-          &lt;/div&gt;
-          &lt;?php } ?&gt;
-          &lt;?php if(isset($blocks['3'])) { ?&gt;
-          &lt;div class="pi-zone-3"&gt;
-              &lt;?php foreach ($blocks['3'] as $key =&gt; $block) {
+              } ?>
+          </div>
+          <?php } ?>
+          <?php if(isset($blocks['3'])) { ?>
+          <div class="pi-zone-3">
+              <?php foreach ($blocks['3'] as $key => $block) {
                   include 'block.phtml';
-              } ?&gt;
-          &lt;/div&gt;
-          &lt;?php } ?&gt;
-          &lt;?php if (isset($blocks['4'])) { ?&gt;
-          &lt;div class="pi-zone-4"&gt;
-          &lt;?php foreach ($blocks['4'] as $key =&gt; $block) {
+              } ?>
+          </div>
+          <?php } ?>
+          <?php if (isset($blocks['4'])) { ?>
+          <div class="pi-zone-4">
+          <?php foreach ($blocks['4'] as $key => $block) {
               include 'block.phtml';
-          } ?&gt;
-          &lt;/div&gt;
-          &lt;?php } ?&gt;
-      &lt;/div&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
+          } ?>
+          </div>
+          <?php } ?>
+      </div>
+    </div>
+  </div>
   ...
 
-  &lt;!-- footer --&gt;
-  &lt;div class="container footer"&gt;
-  &lt;/div&gt;
-&lt;/body&gt;
-&lt;/html&gt;
-</pre>
+  <!-- footer -->
+  <div class="container footer">
+  </div>
+</body>
+</html>
+```
 * 组成
   1. 顶部
   1. 导航
@@ -210,21 +211,21 @@ return array(
   1. 底部一般写死，静态html，当然如果想动态维护，可以做成静态区块。
 
 #### block.phtml
-<pre>
-&lt;div id="block-&lt;?php echo $block['name']; ?&gt;" class="block"&gt;
-  &lt;div class="block-header"&gt;
-    &lt;?php if ($block['subline']) { ?&gt;
-    &lt;div class="block-header-subline"&gt;&lt;/div&gt;
-    &lt;?php } ?&gt;
-    &lt;h4 class="block-header-title"&gt;&lt;?php echo $block['title']; ?&gt;&lt;/h4&gt;
-  &lt;div&gt;
-  &lt;div class="block-body"&gt;
-    &lt;?php echo $block['content']; ?&gt;
-  &lt;/div&gt;
-&lt;/div&gt;
-</pre>
+```
+<div id="block-<?php echo $block['name']; ?>" class="block">
+  <div class="block-header">
+    <?php if ($block['subline']) { ?>
+    <div class="block-header-subline"></div>
+    <?php } ?>
+    <h4 class="block-header-title"><?php echo $block['title']; ?></h4>
+  <div>
+  <div class="block-body">
+    <?php echo $block['content']; ?>
+  </div>
+</div>
+```
 * 组成
-   <pre>
+<pre>
  &lt;!-- Block structure --&gt; 
  ----------------------------------------------
  |  title                    subline1,subline2 |            --&gt; block header
@@ -239,59 +240,59 @@ return array(
  |                                             |
  |                                             |
  -----------------------------------------------
-  </pre>
+</pre>
 * 代码：区块模板代码，在不同的主题下可以进行定制，可以根据项目需求，实现不同的区块。 
 * 多个：一个主题可同时存在多个block模板，如<code>block-noheader.phtml</code>，<code>block-tab.phtml</code>，然后针对不同的区域引用不同的区块模板，以实现样式多样性。
-<pre>
-&lt;?php if(isset($blocks['2'])) { ?&gt;
-&lt;div class="pi-zone-2"&gt;
-    &lt;?php foreach ($blocks['2'] as $key =&gt; $block) {
-        include 'block.phtml';
-    } ?&gt;
-&lt;/div&gt;
-&lt;?php } ?&gt;
-&lt;?php if(isset($blocks['3'])) { ?&gt;
-&lt;div class="pi-zone-3"&gt;
-    &lt;?php foreach ($blocks['3'] as $key =&gt; $block) {
-        include 'block-noheader.phtml';
-    } ?&gt;
-&lt;/div&gt;
-&lt;?php } ?&gt;                  
-</pre>
+```
+<?php if(isset($blocks['2'])) { ?>
+<div class="pi-zone-2">
+<?php foreach ($blocks['2'] as $key => $block) {
+    include 'block.phtml';
+} ?>
+</div>
+<?php } ?>
+<?php if(isset($blocks['3'])) { ?>
+<div class="pi-zone-3">
+<?php foreach ($blocks['3'] as $key => $block) {
+    include 'block-noheader.phtml';
+} ?>
+</div>
+<?php } ?>                 
+```
 
 #### paginator.phtml
-<pre>
-&lt;?php if ($this-&gt;pageCount &lt;= 1) { return; } ?&gt;
-&lt;div class="pagination&lt;?php if (!empty($class)) { echo ' ' . $class; } ?&gt;"&gt;
-    &lt;ul&gt;
-      &lt;!-- First page link --&gt;
-      &lt;?php if ($this-&gt;previous) { ?&gt;
-      &lt;li&gt;&lt;a href="&lt;?php echo $this-&gt;first-&gt;url; ?&gt;"&gt;&lt;?php _e('First'); ?&gt;&lt;/a&gt;
-      &lt;?php } ?&gt;
+```
+<?php if ($this->pageCount <= 1) { return; } ?>
+<div class="pagination<?php if (!empty($class)) { echo ' ' . $class; } ?>">
+    <ul>
+      <!-- First page link -->
+      <?php if ($this->previous) { ?>
+      <li><a href="<?php echo $this->first->url; ?>"><?php _e('First'); ?></a>
+      <?php } ?>
 
-      &lt;!-- Previous page link --&gt;
-      &lt;?php if ($this-&gt;previous) { ?&gt;
-      &lt;li&gt;&lt;a href="&lt;?php echo $this-&gt;previous-&gt;url; ?&gt;"&gt;&lt;?php _e('&lt; Previous'); ?&gt;&lt;/a&gt;
-      &lt;?php } ?&gt;
+      <!-- Previous page link -->
+      <?php if ($this->previous) { ?>
+      <li><a href="<?php echo $this->previous->url; ?>"><?php _e('< Previous'); ?></a>
+      <?php } ?>
 
-      &lt;!-- Numbered page links --&gt;
-      &lt;?php foreach ($this-&gt;pagesInRange as $page): ?&gt;
-      &lt;li class="&lt;?php echo ($page-&gt;number == $this-&gt;current) ? 'active' : ''; ?&gt;"&gt;
-        &lt;a href="&lt;?php echo $page-&gt;url; ?&gt;"&gt;&lt;?php echo $page-&gt;number; ?&gt;&lt;/a&gt;
-      &lt;?php endforeach; ?&gt;
+      <!-- Numbered page links -->
+      <?php foreach ($this->pagesInRange as $page): ?>
+      <li class="<?php echo ($page->number == $this->current) ? 'active' : ''; ?>">
+        <a href="<?php echo $page->url; ?>"><?php echo $page->number; ?></a>
+      <?php endforeach; ?>
 
-      &lt;!-- Next page link --&gt;
-      &lt;?php if ($this-&gt;next) { ?&gt;
-      &lt;li&gt;&lt;a href="&lt;?php echo $this-&gt;next-&gt;url; ?&gt;"&gt;&lt;?php _e('Next &gt;'); ?&gt;&lt;/a&gt;
-      &lt;?php } ?&gt;
+      <!-- Next page link -->
+      <?php if ($this->next) { ?>
+      <li><a href="<?php echo $this->next->url; ?>"><?php _e('Next >'); ?></a>
+      <?php } ?>
 
-      &lt;!-- Last page link --&gt;
-      &lt;?php if ($this-&gt;next) { ?&gt;
-       &lt;li&gt;&lt;a href="&lt;?php echo $this-&gt;last-&gt;url; ?&gt;"&gt;&lt;?php _e('Last1'); ?&gt;&lt;/a&gt;
-      &lt;?php } ?&gt;
-    &lt;/ul&gt;
-&lt;/div&gt;
-</pre>
+      <!-- Last page link -->
+      <?php if ($this->next) { ?>
+       <li><a href="<?php echo $this->last->url; ?>"><?php _e('Last1'); ?></a>
+      <?php } ?>
+    </ul>
+</div>
+```
  引用: <code>$this->paginationControl($paginator, 'sliding', 'paginator.phtml', array('class' => 'pagination-centered'))</code>第四个参数，可以不传，传了的话，就是给模板赋值一个类。 
 
 #### layout-simple.phtml
@@ -301,11 +302,11 @@ return array(
 #### error-denied.phtml
 #### error-exception.phtml
 提示：可以使用以下代码控制在不同模式下生成不同的模板内容。例如，网站实际使用过程中不需要输出详细的错误信息，但调试时会需要这些信息，使用如下代码则可以在两种模式之间切换。
-<pre>
-&lt;div&gt; production &lt;/div&gt;
-&lt;?php if ('production' == Pi::environment()) return; ?&gt;
-&lt;div&gt; development... &lt;/div&gt;
-</pre>
+```
+<div> production </div>
+<?php if ('production' == Pi::environment()) return; ?>
+<div> development... </div>
+```
 
 ####  layout-admin.phtml
 
