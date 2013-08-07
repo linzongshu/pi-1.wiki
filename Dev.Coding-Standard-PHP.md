@@ -228,7 +228,7 @@ The PHP constants `true`, `false`, and `null` MUST be in lower case.
 
 ### Strings
 
-When a string is literal, the apostrophe '`' or single quote `'` SHOULD be used.
+When a string is literal, the apostrophe '\`' or single quote `'` SHOULD be used.
 
 Variable substitution SHOULD use the form `$greeting = "Hello ${name}, welcome back!";`.
 
