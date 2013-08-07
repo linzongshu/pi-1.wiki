@@ -102,7 +102,6 @@
 ### module.php
 开发模块的时候，可以先安装模块，在开发过程中，如果新增或修改了内容，涉及到配置文件的修改，比如增加一个区块，修改导航等，都要在后台 **Operation->System->Modules->Installed** 已安装列表点击对应模块的update操作，更改才能生效。如果是产品模式下，必须要修改了版本号才能update生效。
 ```
-//{module name}/config/module.php
 <? php
 return array(
     // Module meta
@@ -144,7 +143,9 @@ return array(
 ```
 
 ### sql
-创建一个模块需要的表，并在module.php配置`sqlfile`，这样当安装模块的时候，程序会在安装成功过后执行sql文件里面的语句。<code>schema</code>则是在模块卸载的时候，需要删除的表(如果模块里已经有数据，注意备份已有的数据)。具体详情参照<a href="https://github.com/pi-engine/pi/wiki/Dev.Module-Structure#module-database" target="_blank">module-database</a>，这里不具体描述。
+创建一个模块需要的表，并在module.php中配置sqlfile属性，如`'sqlfile' => 'sql/mysql.sql'`。这样当安装模块的时候，程序会在安装成功后执行sql文件里面的语句。<br>
+schema属性则是配置在模块卸载的时候，需要删除的表（如果模块里已经有数据，注意备份已有的数据）。具体详情参照[Module database](https://github.com/pi-engine/pi/wiki/Dev.Module-Structure#module-database)，这里不具体描述。
+
 ### navigation.php
 ```
 <? php
@@ -181,7 +182,8 @@ return array(
   )
 );
 ```
-导航分为前后台导航，每个导航可选的属性有<code>label</code>，<code>route</code>，<code>controller</code>，<code>action</code>，<code>visible</code>，<code>pages</code>。模块一旦安装，会在<code>core_navigation_node</code>生成对应的记录。
+导航分为前后台导航，每个导航可选的属性有label，route，controller，action，visible，pages。模块一旦安装，会在数据库的core_navigation_node表中生成对应的记录。
+
 #### front
 前台导航手动渲染： <code>$this->navigation('{module name}-front',array(...))->render()</code>，其他方法参照<a href="https://github.com/pi-engine/pi/wiki/Dev.Theme-Helpers#navigation" target="_blank">navigation</a>。注意：模块前台导航会多一个<span class="label">uri</span>属性，可以直接写成绝对路径。
 #### admin
