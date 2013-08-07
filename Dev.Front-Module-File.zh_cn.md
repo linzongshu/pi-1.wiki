@@ -28,7 +28,8 @@
 </pre>
 
 ### css
-模块的css一般都需要包含2个css文件，front.css和admin.css，为了避免模块样式跟主题样式冲突，模块的css文件名字都必须以模块名开头，如article模块的css文件命名为article-{name}.css。
+模块的css一般都需要包含2个css文件，front.css和admin.css，放在`{module name}/asset/css`目录下，为了避免模块样式跟主题样式冲突，模块的css文件名字都必须以模块名开头，如article模块的css文件命名为article-{name}.css。
+
 #### front.css
 ```
 /* Common */
@@ -96,10 +97,12 @@
 ```
 
 ### js
-一般情况下，都使用Backbone来书写js。包括<code>Model</code>，<code>View</code>两层即可。
+一般情况下，都使用Backbone来书写js。包括`Model`，`View`两层即可。
+
 ### module.php
-开发模块的时候，先安装模块，然后后续会进行配置的修改，比如增加一个区块，修改导航，更改了配置文件过后，都要在module已安装列表点对应module update操作才能生效，如果是产品模式下，必须要修改了版本号才能update生效。
+开发模块的时候，可以先安装模块，在开发过程中，如果新增或修改了内容，涉及到配置文件的修改，比如增加一个区块，修改导航等，都要在后台 **Operation->System->Modules->Installed** 已安装列表点击对应模块的update操作，更改才能生效。如果是产品模式下，必须要修改了版本号才能update生效。
 ```
+//{module name}/config/module.php
 <? php
 return array(
     // Module meta
@@ -141,7 +144,7 @@ return array(
 ```
 
 ### sql
-创建一个模块需要的表，<code>module.php</code>配置<code>sqlfile</code>，这样当安装模块的时候，程序会在安装成功过后执行sql文件里面的语句。<code>schema</code>则是在模块卸载的时候，需要删除的表(如果模块里已经有数据，注意备份已有的数据)。具体详情参照<a href="https://github.com/pi-engine/pi/wiki/Dev.Module-Structure#module-database" target="_blank">module-database</a>，这里不具体描述。
+创建一个模块需要的表，并在module.php配置`sqlfile`，这样当安装模块的时候，程序会在安装成功过后执行sql文件里面的语句。<code>schema</code>则是在模块卸载的时候，需要删除的表(如果模块里已经有数据，注意备份已有的数据)。具体详情参照<a href="https://github.com/pi-engine/pi/wiki/Dev.Module-Structure#module-database" target="_blank">module-database</a>，这里不具体描述。
 ### navigation.php
 ```
 <? php
