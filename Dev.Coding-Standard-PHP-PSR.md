@@ -8,7 +8,8 @@ Pi Engine PHP Coding Standards
   * [ZF2](http://framework.zend.com/wiki/display/ZFDEV2/Coding+Standards)
   * [PHPDoc](http://www.phpdoc.org/docs/latest/for-users/phpdoc-reference.html)
 
-
+## Table Of Contents
+* [Overview](#Overview)
 
 ## Overview
 -----------
