@@ -2,51 +2,19 @@
 
 Check [full version](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PHP) for details.
 
+
 ### Files
-* Omit the closing tag `?>` for files containing only PHP code.
-
 * Indentation MUST consist of **4 spaces**, not tabs.
-
 * Maximum line length is **80 characters**, no exceeding of **120 characters**.
-
-* Line termination use Unix convention with single Linefeed (LF), not CR or CRLF.
-
-* Lines MUST NOT have whitespace characters preceding the LF character.
-
-* Files MUST have a single extra blank line at the bottom.
-
-
-### Naming conventions
-
-* Successive capitalized letters are not allowed in namespaces and classes.
-
-* Abstract class names SHOULD begin with the term `Abstract`.
-
-* Interface MUST be nouns or adjectives and interface class names SHOULD end with the term `Interface`.
-
-* Spaces are strictly prohibited in file names.
-
-* Function/method names MUST contain only alphanumeric characters. Underscores are not permitted.
-
-* Function/method names MUST always start with a lowercase letter with "camelCase" formatting.
-
-* Variable names MUST contain only alphanumeric characters. Underscores are not permitted. 
-* Variable names MUST always start with a lowercase letter with "camelCaps" convention.
-
-* Variables should always be as verbose as practical. Terse variable names such as `$i` and `$n` are discouraged and only for a loop less than **20 lines** of code.
-
-* Constant names MUST be capitalized, while all words MUST be separated by underscore characters.
-
-### PHP Code Demarcation
-
-* Short tags `<? ?>` MUST NOT be used within Pi code.
+* All PHP files MUST use the Unix LF (linefeed) line ending.
+* All PHP files MUST end with a single blank line.
+* The closing `?>` tag MUST be omitted from files containing only PHP.
 
 ### Strings
-
-* When a string is literal, the apostrophe or "single quote" SHOULD be used.
-
+* When a string is literal, the apostrophe `\`` or single quote `'` SHOULD be used.
 * Variable substitution SHOULD use the form `$greeting = "Hello ${name}, welcome back!";`.
 
+### Alignments
 * When concatenating strings with the "." operator, each successive line SHOULD be padded with white space such that the "." operator is aligned under the "=" operator:
 ```
 $sql = "SELECT {{id}}, {{name}} FROM {{people}} "
@@ -54,18 +22,6 @@ $sql = "SELECT {{id}}, {{name}} FROM {{people}} "
      . "ORDER BY {{name}} ASC ";
 ```
 
-### Arrays
-
-* Multi-line indexed arrays with first element on the same line: each successive line MUST be padded with spaces such that the beginning of each line is aligned with the initial element of the array:
-```
-$sampleArray = array(1, 2, 3, 'Zend', 'Studio',
-                     $a, $b, $c,
-                     56.44, $d, 500);
-```
-```
-$sampleArray = array('firstKey'  => 'firstValue',
-                     'secondKey' => 'secondValue');
-```
 * Multi-line indexed arrays with first element on a new line: it MUST be padded at one indentation level greater than the line containing the array declaration, and all successive lines MUST have the same indentation and use a trailing comma for the last item in the array; the closing paren MUST be on a line by itself at the same indentation level as the line containing the array declaration:
 ```
 $sampleArray = array(
@@ -81,33 +37,47 @@ $sampleArray = array(
 );
 ```
 
-
-### Namespaces and classes
-
-* A single empty line is required between a file-level documentation docblock and namespace declaration.
-
-* Every class MUST have a documentation block that conforms to the PHPDocumentor standard.
-
-* For line length exceeds the maximum line length, break the line after implements keywords, and pad those lines by one indentation level.
+* Multi-line indexed arrays with first element on the same line: each successive line MUST be padded with spaces such that the beginning of each line is aligned with the initial element of the array:
 ```
-class SampleClass extends AbstractFoo implements
-    Bar
+$sampleArray = array(1, 2, 3, 'Zend', 'Studio',
+                     $a, $b, $c,
+                     56.44, $d, 500);
+```
+```
+$sampleArray = array('firstKey'  => 'firstValue',
+                     'secondKey' => 'secondValue');
+```
+
+
+* Namespaces and classes with multi-line `implements` keywords, pad those lines by one indentation level.
+```php
+class ClassName extends ParentClass implements
+    \ArrayAccess,
+    \Countable,
+    \Serializable
 {
+    // constants, properties, methods
 }
 ```
 
-### Function/method defintion
-
-* For argument list exceeds the maximum line length, additional arguments to a function or method MUST be indented one additional level beyond the function or method declaration. A line break MUST occur before the closing argument paren, which MUST be placed on the same line as the opening brace of the function or method with one space separating the two, and at the same indentation level as the function or method declaration. 
+* Function/method definition with multi-line argument list with first element on new line: the first item in the list MUST be on the next line, and there MUST be only one interface per line.
+```php
+class ClassName
+{
+    public function aVeryLongMethodName(
+        ClassTypeHint $arg1,
+        &$arg2,
+        array $arg3 = []
+    ) {
+        // method body
+    }
+}
 ```
-/**
- * Documentation Block Here
- */
+
+* Function/method definition with multi-line argument list with first element on the same line
+```
 class Foo
 {
-    /**
-     * Documentation Block Here
-     */
     public function bar($arg1, $arg2, $arg3,
         $arg4, $arg5, $arg6
     ) {
