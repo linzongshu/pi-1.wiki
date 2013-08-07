@@ -419,7 +419,7 @@ abstract class ClassName
 }
 ```
 
-### 4.6. Method and Function Calls
+### Method and Function Calls
 
 When making a method or function call, there MUST NOT be a space between the
 method or function name and the opening parenthesis, there MUST NOT be a space
@@ -679,4 +679,62 @@ $foo->bar(
     },
     $arg3
 );
+```
+
+## Inline Documentation
+-----------------------
+
+* All documentation blocks ("docblocks") MUST be compatible with the phpDocumentor format. 
+
+* All class files MUST contain a "file-level" docblock at the top of each file and a "class-level" docblock immediately above each class.
+
+* "file-level" docblock contains phpDocumentor tags at a minimum:
+```
+/**
+ * Pi Engine (http://pialog.org/)
+ *
+ * @link      http://code.pialog.org for the Pi Engine source repository
+ * @copyright Copyright (c) Pi Engine (http://pialog.org/)
+ * @license   http://www.pialog.org/license.txt New BSD License
+ */
+```
+
+* "class-level" docblock contains phpDocumentor tags at a minimum:
+```
+/**
+ * Short description for class
+ *
+ * Long description for class (if any)...
+ *
+ * Sample code:
+ *
+ * <code>
+ *   $someCodeForUseExample;
+ * </code>
+ *
+ * @author    [Author Name] <[author_email_address]>
+ */
+```
+
+
+* Every function/method MUST have a docblock that contains at a minimum:
+  * A description of the function
+  * All of the arguments
+  * All of the possible return values (even `void`)
+```php
+    /**
+     * Load a service
+     *
+     * @param string    $name
+     * @param array     $options
+     * @return Service\AbstractService
+     * @throws \Exception
+     */
+    public function load($name, $options = array())
+    {
+```
+
+* Use `@throws` for all known exception classes:
+```
+@throws exceptionclass [description]
 ```
