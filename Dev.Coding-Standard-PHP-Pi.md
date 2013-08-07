@@ -21,7 +21,7 @@ $sql = "SELECT {{id}}, {{name}} FROM {{people}} "
      . "ORDER BY {{name}} ASC ";
 ```
 
-* Multi-line indexed arrays with first element on a new line: it MUST be padded at one indentation level greater than the line containing the array declaration, and all successive lines MUST have the same indentation and use a trailing comma for the last item in the array; the closing paren MUST be on a line by itself at the same indentation level as the line containing the array declaration:
+* Multi-line indexed arrays with first element on a new line (**encouraged**): it MUST be padded at one indentation level greater than the line containing the array declaration, and all successive lines MUST have the same indentation and use a trailing comma for the last item in the array; the closing paren MUST be on a line by itself at the same indentation level as the line containing the array declaration:
 ```
 $sampleArray = array(
     1, 2, 3, 'Zend', 'Studio',
@@ -36,7 +36,7 @@ $sampleArray = array(
 );
 ```
 
-* Multi-line indexed arrays with first element on the same line: each successive line MUST be padded with spaces such that the beginning of each line is aligned with the initial element of the array:
+* Multi-line indexed arrays with first element on the same line(**discouraged**): each successive line MUST be padded with spaces such that the beginning of each line is aligned with the initial element of the array:
 ```
 $sampleArray = array(1, 2, 3, 'Zend', 'Studio',
                      $a, $b, $c,
@@ -73,7 +73,7 @@ class ClassName
 }
 ```
 
-* Function/method definition with multi-line argument list with first element on the same line
+* Function/method definition with multi-line argument list with first element on the same line (**discouraged**)
 ```
 class Foo
 {
