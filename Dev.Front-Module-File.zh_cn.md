@@ -199,8 +199,8 @@ return array(
 ```
 
 #### block.php
-1. 在module.php增加属性`'block' => 'block.php'`。 
-2. 在`{module name}/config`目录下创建block.php。
+1. 在module.php中增加属性`'block' => 'block.php'`。 
+2. 在`{module name}/config`目录下创建block.php，文件内容如下。
 ```
 <? php
   return array(
@@ -231,10 +231,11 @@ return array(
     )
   ); 
 ```
-**区块名字** ，在模块安装或者更新过后，在表core_block中的真正的名字是`{module name}-{block name}`，也就是说区块真正的名字是模块名+配置里面的名字。<br>
-区块可配置，添加了config属性的区块，便可以在后台 **Setting->{module name}->Blocks->Edit** 进行配置编辑。
+**注意** ：
+ 1. 区块名，在模块安装或者更新过后，在表core_block中的真正的名字是`{module name}-{block name}`，也就是说区块真正的名字是模块名+配置里面的名字。
+ 2. 区块配置，添加了config属性的区块，可以在后台 **Setting->{module name}->Blocks->Edit** 进行配置编辑。
 
-3. 在`{module name}/src`目录下创建Block.php（区块程序）
+3. 在`{module name}/src`目录下创建block.php（区块程序）
 ```
 <? php
     namespace Module\{module Name};
@@ -260,13 +261,12 @@ return array(
 <?php d($block); ?>
 <h3><?php echo $block['content']; ?></h3>
 ```
-
 5. 将创建好的区块应用到页面上
    * 通过php方法在页面中输出：`echo $this->widget('{block name}')`
    * 通过dress up拖拽到指定页面中去。
 
 #### config.php
-模块后台参数配置，module.php增加配置<code>'config' => 'config.php'</code>
+模块后台参数配置，需要module.php增加参数`'config' => 'config.php'`
 
 ### 2.3 sql
 创建一个模块需要的表，并在module.php中配置sqlfile属性，如`'sqlfile' => 'sql/mysql.sql'`。这样当安装模块的时候，程序会在安装成功后执行sql文件里面的语句。<br>
