@@ -1,4 +1,5 @@
-### File Structure
+1 File Structure
+--------
 主题包主要包含asset、template、locale、module、config.php，目录结构如下：
 <pre>
   {theme name}/
@@ -15,7 +16,8 @@
   └── config.php        （主题配置文件）
 </pre>
 
-### File Description
+2 File Description
+---------
 对于一个主题包，至少要包含以下文件。
 <pre>
 template/layout-front.phtml       （区块功能，配合后台实现拖拽功能）
@@ -30,7 +32,7 @@ asset/css/style.css               （主题风格样式文件）
 </pre>
 
 下面具体介绍主题包中的部分文件。
-#### config.php
+### config.php
 ```
 <? php
 return array(
@@ -65,7 +67,7 @@ return array(
 );
 ```
 
-#### page-zone.phtml
+### page-zone.phtml
 ```
 <table>
     <tr>
@@ -104,7 +106,7 @@ return array(
 根据以上page-zone模板代码，实际产生的后台效果
 ![page-zone](https://f.cloud.github.com/assets/3860758/661312/07df72ca-d72f-11e2-9ea7-bc1587d29018.jpg)
 
-#### layout-front.phtml
+### layout-front.phtml
 ```
 <?php
   <!-- load translate file --> 
@@ -215,7 +217,7 @@ return array(
          * 如果没有找到相应的页面的话，可以通过新增页面，输入ControllerAction指定需要拖拽控制的页面。
   1. 底部一般写死，静态html，当然如果想动态维护，也可以做成静态区块。
 
-#### block.phtml
+### block.phtml
 ```
 <div id="block-<?php echo $block['name']; ?>" class="block">
   <div class="block-header">
@@ -265,7 +267,7 @@ return array(
 <?php } ?>                 
 ```
 
-#### paginator.phtml
+### paginator.phtml
 ```
 <?php if ($this->pageCount <= 1) { return; } ?>
 <div class="pagination<?php if (!empty($class)) { echo ' ' . $class; } ?>">
@@ -300,12 +302,12 @@ return array(
 ```
 引用：`$this->paginationControl($paginator, 'sliding', 'paginator.phtml', array('class' => 'pagination-centered'))`。第四个参数可选，如果有值，就是给模板赋值一个类。 
 
-#### layout-simple.phtml
+### layout-simple.phtml
 如果一个页面不需要拖拽功能，或者说没有区块概念，后台程序`$this->view()->setLayout('layout-simple')`设置layout模板
 
-#### error-404.phtml
-#### error-denied.phtml
-#### error-exception.phtml
+### error-404.phtml
+### error-denied.phtml
+### error-exception.phtml
 提示：可以使用以下代码控制在不同模式下生成不同的模板内容。例如，网站实际使用过程中不需要输出详细的错误信息，但调试时会需要这些信息，使用如下代码则可以在两种模式之间切换。
 ```
 <div> production </div>
@@ -313,10 +315,10 @@ return array(
 <div> development... </div>
 ```
 
-####  layout-admin.phtml
+###  layout-admin.phtml
 
 一般开发者开发的都是前台主题，如果后台主题想定制，可以增加这个模板，然后在后台设置。
 
-####  asset/css/style.css
+###  asset/css/style.css
 
 每个主题必须有个样式文件，控制一个主题下的风格。详细介绍参照[css](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS)。
