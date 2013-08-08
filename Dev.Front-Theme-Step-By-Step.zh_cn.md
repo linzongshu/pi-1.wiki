@@ -1,4 +1,5 @@
-## 1. Play with default
+1 Play with default
+----------
 首先，开发者可以尝试修改default theme中的部分代码并查看效果，来了解主题包内各个文件的作用范围。Default theme存放在`usr/theme/default`目录下。<br>
 需要了解主题包内的目录结构，[请点击这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#file-structure)。
 ### 修改CSS文件
@@ -75,7 +76,8 @@ if ('production' == Pi::environment()) {
 'environment'   => 'development'
 ```
 
-## 2. Bulid your own theme
+2 Bulid your own theme
+-----------------
 在了解了主题包内各个文件的作用之后，可以尝试自己制作一个主题。
 ### 创建主题包
 在此我们尝试制作一个名为twelve的主题包。首先，需要创建主题包所必须的目录及文件。文件目录及必须文件请参考[这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#file-structure)。<br>
@@ -238,7 +240,8 @@ $blocks = $this->blocks();
 这样，就成功制作了一个自己的主题包。<br>
 接下来可以尝试进入 **Setting->System->Pages->Homepage->Dress up** 进行dress up，查看前台显示效果，以测试layout-front.phtml布局的稳定性。
 
-## 3. Advanced
+3 Advanced
+-----------------
 熟悉了主题制作方法之后，还可以尝试以下方法进一步修改主题，使主题更加适合自己的网站。
 ### 主题继承
 之前创建的twelve主题是没有继承任何主题的，现在可以在`twelve/config.php`中添加以下内容使twelve继承default主题。
