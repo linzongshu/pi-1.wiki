@@ -1,9 +1,9 @@
-## 模块程序
-对于模块程序的开发教程可以参考[Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I.zh_cn)
+### 模块程序
+对于模块程序的开发可以参考教程[Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I.zh_cn)
 
-## 模块模板
+### 模块模板
 1. 先按照设计图做出静态效果。
-1. 如果后台程序写好后，找到对应的Controller文件里面的Action方法，看后台提供了哪些数据变量。比如demo模块的前台首页：
+1. 写好后台程序后，找到对应的Controller文件里面的Action方法，看后台提供了哪些数据变量。比如demo模块的前台首页：
 ```
 //usr/module/demo/src/Controller/Front/IndexController
 public function indexAction() {
@@ -22,14 +22,14 @@ public function indexAction() {
     d($data);
 ?>
 ```
-1. 把模板中的假数据变成php变量。
-1. 模块模板中引入css，css开发规范参照[css code standard](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS.zh_cn)
+1. 把模板中的假数据替换为php变量。
+1. 在模块模板中引入css，css开发规范参照[css code standard](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS.zh_cn)
 ```
 <?php
     $this->css($this->assetModule('css/front.css'));
 ?>
 ```
-1. 模块模板中引入js，创建一个与模板文件名字对应的`{template name}.js`文件<br>
+1. 在模块模板中引入js，创建一个与模板文件名字对应的`{template name}.js`文件<br>
 建议使用`Backbone`进行交互的开发。
 ```
 <script src="<?php echo $this->assetModule('scripts/demo-index.js'); ?>"></script>
