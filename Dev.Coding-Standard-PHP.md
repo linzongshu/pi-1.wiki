@@ -230,7 +230,7 @@ The PHP constants `true`, `false`, and `null` MUST be in lower case.
 
 When a string is literal, the apostrophe '\`' or single quote `'` SHOULD be used.
 
-Variable substitution SHOULD use the form `$greeting = "Hello ${name}, welcome back!";`.
+Variable substitution SHOULD use the form `$greeting = "Hello {$name}, welcome back!";`.
 
 When concatenating strings with the "." operator, each successive line SHOULD be padded with white space such that the "." operator is aligned under the "=" operator.
 ```
