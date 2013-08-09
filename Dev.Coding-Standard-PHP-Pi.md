@@ -11,7 +11,7 @@ Check [full version](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-PH
 
 ### Strings
 * When a string is literal, the apostrophe '\`' or single quote `'` SHOULD be used.
-* Variable substitution SHOULD use the form `$greeting = "Hello ${name}, welcome back!";`.
+* Variable substitution SHOULD use the form `$greeting = "Hello {$name}, welcome back!";`.
 
 ### Alignments
 * When concatenating strings with the "." operator, each successive line SHOULD be padded with white space such that the "." operator is aligned under the "=" operator:
