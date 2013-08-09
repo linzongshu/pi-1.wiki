@@ -1,7 +1,12 @@
-### 区块模板制作
-1. 在config文件夹下创建block.php
-2. 在module.php文件中添加属性
-3. 在`{module name}/src`目录下创建block.php（区块程序）
+## 1 区块模板制作
+**相关文件**<br>
+`config/block.php`、`src/Block.php`、区块模板文件
+
+**具体步骤**
+
+1. 在config文件夹中创建区块的配置文件block.php，文件内容参考[这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-File.zh_cn#blockphp)
+2. 在module.php文件中添加属性`'block' => 'block.php'`
+3. 在src文件夹中创建Block.php（区块程序）
 ```
 <? php
     namespace Module\{module Name};
@@ -31,7 +36,7 @@
    * 通过php方法在页面中输出：`echo $this->widget('{block name}')`
    * 通过dress up拖拽到指定页面中去。
 
-### Template制作
+## 2 Template制作
 以下展示一个流程：
 
 1. 在src文件夹内创建`Controller/Admin`，`Controller/Front`
@@ -64,7 +69,7 @@ class IndexController extends ActionController
 ```
 最后访问`{site}/{module name}/{controller}/{action}`就能看到这个页面
 
-### carousel widget定制
+## 3 carousel widget定制
 widget模块提供了三种carousel用于图片显示，如果这三个都不满足需求，可按如下步骤定制：
 
 1. 创建`widget/template/block/__carousel-test.phtml`，注意文件的命名：必须以`__carousel`开头。
