@@ -1,4 +1,4 @@
-## 1 区块模板制作
+## 1 区块模板
 **相关文件**<br>
 `config/block.php`、`src/Block.php`、区块模板文件
 
@@ -36,11 +36,11 @@
    * 通过php方法在页面中输出：`echo $this->widget('{block name}')`
    * 通过dress up拖拽到指定页面中去。
 
-## 2 Template制作
-以下展示一个流程：
+## 2 Template
+**具体步骤**
 
-1. 在src文件夹内创建`Controller/Admin`，`Controller/Front`
-1. 以Front为例，创建IndexController
+1. 在src文件夹内创建`src/Controller/Admin`，`src/Controller/Front`
+1. 以Front为例，在`src/Controller/Front`创建IndexController.php
 ```
 <? php
 namespace Module\{module name}\Controller\Front;   
