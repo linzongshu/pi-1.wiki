@@ -1,4 +1,6 @@
-### 区块制作
+### 区块模板制作
+1. 在config文件夹下创建block.php
+2. 在module.php文件中添加属性
 3. 在`{module name}/src`目录下创建block.php（区块程序）
 ```
 <? php
