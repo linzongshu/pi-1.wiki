@@ -811,7 +811,7 @@ $foo->bar(
  *   $someCodeForUseExample;
  * </code>
  *
- * @author    [Author Name] <[author_email_address]>
+ * @author    Author Name <[author_email_address]>
  */
 ```
 
