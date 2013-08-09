@@ -242,12 +242,12 @@ $sql = "SELECT {{id}}, {{name}} FROM {{people}} "
 ### Arrays
 
 A trailing space MUST be added after each comma delimiter to improve readability.
-```
+```php
 $sampleArray = array(1, 2, 3, 'Pi', 'Engine');
 ```
 
 Numerically indexed arrays with multi-line elements with first element on a new line.
-```
+```php
 $sampleArray = array(
     1, 2, 3, 'Zend', 'Studio',
     $a, $b, $c,
@@ -256,14 +256,14 @@ $sampleArray = array(
 ```
 
 Numerically indexed arrays with multi-line elements with first element on the same line _discouraged_: each successive line MUST be padded with spaces such that the beginning of each line is aligned with the initial element.
-```
+```php
 $sampleArray = array(1, 2, 3, 'Zend', 'Studio',
                      $a, $b, $c,
                      56.44, $d, 500);
 ```
 
-Associative arrays with multi-line elements and first element on a new line: the various "=>" assignment operators SHOULD be padded such that they align, only one element per line.
-```
+Associative arrays with multi-line elements and first element on a new line: the various `=>` assignment operators SHOULD be padded such that they align, only one element per line.
+```php
 $sampleArray = array(
     'firstKey'  => 'firstValue',
     'secondKey' => 'secondValue',
@@ -271,7 +271,7 @@ $sampleArray = array(
 ```
 
 Associative arrays with multi-line elements and first element on same line _discouraged_: each successive line MUST be padded with white space such that both the keys and the values are aligned.
-```
+```php
 $sampleArray = array('firstKey'  => 'firstValue',
                      'secondKey' => 'secondValue');
 ```
@@ -364,7 +364,7 @@ class ClassName extends ParentClass implements
 ## Class Constants, Properties, and Methods
 -------------------------------------------
 
-The term "class" refers to all classes, interfaces, and traits.
+The term `class` refers to all classes, interfaces, and traits.
 
 ### Constants
 
