@@ -29,6 +29,39 @@
    * 通过php方法在页面中输出：`echo $this->widget('{block name}')`
    * 通过dress up拖拽到指定页面中去。
 
+### Template制作
+以下展示一个流程：
+
+1. 在src文件夹内创建`Controller/Admin`，`Controller/Front`
+1. 以Front为例，创建IndexController
+```
+<? php
+namespace Module\{module name}\Controller\Front;   
+use Pi;
+use Pi\Mvc\Controller\ActionController;
+class IndexController extends ActionController
+{
+    public function indexAction() 
+    {
+      $title = 'test';
+      $this->view()->assign(array(
+        'title' => $title
+      ));
+      /* 如果模板的文件名字是对应{controller}-{action}的话，则可以去掉这段代码 */
+      $this->view()->setTemplate('index-index');
+    }
+}
+```
+这个方法可以通过在客户端请求`{site}/{module name}/{controller}/{action}`这个url访问到。
+1. controller写好后，就是view渲染了，创建`template/front/{controller}-{action}.phtml`模板。
+```
+<!-- 加载当前模块的css -->
+<?php $this->css($this->assetModule('front.css')); ?>
+<!-- 模板html -->
+<h2><?php echo $title; ?></h2>
+```
+最后访问`{site}/{module name}/{controller}/{action}`就能看到这个页面
+
 ### carousel widget定制
 widget模块提供了三种carousel用于图片显示，如果这三个都不满足需求，可按如下步骤定制：
 
