@@ -31,7 +31,7 @@
 
 2 文件介绍
 ------------
-下面具体介绍模块包中的一些常用文件asset、config、sql、controller。
+下面具体介绍模块包中的一些与前端相关的常用文件asset、config、sql、template。
 ### 2.1 Asset
 Asset文件夹内主要放置模块的静态文件，如css和js文件。这个静态目录在安装的时候将会被发送到`www/asset`目录下。
 #### CSS
@@ -150,9 +150,26 @@ return array(
     )
 );
 ```
-**注意** ：开发模块的时候，可以先安装模块，在开发过程中，如果新增或修改了内容，涉及到配置文件的修改，比如增加一个区块，修改导航等，都要在后台 **Operation->System->Modules->Installed** 已安装列表点击对应模块的update操作，更改才能生效。如果是产品模式下，必须要修改了版本号才能update生效。
+**注意** ：
+
+1. 开发模块的时候，可以先安装模块，在开发过程中，如果新增或修改了内容，涉及到配置文件的修改，比如增加一个区块，修改导航等，都要在后台 **Operation->System->Modules->Installed** 已安装列表点击对应模块的update操作，更改才能生效。如果是产品模式下，必须要修改了版本号才能update生效。
+2. 新增了配置文件后需要在module.php中添加相应的属性，例如添加了navigation.php和block.php后，需要在module.php中添加如下代码。
+```
+<? php
+return array(
+    ···
+    'maintenance'   => array(
+        'resource' => array(
+            'navigation'    => 'navigation.php',
+            'block'     => 'block.php'
+            ···
+        )
+    )
+);
+```
 
 #### navigation.php
+navigation.php定义了模块导航中的项目以及其属性。<br>
 导航分为前后台导航，每个导航可选的属性有label，route，controller，action，visible，pages。模块安装后，会在数据库的core_navigation_node表中生成对应的记录。
 
 **front**<br>
@@ -199,8 +216,7 @@ return array(
 ```
 
 #### block.php
-1. 在module.php中增加属性`'block' => 'block.php'`。 
-2. 在`{module name}/config`目录下创建block.php，文件内容如下。
+block.php定义了各个区块的属性，文件内容如下。
 ```
 <? php
   return array(
@@ -232,75 +248,24 @@ return array(
   ); 
 ```
 **注意** ：
- 1. 区块名，在模块安装或者更新过后，在表core_block中的真正的名字是`{module name}-{block name}`，也就是说区块真正的名字是模块名+配置里面的名字。
+ 1. 区块名，在模块安装或者更新过后，会在表core_block中生成相关记录，在core_block中区块名是`{module name}-{block name}`，也就是说区块真正的名字是模块名+配置里面的名字。
  2. 区块配置，添加了config属性的区块，可以在后台 **Setting->{module name}->Blocks->Edit** 进行配置编辑。
 
-3. 在`{module name}/src`目录下创建block.php（区块程序）
-```
-<? php
-    namespace Module\{module Name};
-    class Block
-    {
-      public static function blocka($options = array(), $module = null) {
-          /* options可以通过后台设置，这里获取 */
-          $block = array(
-              'caption'   => __('Block A'),
-              'content'   => "content render by $module",
-              'options'   => $options,
-          );
-          return $block;
-      }
-      public static function blockb($options = array(), $module = null) {
-        ...
-      }
-    }
-```
-4. 在`{module name}/template/block`目录下创建block-a.phtml。 
-```
-//根据这个值，进行html代码的书写。
-<?php d($block); ?>
-<h3><?php echo $block['content']; ?></h3>
-```
-5. 将创建好的区块应用到页面上
-   * 通过php方法在页面中输出：`echo $this->widget('{block name}')`
-   * 通过dress up拖拽到指定页面中去。
-
 #### config.php
-模块后台参数配置，需要module.php增加参数`'config' => 'config.php'`
+config.php用于配置模块后台参数。
 
 ### 2.3 sql
 创建一个模块需要的表，并在module.php中配置sqlfile属性，如`'sqlfile' => 'sql/mysql.sql'`。这样当安装模块的时候，程序会在安装成功后执行sql文件里面的语句。<br>
 schema属性则是配置在模块卸载的时候，需要删除的表（如果模块里已经有数据，注意备份已有的数据）。具体详情参照[Module database](https://github.com/pi-engine/pi/wiki/Dev.Module-Structure#module-database)，这里不具体描述。
 
-### 2.4 Controller
-以下展示一个程序流程：
-
-1. 在src文件夹内创建`Controller/Admin`，`Controller/Front`
-1. 以Front为例，创建IndexController
+### 2.4 Template
+template文件夹用于存放模板文件，包括前台、后台以及区块模板，这里定义的文件都是以phtml作为扩展名，文件可以HTML标签和PHP语言混写，用于生成HTML页面发送给浏览器。一般来说，每一个前后台模板都对应一个controller类里的action，每个区块模板对应一种区块。下面展示的是一个区块模板文件。
 ```
-<? php
-namespace Module\{module name}\Controller\Front;   
-use Pi;
-use Pi\Mvc\Controller\ActionController;
-class IndexController extends ActionController
-{
-    public function indexAction() 
-    {
-      $title = 'test';
-      $this->view()->assign(array(
-        'title' => $title
-      ));
-      /* 如果模板的文件名字是对应{controller}-{action}的话，则可以去掉这段代码 */
-      $this->view()->setTemplate('index-index');
-    }
-}
+<h3 class="page-header"><?php echo $this->escape($block['caption']); ?></h3>
+<p><?php echo $block['content']; ?></p>
+<hr />
+<h3><?php _e('The options: '); ?></h3>
+<?php foreach ($block['options'] as $key => $value) { ?>
+<div><span><?php echo $this->escape($key); ?></span><span><?php echo $this->escape($value); ?></span></div>
+<?php } ?>
 ```
-写好这个方法后，客户端请求`{site}/{module name}/{controller}/{action}`这个url，就能请求到这个方法。
-1. controller写好后，就是view渲染了，创建`template/front/{controller}-{action}.phtml`模板。
-```
-<!-- 加载当前模块的css -->
-<?php $this->css($this->assetModule('front.css')); ?>
-<!-- 模板html -->
-<h2><?php echo $title; ?></h2>
-```
-最后访问`{site}/{module name}/{controller}/{action}`就能看到这个页面
