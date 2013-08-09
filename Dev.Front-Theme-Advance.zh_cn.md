@@ -58,7 +58,7 @@ widget/
 //block-noheader.phtml
 <div class="block-noheader"></div>
 ```
-具体如何制作区块模板可以参考theme教程。<br>
+具体如何制作区块模板可以参考[区块模板制作](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Advance.zh_cn#%E5%8C%BA%E5%9D%97%E6%A8%A1%E6%9D%BF%E5%88%B6%E4%BD%9C)教程。<br>
 制作好区块模板后可以在主题下的`{theme name}/template/layout-front.phtml`根据需求，引入不同的区块模板。
 
 ### 主题style.css定制模块样式
