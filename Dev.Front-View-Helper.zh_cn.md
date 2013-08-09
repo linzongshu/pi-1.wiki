@@ -148,6 +148,10 @@ $this->css('some.css', 'prepend');
 ```
 
 ### escape
+转义HTML内容。
+```
+$this->escape($content);
+```
 
 ### facebook
 
