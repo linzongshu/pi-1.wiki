@@ -1,4 +1,37 @@
-## 1 区块模板
+## 1 模块模板
+**具体步骤**
+
+1. 在src文件夹内创建`src/Controller/Admin`，`src/Controller/Front`
+1. 以Front为例，在`src/Controller/Front`创建IndexController.php
+```
+<? php
+namespace Module\{module name}\Controller\Front;   
+use Pi;
+use Pi\Mvc\Controller\ActionController;
+class IndexController extends ActionController
+{
+    public function indexAction() 
+    {
+      $title = 'test';
+      $this->view()->assign(array(
+        'title' => $title
+      ));
+      /* 如果模板的文件名字是对应{controller}-{action}的话，则可以去掉这段代码 */
+      $this->view()->setTemplate('index-index');
+    }
+}
+```
+这个方法可以通过在客户端请求`{site}/{module name}/{controller}/{action}`这个url访问到。
+1. controller写好后，就是view渲染了，创建`template/front/{controller}-{action}.phtml`模板。
+```
+<!-- 加载当前模块的css -->
+<?php $this->css($this->assetModule('front.css')); ?>
+<!-- 模板html -->
+<h2><?php echo $title; ?></h2>
+```
+最后访问`{site}/{module name}/{controller}/{action}`就能看到这个页面
+
+## 2 区块模板
 **相关文件**<br>
 `config/block.php`、`src/Block.php`、区块模板文件
 
@@ -35,39 +68,6 @@
 5. 将创建好的区块应用到页面上
    * 通过php方法在页面中输出：`echo $this->widget('{block name}')`
    * 通过dress up拖拽到指定页面中去。
-
-## 2 Template
-**具体步骤**
-
-1. 在src文件夹内创建`src/Controller/Admin`，`src/Controller/Front`
-1. 以Front为例，在`src/Controller/Front`创建IndexController.php
-```
-<? php
-namespace Module\{module name}\Controller\Front;   
-use Pi;
-use Pi\Mvc\Controller\ActionController;
-class IndexController extends ActionController
-{
-    public function indexAction() 
-    {
-      $title = 'test';
-      $this->view()->assign(array(
-        'title' => $title
-      ));
-      /* 如果模板的文件名字是对应{controller}-{action}的话，则可以去掉这段代码 */
-      $this->view()->setTemplate('index-index');
-    }
-}
-```
-这个方法可以通过在客户端请求`{site}/{module name}/{controller}/{action}`这个url访问到。
-1. controller写好后，就是view渲染了，创建`template/front/{controller}-{action}.phtml`模板。
-```
-<!-- 加载当前模块的css -->
-<?php $this->css($this->assetModule('front.css')); ?>
-<!-- 模板html -->
-<h2><?php echo $title; ?></h2>
-```
-最后访问`{site}/{module name}/{controller}/{action}`就能看到这个页面
 
 ## 3 carousel widget定制
 widget模块提供了三种carousel用于图片显示，如果这三个都不满足需求，可按如下步骤定制：
