@@ -56,10 +56,10 @@ CREATE TABLE `{field}` (
   `filter`          text,           # callback options for output filtering
 
   `type`            ENUM('custom', 'account', 'profile'),   # Field type, default as custom
-  `is_edit`         tinyint(1)      NOT NULL default '1',   # Is editable
-  `is_search`       tinyint(1)      NOT NULL default '1',   # Is searchable
-  `is_display`      tinyint(1)      NOT NULL default '1',   # Display on profile page
-  `active`          tinyint(1)      NOT NULL default '1',   # Is active
+  `is_edit`         tinyint(1)      NOT NULL default '0',   # Is editable
+  `is_search`       tinyint(1)      NOT NULL default '0',   # Is searchable
+  `is_display`      tinyint(1)      NOT NULL default '0',   # Display on profile page
+  `active`          tinyint(1)      NOT NULL default '0',   # Is active
 
   PRIMARY KEY  (`id`),
   UNIQUE KEY  `name` (`name`)
