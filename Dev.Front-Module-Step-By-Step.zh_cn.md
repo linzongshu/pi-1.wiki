@@ -1,7 +1,4 @@
-### 模块程序
-对于模块程序的开发可以参考教程[Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I.zh_cn)
-
-### 模块模板
+## 1 模块模板
 1. 先按照设计图做出静态效果。
 1. 写好后台程序后，找到对应的Controller文件里面的Action方法，看后台提供了哪些数据变量。比如demo模块的前台首页：
 ```
@@ -58,8 +55,8 @@ this.$el.html(_.template(this.template, this.model.toJSON()));
 ```
 **Note:** 以上只是示例代码，实际需求可能需要额外处理。
 
-### 区块模板
-1. 区块模板的路径在`{module name}/template/block/`文件夹下。  比如，修改系统模块的login区块：首先把这个区块 **dress up** 到系统首页中去，然后修改`system/template/block/login.phtml`这个模板.然后发现模板里面的表单元素是php生成的，如果需要添加一个表单元素，`system/src/Form/LoginForm.php`中，按照已有的代码，添加一个元素，比如：email
+## 2 区块模板
+1. 区块模板的路径在`{module name}/template/block/`文件夹下。  比如，修改系统模块的login区块：首先把这个区块dress up到系统首页中去，然后修改`system/template/block/login.phtml`这个模板.然后发现模板里面的表单元素是php生成的，如果需要添加一个表单元素，`system/src/Form/LoginForm.php`中，按照已有的代码，添加一个元素，比如：email
 ```
 <?php
         $this->add(array(
@@ -89,3 +86,5 @@ this.$el.html(_.template(this.template, this.model.toJSON()));
     </div>
 </div>
 ```
+
+**注意** ：对于模块程序的开发可以参考教程[Module Design](https://github.com/pi-engine/pi/wiki/Tutorial.Module-Design-I.zh_cn)
