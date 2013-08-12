@@ -118,9 +118,9 @@ CREATE TABLE `{timeline}` (
 ```
 
 
-### Account fields and basic profile fields registry in user module `config/profile.php`
+### Fields for **account** and basic **profile** registry in user module `config/profile.php`
    * The entities will be inserted into `field` table with `type` as **account** or **profile**
-   * User account data and profile data for the fields will be inserted into `account` and `profile` respectively
+   * User account data and profile data for the fields will be inserted into **account** and **profile** respectively
 
 ```
     array(
@@ -157,7 +157,7 @@ CREATE TABLE `{timeline}` (
     ),
 ```
 
-### Custom profile field registry in a module `config/user.php` with key `profile_field
+### Custom profile field registry in a module `config/user.php` with key `profile`
    * The entities will be inserted into `field` table with:
      * Field name will be canonized by prefixing module name: **<module>-<name>**
      * Field type is set: `type` as **custom**
@@ -165,7 +165,7 @@ CREATE TABLE `{timeline}` (
 
 ```
     array(
-        'custom' => array(
+        'field' => array(
             <field-name>    => array(
                 // Edit element specs
                 'edit'          => <form-element-filter-validator>,
@@ -184,8 +184,8 @@ CREATE TABLE `{timeline}` (
 ```
 
 ### Custom profile fields by **user** module
-   * Load `profile_field` from `extra/user/config/user.php` if file available, otherwise
-   * Load `profile_field` from `module/user/config/user.php`
+   * Load `profile` from `extra/user/config/user.php` if file available, otherwise
+   * Load `profile` from `module/user/config/user.php`
 
 ## User module API
 
@@ -523,14 +523,16 @@ foreach ($rowset as $row) {
 
 ## Use cases
 
-### Load fields for edit by admin
+### Load fields editable by user
+* Identified by `is_edit` attribute
 ```
 $fields = Pi::service('registry')->handler('profile', 'user')->read('', 'edit');
 ```
 
-### Load fields for edit by user
+### Load fields editable by admin
+* Identified by non-empty `edit` attribute
 ```
-$fields = Pi::service('registry')->handler('profile', 'user')->read('', 'edit');
+$fields = Pi::service('registry')->handler('profile', 'user')->read();
 foreach ($fields as $key => $data) {
     if (!$data['edit']) {
         unset($fields[$key]);
