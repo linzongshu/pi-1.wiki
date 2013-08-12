@@ -391,7 +391,7 @@ $model = Pi::model('account', 'user');
 $where = array('id' = $uid);
 
 $result = array();
-$columns = Pi::service('registry')->handler('profile', 'user')->read($type, $action);
+$columns = Pi::registry('profile', 'user')->read($type, $action);
 
 if ($fields) {
     foreach (array_keys($columns) as $field) {
@@ -433,7 +433,7 @@ $model = Pi::model('custom', 'user');
 $where = array('uid' = $uid);
 
 $result = array();
-$columns = Pi::service('registry')->handler('profile', 'user')->read($type, $action);
+$columns = Pi::registry('profile', 'user')->read($type, $action);
 
 if ($fields) {
     foreach (array_keys($columns) as $field) {
@@ -465,7 +465,7 @@ if ('display' == $action) {
 ### Get user profile field
 * Call by `UserApi::getField($uid, $field, $action = '', $type = '')`
 ```
-$columns = Pi::service('registry')->handler('profile', 'user')->read($type, $action);
+$columns = Pi::registry('profile', 'user')->read($type, $action);
 if (!isset($columns[$field])) {
     return null;
 }
@@ -483,7 +483,7 @@ if (isset($data[$field])) {
 ## Cache registry
 
 ### Load profile fields with type and action
-* Call by `Pi::service('registry')->handler('profile', 'user')->read(<type>, <action>)`
+* Call by `Pi::registry('profile', 'user')->read(<type>, <action>)`
 return array of fields as `string[]`
 * Type: account, profile, custom
 * action: display, edit, search
@@ -526,13 +526,13 @@ foreach ($rowset as $row) {
 ### Load fields editable by user
 * Identified by `is_edit` attribute
 ```
-$fields = Pi::service('registry')->handler('profile', 'user')->read('', 'edit');
+$fields = Pi::registry('profile', 'user')->read('', 'edit');
 ```
 
 ### Load fields editable by admin
 * Identified by non-empty `edit` attribute
 ```
-$fields = Pi::service('registry')->handler('profile', 'user')->read();
+$fields = Pi::registry('profile', 'user')->read();
 foreach ($fields as $key => $data) {
     if (!$data['edit']) {
         unset($fields[$key]);
@@ -546,7 +546,7 @@ $user = array(
     'uid'   => $id,
 );
 
-$registryService = Pi::service('registry')->handler('profile', 'user');
+$registryService = Pi::registry('profile', 'user');
 $fields = $registryService->read('account');
 $row = Pi::model('account', 'user')->find($id);
 $account = array(
