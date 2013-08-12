@@ -47,7 +47,7 @@ CREATE TABLE `{custom}` (
 );
 
 # Entity meta for all profile fields: account, basic profile and custom fields
-CREATE TABLE `{profile_field}` (
+CREATE TABLE `{field}` (
   `id`              smallint(5)     unsigned    NOT NULL    auto_increment,
   `name`            varchar(64)     NOT NULL,
   `module`          varchar(64)     NOT NULL default '',
@@ -119,12 +119,12 @@ CREATE TABLE `{timeline}` (
 
 
 ### Account fields and basic profile fields registry in user module `config/profile.php`
-   * The entities will be inserted into `profile_field` table with `type` as **account** or **profile**
+   * The entities will be inserted into `field` table with `type` as **account** or **profile**
    * User account data and profile data for the fields will be inserted into `account` and `profile` respectively
 
 ```
     array(
-        'account_field' => array(
+        'account' => array(
             <field-name>    => array(
                 // Edit element specs
                 'edit'          => <form-element-filter-validator>,
@@ -139,7 +139,7 @@ CREATE TABLE `{timeline}` (
             ),
             <...>,
         ),
-        'profile_field' => array(
+        'profile' => array(
             <field-name>    => array(
                 // Edit element specs
                 'edit'          => <form-element-filter-validator>,
@@ -158,14 +158,14 @@ CREATE TABLE `{timeline}` (
 ```
 
 ### Custom profile field registry in a module `config/user.php` with key `profile_field
-   * The entities will be inserted into `profile_field` table with:
+   * The entities will be inserted into `field` table with:
      * Field name will be canonized by prefixing module name: **<module>-<name>**
      * Field type is set: `type` as **custom**
-   * User profile data for active fields will be inserted into `profile_entity` table
+   * User profile data for active fields will be inserted into `custom` table
 
 ```
     array(
-        'profile_field' => array(
+        'custom' => array(
             <field-name>    => array(
                 // Edit element specs
                 'edit'          => <form-element-filter-validator>,
@@ -323,7 +323,7 @@ foreach (custom as $key => $value) {
 
 * Update user custom entity `UserApi::updateEntity($name, $value, $uid)` return `<bool>`
 ```
-$status = Pi::model('profile_custom', 'user')->update(
+$status = Pi::model('custom', 'user')->update(
     array('value' => $value),
     array(
         'field' => $name,
@@ -361,7 +361,7 @@ $status = Pi::model('custom', 'user')->delete(array('uid' => $uid));
 * Delete user custom entity `UserApi::deleteEntity($name, $uid)`
 return `<bool>`
 ```
-$status = Pi::model('profile_custom', 'user')->delete(
+$status = Pi::model('custom', 'user')->delete(
     array(
         'field' => $name,
         'uid'   => $uid,
@@ -511,11 +511,11 @@ switch ($action) {
     default:
         break;
 }
-$select = Pi::model('profile_field', 'user')->select()->where($where);
+$select = Pi::model('field', 'user')->select()->where($where);
 if ($columns) {
     $select->columns($columns);
 }
-$rowset = Pi::model('profile_field', 'user')->selectWith($select);
+$rowset = Pi::model('field', 'user')->selectWith($select);
 foreach ($rowset as $row) {
     $result[$row->name] = $row->toArray();
 }
