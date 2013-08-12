@@ -184,8 +184,8 @@ CREATE TABLE `{timeline}` (
 ```
 
 ### Custom profile fields by **user** module
-   * Load `profile` from `extra/user/config/user.php` if file available, otherwise
-   * Load `profile` from `module/user/config/user.php`
+   * Load `field` from `extra/user/config/user.php` if file available, otherwise
+   * Load `field` from `module/user/config/user.php`
 
 ## User module API
 
