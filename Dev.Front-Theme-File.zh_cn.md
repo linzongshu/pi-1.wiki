@@ -107,10 +107,33 @@ Pi系统的页面使用table布局，前台页面需要根据page-zone.phtml写l
     </tr>
 </table>
 ```
-根据以上page-zone模板代码，实际产生的后台效果
+根据以上page-zone模板代码，产生的后台dress up页效果如下图所示。
 ![page-zone](https://f.cloud.github.com/assets/3860758/661312/07df72ca-d72f-11e2-9ea7-bc1587d29018.jpg)
 
 ### layout-front.phtml
+在[Summary](https://github.com/pi-engine/pi/wiki/Dev.Front-Summary.zh_cn#%E9%A1%B5%E9%9D%A2%E7%BB%93%E6%9E%84)中介绍过Pi系统的前台页面结构，layout-front.phtml模板就是用来生成前台页面的模板。<br>
+前台页面主要分为顶部、导航、页面主体、底部四个部分。
+
+1. 顶部<br>
+一般采用静态html方式写死
+2. 导航
+ * 菜单
+     * 代码：`$navigation = $this->nav('front')`，`echo $navigation->menu()`
+     * 后台操作： **Operation->System->Navigations** ，导航可在后台维护
+ * 面包屑
+     * 代码：`$navigation->breadcrumbs()`
+     * 实现方式：后端控制，前台判断是否输出，有则输出，没有就不输出。
+3. 页面主体
+ * 模块内容
+     * 后台Controller和Action控制程序中通过以下语句设定前台模块模板，`$this->view()->setTemplate({name})`
+     * 模块程序通过以下语句给模板设置值`$this->view()->assign(array('title' => $title))`。前台模板可以调用$title这个变量，调试这个变量使用`d($title);`
+     * 模块模板文件路径：`{module name}/template/front/{controller}-{action}.phtml`。如果模块的模板名字是{controller}-{action}.phtml规范的话，则可以不用调用setTemplate这个方法，程序自动去调用指定的模块。
+ * 区块内容
+     * 代码：`$blocks = $this->blocks();`，$blocks就是这个页面所有的区块数组。
+     * 区块模板文件路径：`{theme name}/template/block.phtml`。通过循环$blocks，block.phmtl每次引入，区块模板里面的$block变量就能读出当前区块的数据，并渲染内容。
+4. 底部<br>
+底部一般采用静态html写死。如果想动态维护，也可以做成静态区块。
+
 ```
 <?php
   <!-- load translate file --> 
@@ -190,36 +213,6 @@ Pi系统的页面使用table布局，前台页面需要根据page-zone.phtml写l
 </body>
 </html>
 ```
-* 组成
-  1. 顶部
-  1. 导航
-     * 菜单
-     * 面包屑
-  1. 页面内容
-     * 模块内容
-     * 区块内容
-  1. 底部
-* 程序
-  1. 顶部一般在一个主题下是写死的，静态html。
-  1. 导航
-     * 菜单
-         * 代码：`$navigation = $this->nav('front')`，`echo $navigation->menu()`
-         * 后台操作： **Operation->System->Navigations** ，导航可维护。
-     * 面包屑：`$navigation->breadcrumbs()`，后台控制，前台判断是否输出，有则输出，没有就不输出。
-  1. 页面内容
-     * 模块
-         * 后台ControllerAction控制程序中通过以下语句设定模块前台模板`$this->view()->setTemplate({name})`<br>
-模块模板文件路径：`{module name}/template/front/{controller}-{action}.phtml`。如果模块的模板名字是{controller}-{action}.phtml规范的话，则可以不用调用setTemplate这个方法，程序自动去调用指定的模块。 
-         * 模块程序通过以下语句给模板设置值`$this->view()->assign(array('title' => $title))`<br>
-前台模板就可以调用$title这个变量，调试这个变量使用`d($title);`。 
-         * 最后模块所使用的模板生成了模块内容。
-     * 区块
-         * 代码：`$blocks = $this->blocks();`，$blocks就是这个页面所有的区块数组。
-         * 模板路径：`{theme name}/template/block.phtml`。通过循环$blocks，block.phmtl每次引入，区块模板里面的$block变量就能读出当前区块的数据，并渲染内容。 
-     * 拖拽 （dress up）
-         * 后台： **Setting->Page->Pages->Dress up**
-         * 如果没有找到相应的页面的话，可以通过新增页面，输入ControllerAction指定需要拖拽控制的页面。
-  1. 底部一般写死，静态html，当然如果想动态维护，也可以做成静态区块。
 
 ### block.phtml
 ```
@@ -304,10 +297,12 @@ Pi系统的页面使用table布局，前台页面需要根据page-zone.phtml写l
     </ul>
 </div>
 ```
-引用：`$this->paginationControl($paginator, 'sliding', 'paginator.phtml', array('class' => 'pagination-centered'))`。第四个参数可选，如果有值，就是给模板赋值一个类。 
+引用方法：`$this->paginationControl($paginator, 'sliding', 'paginator.phtml', array('class' => 'pagination-centered'))`<br>
+第四个参数可选，如果有值，就是给模板赋值一个类。 
 
 ### layout-simple.phtml
-如果一个页面不需要拖拽功能，或者说没有区块概念，后台程序`$this->view()->setLayout('layout-simple')`设置layout模板
+如果一个页面不需要拖拽功能，或者说没有区块概念，则可以使用这个模板。<br>
+在后端程序中使用`$this->view()->setLayout('layout-simple')`设置layout模板。
 
 ### error-404.phtml
 ### error-denied.phtml
@@ -320,9 +315,7 @@ Pi系统的页面使用table布局，前台页面需要根据page-zone.phtml写l
 ```
 
 ###  layout-admin.phtml
-
 一般开发者开发的都是前台主题，如果后台主题想定制，可以增加这个模板，然后在后台设置。
 
 ###  asset/css/style.css
-
 每个主题必须有个样式文件，控制一个主题下的风格。详细介绍参照[css](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS)。
