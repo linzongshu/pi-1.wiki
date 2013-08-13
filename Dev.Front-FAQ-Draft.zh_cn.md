@@ -62,3 +62,6 @@
 ```
 
 1. 多主题多模块系统共存。
+1. 什么是dress up
+ * 后台： **Setting->Page->Pages->Dress up**
+ * 如果没有找到相应的页面的话，可以通过新增页面，输入ControllerAction指定需要拖拽控制的页面。
