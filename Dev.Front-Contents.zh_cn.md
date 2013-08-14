@@ -3,8 +3,6 @@
 ### 主题开发
  1. [概念及组成](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Concept-and-Compose.zh_cn)
  1. [文件结构及文件说明](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-File.zh_cn)
-    * [文件结构](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-File.zh_cn#1-file-structure)
-    * [文件说明](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-File.zh_cn#2-file-description)
  1. [高级功能](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Advance.zh_cn)
     * [主题继承](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Advance.zh_cn#1-%E4%B8%BB%E9%A2%98%E7%BB%A7%E6%89%BF)
     * [覆盖模块模板](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-Advance.zh_cn#2-%E8%A6%86%E7%9B%96%E6%A8%A1%E5%9D%97%E6%A8%A1%E6%9D%BF)
@@ -18,7 +16,12 @@
  1. [概念及组成](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Concept-and-Compose.zh_cn)
  1. [文件结构以及文件说明](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-File.zh_cn)
  1. [高级功能](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Advance.zh_cn)
+    * [模块模板制作](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Advance.zh_cn#1-%E6%A8%A1%E5%9D%97%E6%A8%A1%E6%9D%BF)
+    * [区块模板制作](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Advance.zh_cn#2-%E5%8C%BA%E5%9D%97%E6%A8%A1%E6%9D%BF)
+    * [Carousel widget定制](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Advance.zh_cn#3-carousel-widget%E5%AE%9A%E5%88%B6)
  1. [Step By Step](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Step-By-Step.zh_cn)
+    * [模块模板](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Step-By-Step.zh_cn#1-%E6%A8%A1%E5%9D%97%E6%A8%A1%E6%9D%BF)
+    * [区块模板](https://github.com/pi-engine/pi/wiki/Dev.Front-Module-Step-By-Step.zh_cn#2-%E5%8C%BA%E5%9D%97%E6%A8%A1%E6%9D%BF)
 
 ### 前端代码规范
  1. [css 代码规范](https://github.com/pi-engine/pi/wiki/Dev.Coding-Standard-CSS.zh_cn)
