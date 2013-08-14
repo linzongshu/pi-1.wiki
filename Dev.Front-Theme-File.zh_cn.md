@@ -215,20 +215,9 @@ Pi系统的页面使用table布局，前台页面需要根据page-zone.phtml写l
 ```
 
 ### block.phtml
-```
-<div id="block-<?php echo $block['name']; ?>" class="block">
-  <div class="block-header">
-    <?php if ($block['subline']) { ?>
-    <div class="block-header-subline"></div>
-    <?php } ?>
-    <h4 class="block-header-title"><?php echo $block['title']; ?></h4>
-  <div>
-  <div class="block-body">
-    <?php echo $block['content']; ?>
-  </div>
-</div>
-```
-* 组成
+Pi系统的页面布局是模块+区块的形式，模块主要负责主体内容的显示，区块用于展示跟这个模块相关的或者其他信息。<br>
+block.phtml是区块的模板，可以在主题下进行定制，根据实际项目需求，实现不同的区块。<br>
+下面展示的是一个默认的区块样式。
 <pre>
  &lt;!-- Block structure --&gt; 
  ----------------------------------------------
@@ -245,8 +234,20 @@ Pi系统的页面使用table布局，前台页面需要根据page-zone.phtml写l
  |                                             |
  -----------------------------------------------
 </pre>
-* 代码：区块模板代码，在不同的主题下可以进行定制，可以根据项目需求，实现不同的区块。 
-* 多个：一个主题可同时存在多个block模板，如block-noheader.phtml，block-tab.phtml，然后针对不同的区域引用不同的区块模板，以实现样式多样性。
+```
+<div id="block-<?php echo $block['name']; ?>" class="block">
+  <div class="block-header">
+    <?php if ($block['subline']) { ?>
+    <div class="block-header-subline"></div>
+    <?php } ?>
+    <h4 class="block-header-title"><?php echo $block['title']; ?></h4>
+  <div>
+  <div class="block-body">
+    <?php echo $block['content']; ?>
+  </div>
+</div>
+```
+**注意** ：一个主题可同时存在多个block模板，如block-noheader.phtml，block-tab.phtml，然后针对不同的区域引用不同的区块模板，以实现样式多样性。下面是引用不同区块模板的示例代码。
 ```
 <?php if(isset($blocks['2'])) { ?>
 <div class="pi-zone-2">
@@ -265,6 +266,7 @@ Pi系统的页面使用table布局，前台页面需要根据page-zone.phtml写l
 ```
 
 ### paginator.phtml
+paginator.phtml是分页显示模板。
 ```
 <?php if ($this->pageCount <= 1) { return; } ?>
 <div class="pagination<?php if (!empty($class)) { echo ' ' . $class; } ?>">
