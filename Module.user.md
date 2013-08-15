@@ -26,12 +26,12 @@ CREATE TABLE `{account}` (
   `email`           varchar(64)     NOT NULL,
   `name`            varchar(255)    NOT NULL,
 
-  `active`          tinyint(1)      unsigned NOT NULL default '0',
+  `active`          tinyint(1)      NOT NULL default '0',
 
-  `time_created`    int(10)         unsigned NOT NULL default '0',
-  `time_activated`  int(10)         unsigned NOT NULL default '0',
-  `time_disabled`   int(10)         unsigned NOT NULL default '0',
-  `time_deleted`    int(10)         unsigned NOT NULL default '0',
+  `time_created`    int(10)             unsigned NOT NULL default '0',
+  `time_activated`  int(10)             unsigned NOT NULL default '0',
+  `time_disabled`   int(10)             unsigned NOT NULL default '0',
+  `time_deleted`    int(10)             unsigned NOT NULL default '0',
 
   PRIMARY KEY  (`id`),
   UNIQUE KEY `identity` (`identity`),
@@ -207,19 +207,20 @@ CREATE TABLE `{log}` (
   KEY (`uid`)
 );
 
-# ------------------------------------------------------
-
 # user custom contents
-CREATE TABLE `{repo}` (
+CREATE TABLE `{data}` (
   `id`              int(10)         unsigned    NOT NULL    auto_increment,
   `uid`             int(10)         unsigned    NOT NULL default '0',
   `module`          varchar(64)     NOT NULL    default '',
-  `type`            varchar(64)     NOT NULL    default '',
+  `name`            varchar(64)     NOT NULL,
+  `time`            int(10)         unsigned    NOT NULL default '0',
   `content`         text,
 
   PRIMARY KEY  (`id`),
   UNIQUE KEY `user_content` (`uid`, `module`, `type`)
 );
+
+# ------------------------------------------------------
 
 # user-role links for regular
 CREATE TABLE `{role}` (
@@ -236,7 +237,6 @@ CREATE TABLE `{role}` (
 
 
 ***
-
 
 # User module API design
 
