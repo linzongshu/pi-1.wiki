@@ -1,7 +1,7 @@
 1 Play with default
 ----------
 首先，开发者可以尝试修改default theme中的部分代码并查看效果，来了解主题包内各个文件的作用范围。Default theme存放在`usr/theme/default`目录下。<br>
-需要了解主题包内的目录结构，[请点击这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#file-structure)。
+需要了解主题包内的目录结构，[请点击这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#1-file-structure)。
 ### 修改CSS文件
 Default theme的`asset/css`文件夹内包含了style.css，admin.css，front.css三个样式文件。<br>
 其中，style.css包含了前后台公用的样式组件；front.css是前台模板样式，admin.css是后台模板样式。
@@ -80,7 +80,7 @@ if ('production' == Pi::environment()) {
 -----------------
 在了解了主题包内各个文件的作用之后，可以尝试自己制作一个主题。
 ### 创建主题包
-在此我们尝试制作一个名为twelve的主题包。首先，需要创建主题包所必须的目录及文件。文件目录及必须文件请参考[这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#file-structure)。<br>
+在此我们尝试制作一个名为twelve的主题包。首先，需要创建主题包所必须的目录及文件。文件目录及必须文件请参考[这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-file.zh_cn#1-file-structure)。<br>
 创建好目录结构之后，可以开始创建各个必须的文件。<br>
 **注意：** 文件夹名只能包含字母和数字。
 
@@ -232,7 +232,7 @@ $blocks = $this->blocks();
 
 ### 其他
 在`template`文件夹内创建layout-simple.phtml，layout-style.phtml，layout-content.phtml，paginator.phtml文件。<br>
-对于这几个layout模板，在`theme/defualt/config.php`都有对应的简单说明，或查看[这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-File.zh_cn#file-description)。
+对于这几个layout模板，在`theme/defualt/config.php`都有对应的简单说明，或查看[这里](https://github.com/pi-engine/pi/wiki/Dev.Front-Theme-File.zh_cn#2-file-description)。
 
 ### 安装主题
 创建完以上文件之后，就可以安装应用该主题查看效果了。<br>
