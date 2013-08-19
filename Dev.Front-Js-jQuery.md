@@ -2,7 +2,7 @@
 ```
 (function($) {
     var options;
-    var App = {
+    var app = {
         init: function() {
             this.cacheElements();
             this.bindEvents();
