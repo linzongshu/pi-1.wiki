@@ -42,6 +42,6 @@
     this.moduleIndex = function(opts) {
         options = opts || {};
         app.init();
-    };
+    }
 })(jQuery);
 ```
