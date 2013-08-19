@@ -19,10 +19,10 @@
         bindEvents: function() {
             // event delegate
             this.$el.on('clik', '.xx', $.proxy(this.submit, this));
+            this.$el.on('clik', '.js-get', $.proxy(this.getUsername, this));
 
             // bind event to current element
             this.$main.on('click', $.proxy(this.toggle, this));
-            this.$el.on('clik', '.js-get', $.proxy(this.getUsername, this));
             ...
         },
         render: function() {
