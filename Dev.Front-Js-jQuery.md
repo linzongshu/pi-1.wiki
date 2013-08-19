@@ -22,6 +22,7 @@
 
             // bind event to current element
             this.$main.on('click', $.proxy(this.toggle, this));
+            this.$el.on('clik', '.js-get', $.proxy(this.getUsername, this));
             ...
         },
         render: function() {
@@ -30,6 +31,11 @@
         },
         toggle: function() {
             this.$main.toggleClass('hide');
+        },
+        getUsername: function() {
+             var self = this;
+             $.getJSON('url').done(function() {
+             });
         }
         ...
     }
