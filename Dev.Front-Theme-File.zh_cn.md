@@ -24,6 +24,8 @@ template/layout-front.phtml       （区块功能，配合后台实现拖拽功�
 template/layout-simple.phtml      （只有模块内容，没有区块功能）
 template/layout-style.phtml       （带有样式的简单内容输出模板）
 template/layout-content.phtml     （不带样式的简单内容输出模板）
+template/block.phtml              （区块模板）
+template/page-zone.phtml          （页面布局模板）
 template/paginator.phtml          （分页显示模板）
 template/error.phtml              （错误模板）
 template/error-404.phtml          （404模板）
