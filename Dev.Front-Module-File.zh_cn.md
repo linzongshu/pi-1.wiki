@@ -152,7 +152,8 @@ return array(
 ```
 **注意** ：
 
-1. 开发模块的时候，可以先安装模块，在开发过程中，如果新增或修改了内容，涉及到配置文件的修改，比如增加一个区块，修改导航等，都要在后台 **Operation->System->Modules->Installed** 已安装列表点击对应模块的update操作，更改才能生效。如果是产品模式下，必须要修改了版本号才能update生效。
+1. 开发模块的时候，可以先安装模块，在开发过程中，如果新增或修改了内容，涉及到配置文件的修改，比如增加一个区块，修改导航等，都要在后台 **Operation->System->Modules->Installed** 已安装列表点击对应模块的update操作，更改才能生效。如果是产品模式下，必须要修改了版本号才能update生效。<br>
+**注意** ：产品模式指`var/config/engine.php`文件中`'environment' => 'production'`
 2. 新增了配置文件后需要在module.php中添加相应的属性，例如添加了navigation.php和block.php后，需要在module.php中添加如下代码。
 ```
 <? php
@@ -170,7 +171,7 @@ return array(
 
 #### navigation.php
 navigation.php定义了模块导航中的项目以及其属性。<br>
-导航分为前后台导航，每个导航可选的属性有label，route，controller，action，visible，pages。模块安装后，会在数据库的core_navigation_node表中生成对应的记录。
+导航包括前后台导航，每个导航项的可选属性有label，route，controller，action，visible，pages。模块安装后，会在数据库的core_navigation_node表中生成对应的记录。
 
 **front**<br>
 前台导航手动渲染方法：`$this->navigation('{module name}-front',array(...))->render()`<br>
@@ -178,7 +179,7 @@ navigation.php定义了模块导航中的项目以及其属性。<br>
 **注意** ：模块前台导航会多一个uri属性，可以直接写成绝对路径。
 
 **admin**<br>
-后台导航是自动在后台渲染，它是供模块后台管理程序的使用。管理某个模块的时候，程序会自动创建模块导航，但是后台界面上，只会显示一级导航。
+后台导航是自动在后台渲染，它是供模块后台管理程序的使用。管理某个模块的时候，程序会自动创建模块导航，需要注意的是后台界面上，只会显示一级导航。
 ```
 <? php
 return array(
