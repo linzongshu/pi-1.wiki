@@ -304,7 +304,7 @@ paginator.phtml是分页显示模板。
 
 ### layout-simple.phtml
 如果一个页面不需要拖拽功能，或者说没有区块概念，则可以使用这个模板。<br>
-在后端程序中使用`$this->view()->setLayout('layout-simple')`设置layout模板。
+在后端程序中应用模板时，使用语句`$this->view()->setLayout('layout-simple')`设置layout模板。
 
 ### error-404.phtml
 ### error-denied.phtml
