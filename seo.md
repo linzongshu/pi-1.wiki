@@ -103,32 +103,42 @@ This is good example code for H1 title on your PI theme :
 <h1><a href="<?php echo Pi::url('www'); ?>" title="<?php echo $this->escape($sitename); ?>"><?php echo $this->escape($sitename); ?></a></h1>
 ```
 
-Step 10: Images
+Step 10: Keywords Consistency 
+----------------
+Use same Keywords on Title , Meta Description and H tags, For example :
+
+**Title** : Pi Engine for web and mobile
+**Meta Description** : Pi Engine is a role oriented application development engine for web and mobile
+**H1** : Pi Engine , **H2** : web , **H2** : mobile
+
+At this example **Pi Engine** , **web** and **mobile** are Consistency Keywords
+
+Step 11: Images
 ----------------
 All of your images should be full url and alt tage by text (alt="Image Title")
 ```
 <img src="" alt="" />
 ```
 
-Step 11: Blog
+Step 12: Blog
 ----------------
 It good if your website have blog. you can use PI modules ( rename artilce or news modules ) or use other blog services, your blog URL should be one of this link types :
 * 1- http://blog.yourwebsite.com
 * 2- http://www.yourwebsite.com/blog ( Supported by PI cloned modules )
 
-Step 12: Favicon
+Step 13: Favicon
 ----------------
 Your website need favicon.ico, Use PI favicon.ico of build your favicon.ico
 
-Step 13: 404 Error Page
+Step 14: 404 Error Page
 ----------------
 Your PI website have  404 Error Page , You can customize it on your theme
 
-Step 14: Microformats
+Step 15: Microformats
 ----------------
 Use Microformats on your theme and content, read more on : https://en.wikipedia.org/wiki/Microformat
 
-Step 15: Dublin Core
+Step 16: Dublin Core
 ----------------
 You can add Dublin Core tags on your website head, sample codes are :
 ```
@@ -143,7 +153,7 @@ You can add Dublin Core tags on your website head, sample codes are :
     <link rel="DC.relation" hreflang="<?php echo $locale; ?>" href="<?php echo Pi::url('www'); ?>">
 ```
 
-Step 16: GEO tags
+Step 17: GEO tags
 ----------------
 You can add your GEO tags, find your position by google map. 
 
@@ -154,7 +164,7 @@ You can add your GEO tags, find your position by google map.
     <meta name="geo.region" content="US">
 ```
 
-Step 17: Apple icons
+Step 18: Apple icons
 ----------------
 Build your apple icons and put theme on your theme image folder and use this code, You need 4 icons by this names and size
 * touch-icon-iphone.png 57x57
@@ -169,17 +179,36 @@ Build your apple icons and put theme on your theme image folder and use this cod
 <link rel="apple-touch-icon" sizes="144x144" href="<?php echo $this->assetTheme('image/touch-icon-ipad-retina.png'); ?>" />
 ```
 
-Step 18: W3C Validity
+Step 19: Meta Viewport Tag
+----------------
+Make sure your theme head have Meta Viewport Tag
+```
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+```
+
+Step 20: Mobile CSS
+----------------
+Your need mobile support css, PI bootstrap support it, if you use bootstrap on your theme just use :
+```
+$this->bootstrap('css/bootstrap-responsive.min.css');
+```
+If you need custom css file you can add it by same code :
+```
+$this->css(
+    $this->assetTheme('mobile.css'),
+    array('media' => "only screen and (max-width: 768px)")
+);
+
+```
+
+Step 21: W3C Validity
 ----------------
 Valid your website on : http://validator.w3.org
 
-Step 19: Google Analytics
+Step 22: Google Analytics
 ----------------
 Build Google Analytics account and put your ID on PI General setting -> GA account option
 
-Step 20: Google Webmaster
+Step 23: Google Webmaster
 ----------------
 Build Google Webmaster account and verify it on your website
-
-
-
