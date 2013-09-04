@@ -107,9 +107,9 @@ Step 10: Keywords Consistency
 ----------------
 Use same Keywords on Title , Meta Description and H tags, For example :
 
-**Title** : Pi Engine for web and mobile
-**Meta Description** : Pi Engine is a role oriented application development engine for web and mobile
-**H1** : Pi Engine , **H2** : web , **H2** : mobile
+* **Title** : Pi Engine for web and mobile
+* **Meta Description** : Pi Engine is a role oriented application development engine for web and mobile
+* **H1** : Pi Engine , **H2** : web , **H2** : mobile
 
 At this example **Pi Engine** , **web** and **mobile** are Consistency Keywords
 
