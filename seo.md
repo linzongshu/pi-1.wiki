@@ -97,7 +97,7 @@ You should use H1 to H6 tags on your website. its very important.
 This is good example code for H1 title on your PI theme :
 ```
 <h1><a href="<?php echo Pi::url('www'); ?>" title="<?php echo $this->escape($sitename); ?>"><?php echo $this->escape($sitename); ?></a></h1>
-``` 
+```
 **5- Images**
 All of your images should be full url and alt tage by text (alt="Image Title")
 ```
@@ -131,27 +131,30 @@ You can add Dublin Core tags on your website head, sample codes are :
     <link rel="DC.relation" href="<?php echo Pi::url('www'); ?>">
     <link rel="DC.relation" hreflang="<?php echo $locale; ?>" href="<?php echo Pi::url('www'); ?>">
 ```
+
 **11- GEO tags**
 You can add your GEO tags, find your position by google map. 
+
 ```
     <meta name="ICBM" content="35.717598; 51.42109">
     <meta name="geo.position" content="35.717598; 51.42109">
     <meta name="geo.placename" content="YOUR_Address">
     <meta name="geo.region" content="US">
 ```
+
 **12- Apple icons**
 Build your apple icons and put theme on your theme image folder and use this code, You need 4 icons by this names and size
 * touch-icon-iphone.png 57x57
 * touch-icon-ipad.png 72x72
 * touch-icon-iphone-retina.png 114x114
 * touch-icon-ipad-retina.png 114x114
+
 ```
 <link rel="apple-touch-icon" href="<?php echo $this->assetTheme('image/touch-icon-iphone.png'); ?>" />
 <link rel="apple-touch-icon" sizes="72x72" href="<?php echo $this->assetTheme('image/touch-icon-ipad.png'); ?>" />
 <link rel="apple-touch-icon" sizes="114x114" href="<?php echo $this->assetTheme('image/touch-icon-iphone-retina.png'); ?>" />
 <link rel="apple-touch-icon" sizes="144x144" href="<?php echo $this->assetTheme('image/touch-icon-ipad-retina.png'); ?>" />
 ```
-
 
 Step 4: SEO tools
 ----------------
