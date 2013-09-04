@@ -1,6 +1,6 @@
 After setup new PI website, Improve SEO parameters are important, before start work on your website SEO, you should know improve SEO on Google and other search engines , required weeks and months. 
 
-You improve your website SEO for help to search engines to make better result for users, you must improve your services on your website for your users. 
+You improve your website SEO for help to search engines to make better result for users, you must improve your services on your website for your users. Your added contents is important parameter on SEO, You must add new content and don't copy other website contents on your website, However add new contents by Specified Harmony 
 
 Now We Recommend some settings and options for improve your SEO on PI websites 
 
