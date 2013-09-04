@@ -134,8 +134,8 @@ You can add Dublin Core tags on your website head, sample codes are :
 ```
     <meta property="dc:title" lang="<?php echo $locale; ?>" content="YOUR_HOMEPAGE_TITLE">
     <meta property="dc:publisher" content="<?php echo $this->escape($sitename); ?>">
-    <meta property="dc:subject" lang="fa" content="<?php echo $this->escape($slogan); ?>">
-    <meta property="dc:description" lang="fa" content="<?php echo echo $this->meta('description');; ?>">
+    <meta property="dc:subject" lang="<?php echo $locale; ?>" content="<?php echo $this->escape($slogan); ?>">
+    <meta property="dc:description" lang="<?php echo $locale; ?>" content="<?php echo echo $this->meta('description');; ?>">
     <meta property="dc:type" content="Text">
     <meta property="dc:language" content="<?php echo $locale; ?>">
      
