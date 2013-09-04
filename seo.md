@@ -47,7 +47,6 @@ Disallow: /asset/
 Disallow: /script/
 Disallow: /static/
 Disallow: /upload/
-Disallow: /sms/json/
 
 User-agent: Mediapartners-Google
 Allow: /
