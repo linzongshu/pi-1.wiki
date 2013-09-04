@@ -22,7 +22,7 @@ Make account by your name on LinkedIn, Pinterest, Delicious, Youtube is importan
 
 Step 2: SEO Basics
 ----------------
-**1- WWW Resolve  **
+**1- WWW Resolve**
 Your website with and without www should redirects to the same page. Edit and add this lines on your PI .htaccess 
 ```
 # Set Pi application environment, valid values: production, debug, development
@@ -34,10 +34,10 @@ RewriteEngine On
 RewriteCond %{HTTP_HOST} !^www\.YOURWEBSITE\.com$ [NC]
 RewriteRule ^(.*)$ http://www.YOURWEBSITE.com/$1 [R=301,L]
 ```
-**2- URL Rewrite **
+**2- URL Rewrite**
 Pi support this option, Just enjoy it
 
-**3- robots.txt **
+**3- robots.txt**
 Your should make robots.txt on your website root
 ```
 User-agent: *
