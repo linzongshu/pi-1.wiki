@@ -20,9 +20,8 @@ Make google account by your domain name ( or domain name and some change like : 
 **Others**
 Make account by your name on LinkedIn, Pinterest, Delicious, Youtube is important.
 
-Step 2: SEO Basics
+Step 2: WWW Resolve
 ----------------
-**1- WWW Resolve**
 Your website with and without www should redirects to the same page. Edit and add this lines on your PI .htaccess 
 ```
 # Set Pi application environment, valid values: production, debug, development
@@ -34,11 +33,15 @@ RewriteEngine On
 RewriteCond %{HTTP_HOST} !^www\.YOURWEBSITE\.com$ [NC]
 RewriteRule ^(.*)$ http://www.YOURWEBSITE.com/$1 [R=301,L]
 ```
-**2- URL Rewrite**
+
+Step 3: URL Rewrite
+----------------
 Pi support this option, Just enjoy it
 
-**3- robots.txt**
+Step 4: robots.txt
+----------------
 Your should make robots.txt on your website root
+
 ```
 User-agent: *
 Disallow: /cgi-bin/
@@ -64,30 +67,31 @@ Sitemap: http://www.YOURWEBSITELINK.com/sitemap.xml
 ```
 Link to your sitemap.xml on your robots.txt is important
 
-**4- XML Sitemap**
+Step 5: XML Sitemap
+----------------
 You should make sitemap.xml for your website and put it on your website root. and your sitemap link should be : http://www.YOURWEBSITELINK.com/sitemap.xml
 For build sitemap you can use some methods:
 * Build it manual 
 * Use sitemap module on PI
 * Use online service for build it
 
-**5- Underscores in the URLs**
-It very important than your website doesn't have any Underscores in the URLs
-
-Step 3: SEO Content
+Step 6: Title
 ----------------
-**1- Title**
 your title contains should be between 10 and 70 characters.
 
-**2- Meta Description**
+Step 7: Meta Description
+----------------
 your meta description contains should be between 70 and 160 characters (spaces included).
 
-**3- Meta Keywords**
+Step 8: Meta Keywords
+----------------
 Meta keywords are used to indicate keywords that are relevant to your website's content. Because search engine spammers have abused this tag, however, it provides little to no benefit to your search rankings.
 
 You can safely avoid the use of this tag for new web pages. For existing web pages, make sure the meta keywords do not appear to be spammy.
 
-**4- Headings**
+
+Step 9: Headings
+----------------
 You should use H1 to H6 tags on your website. its very important.
 * H1 : your h1 tag shuold be your website title by link to your index and used on all your website pages. just use one H1 tag
 * H2 : Add 4 or more h2 tage ( 4 h2 is good ) on your homepage
@@ -98,27 +102,34 @@ This is good example code for H1 title on your PI theme :
 ```
 <h1><a href="<?php echo Pi::url('www'); ?>" title="<?php echo $this->escape($sitename); ?>"><?php echo $this->escape($sitename); ?></a></h1>
 ```
-**5- Images**
+
+Step 10: Images
+----------------
 All of your images should be full url and alt tage by text (alt="Image Title")
 ```
 <img src="" alt="" />
 ```
 
-**6- Blog**
+Step 11: Blog
+----------------
 It good if your website have blog. you can use PI modules ( rename artilce or news modules ) or use other blog services, your blog URL should be one of this link types :
 * 1- http://blog.yourwebsite.com
 * 2- http://www.yourwebsite.com/blog ( Supported by PI cloned modules )
 
-**7- Favicon**
+Step 12: Favicon
+----------------
 Your website need favicon.ico, Use PI favicon.ico of build your favicon.ico
 
-**8-  404 Error Page**
+Step 13: 404 Error Page
+----------------
 Your PI website have  404 Error Page , You can customize it on your theme
 
-**9- Microformats**
+Step 14: Microformats
+----------------
 Use Microformats on your theme and content, read more on : https://en.wikipedia.org/wiki/Microformat
 
-**10- Dublin Core**
+Step 15: Dublin Core
+----------------
 You can add Dublin Core tags on your website head, sample codes are :
 ```
     <meta property="dc:title" lang="<?php echo $locale; ?>" content="YOUR_HOMEPAGE_TITLE">
@@ -132,7 +143,8 @@ You can add Dublin Core tags on your website head, sample codes are :
     <link rel="DC.relation" hreflang="<?php echo $locale; ?>" href="<?php echo Pi::url('www'); ?>">
 ```
 
-**11- GEO tags**
+Step 16: GEO tags
+----------------
 You can add your GEO tags, find your position by google map. 
 
 ```
@@ -142,7 +154,8 @@ You can add your GEO tags, find your position by google map.
     <meta name="geo.region" content="US">
 ```
 
-**12- Apple icons**
+Step 17: Apple icons
+----------------
 Build your apple icons and put theme on your theme image folder and use this code, You need 4 icons by this names and size
 * touch-icon-iphone.png 57x57
 * touch-icon-ipad.png 72x72
@@ -156,15 +169,16 @@ Build your apple icons and put theme on your theme image folder and use this cod
 <link rel="apple-touch-icon" sizes="144x144" href="<?php echo $this->assetTheme('image/touch-icon-ipad-retina.png'); ?>" />
 ```
 
-Step 4: SEO tools
+Step 18: W3C Validity
 ----------------
-**1- W3C Validity**
 Valid your website on : http://validator.w3.org
 
-**2- Google Analytics**
+Step 19: Google Analytics
+----------------
 Build Google Analytics account and put your ID on PI General setting -> GA account option
 
-**3- Google Webmaster**
+Step 20: Google Webmaster
+----------------
 Build Google Webmaster account and verify it on your website
 
 
