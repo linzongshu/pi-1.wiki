@@ -1,0 +1,169 @@
+After setup new PI website, Improve SEO parameters are important, before start work on your website SEO, you should know improve SEO on Google and other search engines , required weeks and months. 
+
+You improve your website SEO for help to search engines to make better result for users, you must improve your services on your website for your users. 
+
+Now We Recommend some settings and options for improve your SEO on PI websites 
+
+Step 1: Social Networks
+----------------
+You need create account on some Social Networks, And share all new updates on your official account, And add twitter / facebook / Google + share icon on all of your pages
+
+**Twitter**
+Create twitter account by your website info mail, and your domain name and twitter should be same, after it start twit all new updates on your account By page link and tag , And add your twitter account link on website footer.
+
+**Facebook**
+You should create page on facebook, Logout from your account and got to this page and build new page and user : https://www.facebook.com/pages/create/ , after register you should improve your account and change your account name to your domain. After that add your Facebook account link on website footer.
+
+**Google +**
+Make google account by your domain name ( or domain name and some change like : piengine.dev ) and start Google + , After that add your Google + account link on website footer.
+
+**Others**
+Make account by your name on LinkedIn, Pinterest, Delicious, Youtube is important.
+
+Step 2: SEO Basics
+----------------
+**1- WWW Resolve  **
+Your website with and without www should redirects to the same page. Edit and add this lines on your PI .htaccess 
+```
+# Set Pi application environment, valid values: production, debug, development
+#SetEnv APPLICATION_ENV production
+
+# Enable runtime rewriting engine
+RewriteEngine On
+
+RewriteCond %{HTTP_HOST} !^www\.YOURWEBSITE\.com$ [NC]
+RewriteRule ^(.*)$ http://www.YOURWEBSITE.com/$1 [R=301,L]
+```
+**2- URL Rewrite **
+Pi support this option, Just enjoy it
+
+**3- robots.txt **
+Your should make robots.txt on your website root
+```
+User-agent: *
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /asset/
+Disallow: /script/
+Disallow: /static/
+Disallow: /upload/
+Disallow: /sms/json/
+
+User-agent: Mediapartners-Google
+Allow: /
+ 
+User-agent: Adsbot-Google
+Allow: /
+ 
+User-agent: Googlebot-Image
+Allow: /
+ 
+User-agent: Googlebot-Mobile
+Allow: /
+ 
+Sitemap: http://www.YOURWEBSITELINK.com/sitemap.xml
+```
+Link to your sitemap.xml on your robots.txt is important
+
+**4- XML Sitemap**
+You should make sitemap.xml for your website and put it on your website root. and your sitemap link should be : http://www.YOURWEBSITELINK.com/sitemap.xml
+For build sitemap you can use some methods:
+* Build it manual 
+* Use sitemap module on PI
+* Use online service for build it
+
+**5- Underscores in the URLs**
+It very important than your website doesn't have any Underscores in the URLs
+
+Step 3: SEO Content
+----------------
+**1- Title**
+your title contains should be between 10 and 70 characters.
+
+**2- Meta Description**
+your meta description contains should be between 70 and 160 characters (spaces included).
+
+**3- Meta Keywords**
+Meta keywords are used to indicate keywords that are relevant to your website's content. Because search engine spammers have abused this tag, however, it provides little to no benefit to your search rankings.
+
+You can safely avoid the use of this tag for new web pages. For existing web pages, make sure the meta keywords do not appear to be spammy.
+
+**4- Headings**
+You should use H1 to H6 tags on your website. its very important.
+* H1 : your h1 tag shuold be your website title by link to your index and used on all your website pages. just use one H1 tag
+* H2 : Add 4 or more h2 tage ( 4 h2 is good ) on your homepage
+* h3 : You need about 10 h3 tags on your homepage
+* H4, H5, H6 : After add H1, H2, H3 tags, if you have more important titles use H4 to H6 tags
+
+This is good example code for H1 title on your PI theme :
+```
+<h1><a href="<?php echo Pi::url('www'); ?>" title="<?php echo $this->escape($sitename); ?>"><?php echo $this->escape($sitename); ?></a></h1>
+``` 
+**5- Images**
+All of your images should be full url and alt tage by text (alt="Image Title")
+```
+<img src="" alt="" />
+```
+
+**6- Blog**
+It good if your website have blog. you can use PI modules ( rename artilce or news modules ) or use other blog services, your blog URL should be one of this link types :
+* 1- http://blog.yourwebsite.com
+* 2- http://www.yourwebsite.com/blog ( Supported by PI cloned modules )
+
+**7- Favicon**
+Your website need favicon.ico, Use PI favicon.ico of build your favicon.ico
+
+**8-  404 Error Page**
+Your PI website have  404 Error Page , You can customize it on your theme
+
+**9- Microformats**
+Use Microformats on your theme and content, read more on : https://en.wikipedia.org/wiki/Microformat
+
+**10- Dublin Core**
+You can add Dublin Core tags on your website head, sample codes are :
+```
+    <meta property="dc:title" lang="<?php echo $locale; ?>" content="YOUR_HOMEPAGE_TITLE">
+    <meta property="dc:publisher" content="<?php echo $this->escape($sitename); ?>">
+    <meta property="dc:subject" lang="fa" content="<?php echo $this->escape($slogan); ?>">
+    <meta property="dc:description" lang="fa" content="<?php echo echo $this->meta('description');; ?>">
+    <meta property="dc:type" content="Text">
+    <meta property="dc:language" content="<?php echo $locale; ?>">
+     
+    <link rel="DC.relation" href="<?php echo Pi::url('www'); ?>">
+    <link rel="DC.relation" hreflang="<?php echo $locale; ?>" href="<?php echo Pi::url('www'); ?>">
+```
+**11- GEO tags**
+You can add your GEO tags, find your position by google map. 
+```
+    <meta name="ICBM" content="35.717598; 51.42109">
+    <meta name="geo.position" content="35.717598; 51.42109">
+    <meta name="geo.placename" content="YOUR_Address">
+    <meta name="geo.region" content="US">
+```
+**12- Apple icons**
+Build your apple icons and put theme on your theme image folder and use this code, You need 4 icons by this names and size
+* touch-icon-iphone.png 57x57
+* touch-icon-ipad.png 72x72
+* touch-icon-iphone-retina.png 114x114
+* touch-icon-ipad-retina.png 114x114
+```
+<link rel="apple-touch-icon" href="<?php echo $this->assetTheme('image/touch-icon-iphone.png'); ?>" />
+<link rel="apple-touch-icon" sizes="72x72" href="<?php echo $this->assetTheme('image/touch-icon-ipad.png'); ?>" />
+<link rel="apple-touch-icon" sizes="114x114" href="<?php echo $this->assetTheme('image/touch-icon-iphone-retina.png'); ?>" />
+<link rel="apple-touch-icon" sizes="144x144" href="<?php echo $this->assetTheme('image/touch-icon-ipad-retina.png'); ?>" />
+```
+
+
+Step 4: SEO tools
+----------------
+**1- W3C Validity**
+Valid your website on : http://validator.w3.org
+
+**2- Google Analytics**
+Build Google Analytics account and put your ID on PI General setting -> GA account option
+
+**3- Google Webmaster**
+Build Google Webmaster account and verify it on your website
+
+
+
