@@ -189,6 +189,7 @@ Step 17: GEO tags
 You can add your GEO tags, find your position by google map. 
 
 ```
+// Geospatial information
 $this->headMeta('YOUR_Latitude; YOUR_Longitude', 'ICBM');
 $this->headMeta('YOUR_Latitude; YOUR_Longitude', 'geo.position');
 $this->headMeta('YOUR_Address', 'geo.placename');
