@@ -40,7 +40,7 @@ Pi support this option, Just enjoy it
 
 Step 4: robots.txt
 ----------------
-Your should make robots.txt on your website root
+Primary robots.txt available on your installed PI, you just need update it by your needed Allow and Disallow parts , here you can see example by link to sitemap XML
 
 ```
 User-agent: *
@@ -65,7 +65,9 @@ Allow: /
  
 Sitemap: http://www.YOURWEBSITELINK.com/sitemap.xml
 ```
-Link to your sitemap.xml on your robots.txt is important
+Link to your sitemap.xml on your robots.txt is very important And after install Pi and make first sitemap.xml, you should update your robots.txt.
+
+You can also check google robots.txt : google.com/robots.txt
 
 Step 5: XML Sitemap
 ----------------
