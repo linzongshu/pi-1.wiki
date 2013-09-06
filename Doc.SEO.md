@@ -67,7 +67,7 @@ Sitemap: http://www.YOURWEBSITELINK.com/sitemap.xml
 ```
 Link to your sitemap.xml on your robots.txt is very important And after install Pi and make first sitemap.xml, you should update your robots.txt.
 
-You can also check google robots.txt : google.com/robots.txt
+You can also check google robots.txt : http://www.google.com/robots.txt
 
 Step 5: XML Sitemap
 ----------------
