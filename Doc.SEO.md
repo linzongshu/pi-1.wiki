@@ -95,10 +95,10 @@ You can safely avoid the use of this tag for new web pages. For existing web pag
 Step 9: Headings
 ----------------
 You should use H1 to H6 tags on your website. its very important.
-* H1 : your h1 tag shuold be your website title by link to your index and used on all your website pages. just use one H1 tag
-* H2 : Add 4 or more h2 tage ( 4 h2 is good ) on your homepage
-* h3 : You need about 10 h3 tags on your homepage
-* H4, H5, H6 : After add H1, H2, H3 tags, if you have more important titles use H4 to H6 tags
+* **H1** : your h1 tag should be your website title by link to your homepage and used on all your website pages. just use one H1 tag in each page and put it in header
+* **H2** : Add 4 or more h2 tag ( 4 h2 is good ) on your homepage
+* **h3** : You need about 8-10 h3 tags on your homepage
+* **H4, H5, H6** : After add H1, H2, H3 tags, if you have more important titles use H4 to H6 tags
 
 This is good example code for H1 title on your PI theme :
 ```
