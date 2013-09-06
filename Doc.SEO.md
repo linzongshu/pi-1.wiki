@@ -154,7 +154,36 @@ You can add Dublin Core tags on your website head, sample codes are :
     <link rel="DC.relation" href="<?php echo Pi::url('www'); ?>">
     <link rel="DC.relation" hreflang="<?php echo $locale; ?>" href="<?php echo Pi::url('www'); ?>">
 ```
+**Note :** HTML5 still doesn't support some extra tag names on meta like `<meta name="dc:title" content="Pi Engine" lang="en">` if you use HTML5, you can use above codes, But if you use other version you can use below codes too, if you use below codes on HTML5 DOCTYPE you have some error on check validation 
 
+```
+// Dublin Core title
+$this->headMeta($sitename, 'dc:title', 'name', array(
+        'lang' => $locale));
+// Dublin Core subject
+$this->headMeta($slogan, 'dc:subject', 'name', array(
+        'lang' => $locale));
+// Dublin Core description
+$this->headMeta('YOUR_DESCRIPTION', 'dc:description', 'name', array(
+        'lang' => $locale));
+// Dublin Core type
+$this->headMeta('text', 'dc:type', 'name');
+// Dublin Core publisher
+$this->headMeta($sitename, 'dc:publisher', 'name');
+// Dublin Core language
+$this->headMeta($locale, 'dc:language', 'name');
+// Dublin Core relation
+$this->headLink(array(
+        'rel'   => 'DC.relation',
+        'href'  => Pi::url('www')),
+        'PREPEND');
+// Dublin Core language relation
+$this->headLink(array(
+        'rel'   => 'DC.relation',
+        'hreflang'  => $locale,
+        'href'  => Pi::url('www')),
+        'PREPEND');
+```
 Step 17: GEO tags
 ----------------
 You can add your GEO tags, find your position by google map. 
