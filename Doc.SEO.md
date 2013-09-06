@@ -175,17 +175,37 @@ Build your apple icons and put theme on your theme image folder and use this cod
 * touch-icon-ipad-retina.png 114x114
 
 ```
-<link rel="apple-touch-icon" href="<?php echo $this->assetTheme('image/touch-icon-iphone.png'); ?>" />
-<link rel="apple-touch-icon" sizes="72x72" href="<?php echo $this->assetTheme('image/touch-icon-ipad.png'); ?>" />
-<link rel="apple-touch-icon" sizes="114x114" href="<?php echo $this->assetTheme('image/touch-icon-iphone-retina.png'); ?>" />
-<link rel="apple-touch-icon" sizes="144x144" href="<?php echo $this->assetTheme('image/touch-icon-ipad-retina.png'); ?>" />
+// Apple icon for iphone
+$this->headLink(array(
+        'rel'   => 'apple-touch-icon',
+        'href'  => $this->assetTheme('image/touch-icon-iphone.png')),
+        'PREPEND');
+// Apple icon for ipad
+$this->headLink(array(
+        'rel'   => 'apple-touch-icon',
+        'sizes' => '72x72',
+        'href'  => $this->assetTheme('image/touch-icon-ipad.png')),
+        'PREPEND');
+// Apple icon for iphone retina
+$this->headLink(array(
+        'rel'   => 'apple-touch-icon',
+        'sizes' => '114x114',
+        'href'  => $this->assetTheme('image/touch-icon-iphone-retina.png')),
+        'PREPEND');
+// Apple icon for ipad retina
+$this->headLink(array(
+        'rel'   => 'apple-touch-icon',
+        'sizes' => '114x114',
+        'href'  => $this->assetTheme('image/touch-icon-ipad-retina.png')),
+        'PREPEND');  
 ```
 
 Step 19: Meta Viewport Tag
 ----------------
 Make sure your theme head have Meta Viewport Tag
 ```
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+// Meta Viewport Tag
+$this->headMeta('viewport', 'width=device-width, initial-scale=1.0');
 ```
 
 Step 20: Mobile CSS
