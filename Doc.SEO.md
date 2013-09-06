@@ -143,15 +143,16 @@ Your PI website have  404 Error Page , You can customize it on your theme
 
 Step 15: Microformats
 ----------------
-Use Microformats on your theme and content, read more on : https://en.wikipedia.org/wiki/Microformat And Google have some good articles about it :
-**About microformats** : https://support.google.com/webmasters/answer/146897?hl=en
-**About microdata** : https://support.google.com/webmasters/answer/176035?hl=en
-**About RDFa** : https://support.google.com/webmasters/answer/146898?hl=en
+Use Microformats on your theme and content, read more on : https://en.wikipedia.org/wiki/Microformat 
+And Google have some good articles about it :
+* **About microformats** : https://support.google.com/webmasters/answer/146897?hl=en
+* **About microdata** : https://support.google.com/webmasters/answer/176035?hl=en
+* **About RDFa** : https://support.google.com/webmasters/answer/146898?hl=en
 
 Specifically use below codes :
 * `rel="nofollow"` For all external links, exmaple : `<a rel="nofollow" title="Google" href="http://google.com">Google</a>`
 * `rel="tag"` For all tags ( Tag words )
-* `rel="license"` For your copyright link `<a rel="license" href="http://www.pialog.org" title="Pi Engine" >Powered by Pi Engine</a>`
+* `rel="license"` For your copyright link, exmaple : `<a rel="license" href="http://www.pialog.org" title="Pi Engine" >Powered by Pi Engine</a>`
 
 Step 16: Dublin Core
 ----------------
