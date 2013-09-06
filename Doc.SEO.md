@@ -115,7 +115,7 @@ Use same Keywords on Title , Meta Description and H tags, For example :
 
 At this example **Pi Engine** , **web** and **mobile** are Consistency Keywords
 
-Step 11: <img> and <a> tags
+Step 11: `<img>` and `<a>` tags
 ----------------
 All of your image tags should be use full url and alt tag by text (alt="Image Title")
 ```
