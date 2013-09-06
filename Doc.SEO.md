@@ -117,12 +117,12 @@ At this example **Pi Engine** , **web** and **mobile** are Consistency Keywords
 
 Step 11: `<img>` and `<a>` tags
 ----------------
-All of your image tags should be use full url and alt tag by text (alt="Image Title")
+All of your `<img>` image tags should be use full url and alt tag by text (alt="Image Title")
 ```
 <img src="Http://www.yourimage.com" alt="Image Title" />
 ```
 
-And all of your <a> link tags should be use full url and title tag by text (title="Link Title")
+And all of your `<a>` link tags should be use full url and title tag by text (title="Link Title")
 ```
 <a href="Http://www.yourlink.com" title="Link Title">Link Title</a>
 ```
