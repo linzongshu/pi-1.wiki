@@ -115,11 +115,16 @@ Use same Keywords on Title , Meta Description and H tags, For example :
 
 At this example **Pi Engine** , **web** and **mobile** are Consistency Keywords
 
-Step 11: Images
+Step 11: <img> and <a> tags
 ----------------
-All of your images should be full url and alt tage by text (alt="Image Title")
+All of your image tags should be use full url and alt tag by text (alt="Image Title")
 ```
-<img src="" alt="" />
+<img src="Http://www.yourimage.com" alt="Image Title" />
+```
+
+And all of your <a> link tags should be use full url and title tag by text (title="Link Title")
+```
+<a href="Http://www.yourlink.com" title="Link Title">Link Title</a>
 ```
 
 Step 12: Blog
@@ -138,7 +143,15 @@ Your PI website have  404 Error Page , You can customize it on your theme
 
 Step 15: Microformats
 ----------------
-Use Microformats on your theme and content, read more on : https://en.wikipedia.org/wiki/Microformat
+Use Microformats on your theme and content, read more on : https://en.wikipedia.org/wiki/Microformat And Google have some good articles about it :
+**About microformats** : https://support.google.com/webmasters/answer/146897?hl=en
+**About microdata** : https://support.google.com/webmasters/answer/176035?hl=en
+**About RDFa** : https://support.google.com/webmasters/answer/146898?hl=en
+
+Specifically use below codes :
+* `rel="nofollow"` For all external links, exmaple : `<a rel="nofollow" title="Google" href="http://google.com">Google</a>`
+* `rel="tag"` For all tags ( Tag words )
+* `rel="license"` For your copyright link `<a rel="license" href="http://www.pialog.org" title="Pi Engine" >Powered by Pi Engine</a>`
 
 Step 16: Dublin Core
 ----------------
@@ -247,7 +260,7 @@ $this->bootstrap('css/bootstrap-responsive.min.css');
 If you need custom css file you can add it by same code :
 ```
 $this->css(
-    $this->assetTheme('mobile.css'),
+    $this->assetTheme('css/mobile.css'),
     array('media' => "only screen and (max-width: 768px)")
 );
 
