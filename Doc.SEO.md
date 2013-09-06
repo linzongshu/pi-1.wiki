@@ -135,7 +135,7 @@ It good if your website have blog. you can use PI modules ( rename artilce or ne
 
 Step 13: Favicon
 ----------------
-Your website need favicon.ico, Use PI favicon.ico of build your favicon.ico
+Your website need favicon.ico, Use PI favicon.ico or build your favicon.ico
 
 Step 14: 404 Error Page
 ----------------
