@@ -189,10 +189,10 @@ Step 17: GEO tags
 You can add your GEO tags, find your position by google map. 
 
 ```
-    <meta name="ICBM" content="35.717598; 51.42109">
-    <meta name="geo.position" content="35.717598; 51.42109">
-    <meta name="geo.placename" content="YOUR_Address">
-    <meta name="geo.region" content="US">
+$this->headMeta('YOUR_Latitude; YOUR_Longitude', 'ICBM');
+$this->headMeta('YOUR_Latitude; YOUR_Longitude', 'geo.position');
+$this->headMeta('YOUR_Address', 'geo.placename');
+$this->headMeta('YOUR_REGION', 'geo.region');
 ```
 
 Step 18: Apple icons
