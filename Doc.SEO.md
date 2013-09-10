@@ -267,14 +267,24 @@ $this->css(
 
 ```
 
-Step 21: W3C Validity
+Step 21: Print CSS
+----------------
+Your need print support css too, Make print css file and link it on your theme :
+```
+$this->css(
+    $this->assetTheme('css/print.css'),
+    array('media' => "print")
+);
+```
+
+Step 22: W3C Validity
 ----------------
 Valid your website on : http://validator.w3.org
 
-Step 22: Google Analytics
+Step 23: Google Analytics
 ----------------
 Build Google Analytics account and put your ID on PI General setting -> GA account option
 
-Step 23: Google Webmaster
+Step 24: Google Webmaster
 ----------------
 Build Google Webmaster account and verify it on your website
