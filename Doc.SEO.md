@@ -249,7 +249,7 @@ Step 19: Meta Viewport Tag
 Make sure your theme head have Meta Viewport Tag
 ```
 // Meta Viewport Tag
-$this->headMeta('viewport', 'width=device-width, initial-scale=1.0');
+$this->headMeta('width=device-width, initial-scale=1.0', 'viewport');
 ```
 
 Step 20: Mobile CSS
