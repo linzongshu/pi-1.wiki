@@ -287,4 +287,8 @@ Build Google Analytics account and put your ID on PI General setting -> GA accou
 
 Step 24: Google Webmaster
 ----------------
-Build Google Webmaster account and verify it on your website
+Build Google Webmaster account and verify it on your website, and you need to add your sitemap.xml on google webmaster and check some settings
+
+Step 25: structured data
+----------------
+Structured data helps Google understand the content on your site, which can be used to display rich snippets in search results. read more about it here : https://support.google.com/webmasters/answer/99170?hl=en and here : http://schema.org/docs/gs.html
