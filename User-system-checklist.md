@@ -25,8 +25,8 @@
 |Pending user list|完成|完成||
 |Advanced search|未开始|完成||
 |Advanced search list|未开始|完成||
-|Edit base user info|未开始|50% 代码完成，功能还有问题||
-|Edit user compound|未开始|50% 代码完成，功能还有问题||
+|Edit base user info|未开始|进行中||
+|Edit user compound|未开始|进行中||
 |Edit profile field|90% 修改compound标题还有问题|完成||
 |Profile dressup|完成|完成||
 |Filed privacy|未开始|完成||
