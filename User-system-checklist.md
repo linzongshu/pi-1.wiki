@@ -20,6 +20,8 @@
 |Front 18|Message: send|完成|完成||
 |Front 19|Message: list|完成|完成||
 |Front 20|Message: replay|完成|完成||
+|Front 21|Timeline数据推送|---|进行中||
+|Front 22|Activity数据获取|---|进行中||
 |Admin 1|All user list|完成|完成||
 |Admin 2|Activited user list|完成|完成||
 |Admin 3|Pending user list|完成|完成||
@@ -35,8 +37,19 @@
 |Admin 13|Plugin: timeline|完成|完成||
 |Admin 14|Plugin: activity|完成|完成||
 |Admin 15|Plugin: quick link|完成|完成||
-|Admin 16|Admin delete avatar|未开始|进行中||
+|Admin 16|Admin delete avatar|未开始|完成||
 |Admin 17|Maintenance: static|完成|完成||
 |Admin 18|Maintenance: user log list|完成|完成||
 |Admin 19|Maintenance: user log|完成|完成||
 |Admin 20|Maintenance: Delete user list|完成|完成||
+
+### 部署开发相关TODO
+
+|NO|任务|进度|
+|:--:|:--:|:--:|
+|1|Account模块|进行中|
+|2|Account和SSO集成|未开始|
+|3|Account和user集成|未开始|
+|4|Account和社区cndzz集成|未开始|
+|5|User模块定制|未开始|
+|6|数据迁移|未开始|
