@@ -51,3 +51,11 @@ forms.phtml
   </table>
 </div>
 ```
+
+1. 所有的table里面的操作，代码如下
+```
+<div class="pi-row-action">
+   <a href="#">Edit</a>
+   <a href="#">Delete</a>
+</div>
+```
