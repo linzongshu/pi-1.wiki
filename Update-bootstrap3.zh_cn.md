@@ -42,3 +42,12 @@ forms.phtml
 <div class="panel panel-xx">
 </div>
 ```
+
+1. 后台table都必须包在一个div里面
+```
+<div class="table-responsive">
+  <table class="table">
+    ...
+  </table>
+</div>
+```
