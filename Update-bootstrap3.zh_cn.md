@@ -83,3 +83,5 @@ forms.phtml
 ```
 <a class="pi-ellipsis">Text</a>
 ```
+
+1. 页面中需要icon的，请从 [Font Awesome](http://fontawesome.io/) 选择
