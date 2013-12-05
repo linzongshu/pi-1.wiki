@@ -31,8 +31,7 @@
 </div>
 ```
 
-1. 表单
-后台的表单尽量都使用system提供的form模板
+1. 表单 (后台的表单尽量都使用system提供的form模板)
 ```
 form.phtml
 form-popup.phtml
