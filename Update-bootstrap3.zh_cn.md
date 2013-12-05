@@ -79,3 +79,7 @@ forms.phtml
    <a href="#">Delete</a>
 </div>
 ```
+1. 如果文字长度不确定，但又想一排显示，使用 **pi-ellipsis**
+```
+<a class="pi-ellipsis">Text</a>
+```
