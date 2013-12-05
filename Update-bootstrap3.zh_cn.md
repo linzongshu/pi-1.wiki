@@ -52,7 +52,7 @@ forms.phtml
 </div>
 ```
 
-1. 所有的table里面的操作，代码如下
+1. 所有的table里面的操作，代码如下,(至于是否hover出现，等调查实践后在做决定)
 ```
 <div class="pi-row-action">
    <a href="#">Edit</a>
