@@ -36,3 +36,9 @@ form.phtml
 form-popup.phtml
 forms.phtml
 ```
+
+1. 面板统一使用panel
+```
+<div class="panel panel-xx">
+</div>
+```
