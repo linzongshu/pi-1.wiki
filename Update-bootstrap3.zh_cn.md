@@ -1,0 +1,40 @@
+## 升级bs3注意事项
+
+1. 模块凡是有三级导航的统一使用nav nav-tabs。 （系统统一处理）
+
+1. 在list页面出现新增页面,新增都做成链接
+```
+<ul class="nav nav-tabs">
+  <li class="active">
+    <a href="#">All navigations</a>
+  <li>
+    <a href="#">Add new</a>
+</ul>
+```
+
+
+
+1. 布局统一使用 **col-md-%d**
+```
+<div class="row">
+  <div class="col-md-8">
+  </div>
+  <div class="col-md-4">
+  </div>
+</div>
+```
+
+1. page-header
+```
+<div class="page-header">
+   <h2>Title</h2>
+</div>
+```
+
+1. 表单
+后台的表单尽量都使用system提供的form模板
+```
+form.phtml
+form-popup.phtml
+forms.phtml
+```
