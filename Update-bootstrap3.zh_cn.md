@@ -85,3 +85,8 @@ forms.phtml
 ```
 
 1. 页面中需要icon的，请从 [Font Awesome](http://fontawesome.io/) 选择
+
+1. 模块的icon，在module.php里面定义
+```
+'icon' => 'fa fa-user'
+```
