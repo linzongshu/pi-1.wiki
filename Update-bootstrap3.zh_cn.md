@@ -45,7 +45,7 @@ forms.phtml
 
 1. 列表页出现查询操作，都使用form-inline
 ```
-<form class="form-inline ng-scope ng-pristine ng-valid" role="form">
+<form class="form-inline" role="form">
   <div class="form-group">
     <label class="sr-only" for="exampleInputEmail2">Email address</label>
     <input type="email" class="form-control" id="exampleInputEmail2" placeholder="Enter email">
