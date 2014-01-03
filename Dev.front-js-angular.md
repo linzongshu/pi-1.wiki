@@ -16,7 +16,7 @@ angular
 ```
 ```
 //{{module}}/asset/admin/{{controller}}.js
-angular.module('user')
+angular.module('{{module}}')
 .controller('privacyCtrl', ['$scope', 'config',
    angular.extend($scope, config.data);
 ]);
