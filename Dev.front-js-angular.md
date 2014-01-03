@@ -1,6 +1,7 @@
 ## Assign value
 1. phtml value assign to ng html template
 ```
+//phtml
 angular
   .module('<?php echo $module; ?>', ['ngRoute', 'pi'])
   .constant('config', {
