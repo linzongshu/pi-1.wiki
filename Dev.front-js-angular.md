@@ -28,3 +28,5 @@ angular.module('{{module}}')
  <td>{{item.title}}
  <td>{{item.description}}
 ```
+
+1. Load data through ajax
