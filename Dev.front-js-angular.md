@@ -21,3 +21,9 @@ angular.module('{{module}}')
    angular.extend($scope, config.data);
 ]);
 ```
+```
+//{{module}}/public/ng-template/admin/{{controller-action.html}}
+<tr ng-repeat="item in list">
+ <td>{{item.title}}
+ <td>
+```
