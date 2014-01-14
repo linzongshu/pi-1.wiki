@@ -35,6 +35,8 @@ angular.module('{{module}}')
 IndexAction() {
  return array(
     'list' => array()
+    'key1' => 'value1',
+    ...
  )
 }
 
