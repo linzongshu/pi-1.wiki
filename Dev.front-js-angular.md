@@ -31,12 +31,19 @@ angular.module('{{module}}')
 
 1. Load data through ajax
 ```
-//php
+//php multiple
 IndexAction() {
  return array(
     'list' => array()
  )
 }
+
+//Only list
+IndexAction() {
+    $list = array();
+    return array_values($list);
+}
+
 ```
 ```
 //Route
