@@ -30,3 +30,44 @@ angular.module('{{module}}')
 ```
 
 1. Load data through ajax
+```
+//php
+IndexAction() {
+ return array(
+    'list' => array()
+ )
+}
+```
+```
+//Route
+.when('/privacy', {
+      templateUrl: tpl('profile-privacy'),
+      controller: 'privacyCtrl',
+      resolve: {
+        data: ['$q', '$rootScope', 'server',
+          function($q, $rootScope, server) {
+            var deferred = $q.defer();
+            $rootScope.alert = 2;
+            //Ajax request data
+            server.getData().success(function(data) {
+              deferred.resolve(data);
+              $rootScope.alert = '';
+            });
+            return deferred.promise;
+          }
+        ]
+      }
+    })
+//Controller
+.controller('privacyCtrl', ['$scope', 'server', 'data',
+  function($scope, server, data) {
+    angular.extend($scope, data);
+  }
+]);
+```
+```
+//{{module}}/public/ng-template/admin/{{controller-action.html}}
+<tr ng-repeat="item in list">
+ <td>{{item.title}}
+ <td>{{item.description}}
+```
