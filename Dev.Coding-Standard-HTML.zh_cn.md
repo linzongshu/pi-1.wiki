@@ -17,7 +17,7 @@
  1. 代码间隔(2个空格)，很多编辑器能把tab_size设置为2个空格，如*sublime_text*
 ```
 {
-  'tab_size': 4,
+  'tab_size': 2,
   'translate_tabs_to_spaces': true
 }
 ```
