@@ -111,45 +111,65 @@ h2 {
 
 p {
 }
-....
-/* Common */
-.gutter {
-    margin: 0 10px;
-}
-...
+
 /* Layout */
 .span1 {
 }
-...
+
 /* Header */
 .header {
 }
 
 .user-link {
 }
-...
+
 /* Navigation */
 .nav {
 }
-...
+
 /* Zone */
 .pi-zone-1 {
 }
 
 .pi-zone-2 {
 }
-...
-/* Block */
-.block {
-}
-...
+
 /* Footer */
 .footer {
 }
-/* Components */
-.list {
+
+/* ellipsis */
+.pi-ellipsis {
+  overflow: hidden;
+  display: block;
+  line-height: 1.5;
 }
-...
+
+.pi-ellipsis-1 {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pi-ellipsis-2 {
+  max-height: 3em;
+}
+
+.pi-ellipsis-3 {
+  max-height: 4.5em;
+}
+
+.pi-ellipsis-4 {
+  max-height: 6em;
+}
+
+/* list or order list */
+.pi-list {
+}
+
+.pi-order-list {
+}
+
+/* Bootstrap custom */
 /* Article module custom */
 /* Widget module custom */
 ...
