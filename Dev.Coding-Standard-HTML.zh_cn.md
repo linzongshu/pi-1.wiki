@@ -1,6 +1,7 @@
 ## 注意
  * 规范参考[Google HTML/CSS Style Guide](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml)
  * 对于phtml模块，由于希望前后开发分离，而phtml里面的代码又是php的，所以应该用4个空格。其他规则同html。
+
 ## 规则
  1. 使用html5文档声明
 ```
