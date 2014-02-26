@@ -182,55 +182,7 @@ p {
 
 3. **模块**
 ```
-/* Common */;
-.article-mb {
-    margin-bottom: 5px;
-}
 
-.article-mb-large {
-    margin-bottom: 10px;
-}
-
-.article-hr {
-    height: 0;
-    border-top: 1px dashed #d5d5d5;
-}
-...
-/* List page */;
-.article-list-item {
-}
-
-.article-list-title {
-}
-
-.article-list-posttime { 
-}
-...
-/* Detail page */;
-.article-detail-title {
-}
-
-.article-detail-p {
-}
-... 
-/* Classify page */
-.article-classify-item {
-}
-
-.article-classify-posttime {
-}
-/* Search page */
-.article-search-item {
-}
-
-.article-search-title {
-}
-
-.article-search-time {
-}
-//以上命名规范参照这个形式
-.{module name}-{page name}-{what} {
-}
 ```
 说明：
   1. 模块的css主要包括通用的css，页面级的css。
@@ -238,6 +190,6 @@ p {
   1. 对于模块的区块的样式尽量通过主题的通用样式去实现，如果区块较复杂，可通过主题去定制模块区块的样式。
 
 ### 文件划分及命名规范
-1. **主题**：主题的css一般就一个文件`style.css`，如果需要定制后台主题，则需再添加一个`admin.css`文件。
+1. **主题**：前台主题的css一般就一个文件`front.css`，如果需要定制后台主题，则需再添加一个`admin.css`文件。
 
 2. **模块**：开发模块的时候分为前后台，前台的样式文件名字取为`front.css`，后台一般使用bootstrap就能完成任务，如果需要定制样式，取名叫`admin.css`
