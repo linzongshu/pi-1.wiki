@@ -7,14 +7,18 @@
 ```
 <!DOCTYPE html>
 ```
- 2. 代码间隔(2个空格)，很多编辑器能把tab_size设置为2个空格，如*sublime_text*
+ 1. 编码 (文件格式使用UTF-8 (no BOM))
+```
+<meta charset="utf-8">
+```
+ 1. 代码间隔(2个空格)，很多编辑器能把tab_size设置为2个空格，如*sublime_text*
 ```
 {
   'tab_size': 4,
   'translate_tabs_to_spaces': true
 }
 ```
- 3. 省略闭合标签（可选） [HTML5 specification](http://www.whatwg.org/specs/web-apps/current-work/multipage/syntax.html#syntax-tag-omission)指出了哪些标签可以省略。
+ 1. 省略闭合标签（可选） [HTML5 specification](http://www.whatwg.org/specs/web-apps/current-work/multipage/syntax.html#syntax-tag-omission)指出了哪些标签可以省略。
 ```
 <p>content
 <div>
@@ -32,21 +36,21 @@
 </table>
 ...
 ```
-4. 大小写(元素的标签和属性名必须小写, 属性值必须加双引号;)
+1. 大小写(元素的标签和属性名必须小写, 属性值必须加双引号;)
 ```
 <a href="/">Home</a>
 ```
-5. 对于样式和脚本标签省略掉type属性
+1. 对于样式和脚本标签省略掉type属性
 ```
 <link href="" rel="stylesheet">
 
 <script></script>
 ```
-6. 自定义属性(使用data-xx)
+1. 自定义属性(使用data-xx)
 ```
 <div data-url="" data-id=""></div>
 ```
-7. 每一个区块标签都重新换行，缩进每一个子元素
+1. 每一个区块标签都重新换行，缩进每一个子元素
 ```
 <div>
   <p>
@@ -56,7 +60,7 @@
   </ul>
 </div>
 ```
-8. 注释
+1. 注释
 ```
 <!-- Header: brand, slogan, user bar -->
 
