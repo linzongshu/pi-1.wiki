@@ -1,7 +1,7 @@
 ### 首要css规范
 1. 所有pi引擎的css代码命名必须以`pi-`为前缀。
 1. 所有模块的css代码命名必须以模块名命名，如：`article-`。
-1. 所有跟js有关的css类名使用`pi-js-`或者`{module name}-js-`为前缀。
+1. 所有跟js有关的css类名使用`js-what-action`方式,如： `js-module-update`。
 
 ### 注意
 1. 详情见[Google HTML/CSS Coding Standard](google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml)
@@ -10,13 +10,13 @@
 1. 从内嵌资源中删掉协议
 ```
 .example {
-    background: url(//www.google.com/images/example);
+  background: url(//www.google.com/images/example);
 }
 ```
-2. tab设定为4个空格
+2. tab设定为2个空格 （由于大部分前端框架的代码都使用的2个空格）
 ```
 .example {
-    color: blue;
+  color: blue;
 }
 ```
 3. 全部使用小写
@@ -31,8 +31,8 @@ margin: 0;
 6. 每一个声明后面都要加`;`
 ```
 .test {
-    display: block;
-    height: 100px;
+  display: block;
+  height: 100px;
 }
 ```
 7. 属性和值之间要有1个空格
@@ -42,7 +42,7 @@ color: #333;
 8. 声明单个区块：最后一个选择器与`{`之间有一个空格。
 ```
 .block  {
-    margin-bottom: 10px;
+  margin-bottom: 10px;
 }
 ```
 9. 声明多个
@@ -50,14 +50,14 @@ color: #333;
 h1,
 h2,
 h3 {
-    font-weight: normal;
-    line-height: 1.2;
+  font-weight: normal;
+  line-height: 1.2;
 }
 ```
 10. 颜色要简写
 ```
 .black {
-    color: #000;
+  color: #000;
 }
 ```
 11. 层级使用`-`
@@ -71,12 +71,12 @@ h3 {
 12. 每个规则都另起一行
 ```
 html {
-    background: #fff;
+  background: #fff;
 }
 
 body {
-    margin: auto;
-    width: 50%;
+  margin: auto;
+  width: 50%;
 }
 ```
 13. 中文特殊字体,通过英文、unicode 这种形式来表达中文字体，禁止出现中文！
@@ -87,16 +87,16 @@ unicode计算方法：使用chrome或firefox调试插件，直接在console控�
 
 ### css 命名规范
 1. 通用命名规范
-   * 所有基于脚本的选择器都使用`{module name}-js-`为前缀。(css文件中不能出现这个前缀的类名)
+   * 所有基于脚本的选择器都使用`js-what-action`为前缀。(css文件中不能出现这个前缀的类名)
 ```
-.system-js-add         //add action 
-.system-js-delete      //delete action
-.system-js-update      //update action
-.system-js-search      //search action 
-.system-js-cancel      //cancel btn
-.system-js-save        //save btn
-.system-js-edit        //edit btn
-.system-js-submit      //submit btn
+.js-module-add         //add action 
+.js-module-delete      //delete action
+.js-module-update      //update action
+.js-module-search      //search action 
+.js-module-cancel      //cancel btn
+.js-module-save        //save btn
+.js-module-edit        //edit btn
+.js-module-submit      //submit btn
 ```
 
 2. **主题**
