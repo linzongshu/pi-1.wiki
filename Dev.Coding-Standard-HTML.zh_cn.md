@@ -1,6 +1,6 @@
 ## 注意
  * 规范参考[Google HTML/CSS Style Guide](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml)
-
+ * 对于phtml模块，由于希望前后开发分离，而phtml里面的代码又是php的，所以应该用4个空格。其他规则同html。
 ## 规则
  1. 使用html5文档声明
 ```
@@ -40,4 +40,24 @@
 <link href="" rel="stylesheet">
 
 <script></script>
+```
+6. 自定义属性(使用data-xx)
+```
+<div data-url="" data-id=""></div>
+```
+7. 每一个区块标签都重新换行，缩进每一个子元素
+```
+<div>
+  <p>
+  <ul>
+    <li>
+      <a href=""></a>
+  </ul>
+</div>
+```
+8. 注释
+```
+<!-- Header: brand, slogan, user bar -->
+
+<!-- Page main content: breadcrumb, flash-messenger, blocks and module content -->
 ```
