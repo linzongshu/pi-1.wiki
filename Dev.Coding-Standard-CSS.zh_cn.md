@@ -88,6 +88,7 @@ body {
 font-family: '\5FAE\8F6F\96C5\9ED1', 'Microsoft Yahei';
 ```
 unicode计算方法：使用chrome或firefox调试插件，直接在console控制台中输入  escape('宋体')，可返回一串字符串："%u5B8B%u4F53" 将其改写为 “\5B8B\4F53″ ，这就是宋体的 Unicode 编码 啦。
+
 1. hacks,避免css hack ， 考虑使用特定浏览器前缀表示
 ```
 //html
