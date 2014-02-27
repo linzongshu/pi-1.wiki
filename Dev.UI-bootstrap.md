@@ -42,5 +42,6 @@
  |                                      footer                                  |       
  |                                                                              |
  --------------------------------------------------------------------------------
+// 0 - 99 as block container, module as page main content
 ```
 [demo](http://www.freescaleic.org/)
