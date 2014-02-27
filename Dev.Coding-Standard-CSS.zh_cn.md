@@ -28,6 +28,10 @@ color: #e5e5e5;
 ```
 margin: 0;
 ```
+1. 省略属性值中的 0 前缀;例如
+```
+font-size: .8em;
+```
 6. 每一个声明后面都要加`;`
 ```
 .test {
@@ -84,6 +88,22 @@ body {
 font-family: '\5FAE\8F6F\96C5\9ED1', 'Microsoft Yahei';
 ```
 unicode计算方法：使用chrome或firefox调试插件，直接在console控制台中输入  escape('宋体')，可返回一串字符串："%u5B8B%u4F53" 将其改写为 “\5B8B\4F53″ ，这就是宋体的 Unicode 编码 啦。
+1. hacks,避免css hack ， 考虑使用特定浏览器前缀表示
+```
+//html
+<!--[if lt IE 7 ]> <html class="ie6"> <![endif]-->
+<!--[if IE 7 ]>    <html class="ie7"> <![endif]-->
+<!--[if IE 8 ]>    <html class="ie8"> <![endif]-->
+<!--[if IE 9 ]>    <html class="ie9"> <![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!--> <html lang=""> <!--<![endif]-->
+
+.ie7 .xx {
+}
+
+.ie8 .xx {
+}
+```
+
 
 ### css 命名规范
 1. 通用命名规范
