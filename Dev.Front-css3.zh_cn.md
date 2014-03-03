@@ -31,4 +31,9 @@ div {
   box-shadow:initial; 
 }
 ```
- * (border-image)[http://www.w3schools.com/cssref/css3_pr_border-image.asp] 不常用
+ * [border-image](http://www.w3schools.com/cssref/css3_pr_border-image.asp) 不常用
+
+### Backgrounds
+由于以下2个属性支持ie9+, ie8的情况可单独考虑。
+ * background-size
+ * background-origin
