@@ -1,0 +1,34 @@
+css3主要包括rounded corners, shadow, gradents, transitions, animations.新的布局主要multi-columns，flexible box，grid layouts。
+
+### Borders
+ * border-radius
+```
+.circle {
+  border-radius: 20px;
+}
+```
+ * box-shadow
+
+语法
+```
+box-shadow: none|h-shadow v-shadow blur spread color |inset|initial|inherit;
+```
+```
+//不需要写前缀
+div {
+  //水平阴影： 10px
+  //竖直影音： 10px
+  //模糊程度： 5px
+  //大小： 
+  //颜色： #888
+  box-shadow: 10px 10px 5px #888；
+}
+
+div {
+  //方位: inset 内阴影还是外阴影
+  box-shadow: 10px 10px 5px #888 inset;
+  //改回默认值
+  box-shadow:initial; 
+}
+```
+ * (border-image)[http://www.w3schools.com/cssref/css3_pr_border-image.asp] 不常用
