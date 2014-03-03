@@ -42,6 +42,7 @@ div {
 跟ps里面的渐变的值大体相同,在实现UI图渐变的效果的时候，可考虑使用。
  * Linear Gradients
  * Radial Gradients (使用较少)
+
 #### Linear Gradients
 语法:
 ```
