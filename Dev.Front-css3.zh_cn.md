@@ -8,7 +8,7 @@ css3主要包括rounded corners, shadow, gradents, transitions, animations.新�
 }
 ```
  * box-shadow
-
+这个属性，在ps里面能找到对应的属性值。
 语法
 ```
 box-shadow: none|h-shadow v-shadow blur spread color |inset|initial|inherit;
@@ -37,3 +37,18 @@ div {
 由于以下2个属性支持ie9+, ie8的情况可单独考虑。
  * background-size
  * background-origin
+
+### [Gradients](http://www.w3schools.com/css/css3_gradients.asp)
+跟ps里面的渐变的值大体相同,在实现UI图渐变的效果的时候，可考虑使用。
+ * Linear Gradients
+ * Radial Gradients (使用较少)
+#### Linear Gradients
+语法:
+```
+background: linear-gradient(direction, color-stop1, color-stop2, ...);
+```
+#### Radial Gradients
+语法:
+```
+background: radial-gradient(center, shape size, start-color, ..., last-color);
+```
