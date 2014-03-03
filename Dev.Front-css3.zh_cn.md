@@ -63,3 +63,19 @@ demo:
 ```
 background: radial-gradient(center, shape size, start-color, ..., last-color);
 ```
+### Text Effects
+ * text-shadow （文本阴影）
+ * word-wrap （换行设置）
+#### text-shadow
+```
+//参数跟box-shadow差不多
+.text-shadow {
+  text-shadow: 5px 5px 5px #FF0000;
+}
+```
+#### word-wrap（对于一些很长的单词来说，强制换行不容易产生bug）
+```
+.article-content {
+  word-wrap:break-word;
+}
+```
