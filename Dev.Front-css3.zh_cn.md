@@ -48,6 +48,16 @@ div {
 ```
 background: linear-gradient(direction, color-stop1, color-stop2, ...);
 ```
+demo:
+```
+#grad
+{
+  background: -webkit-linear-gradient(left, red 0, blue 100%); /* For Safari 5.1 to 6.0 */
+  background: -o-linear-gradient(right, red 0 , blue 100%); /* For Opera 11.1 to 12.0 */
+  background: -moz-linear-gradient(right, red 0, blue 100%); /* For Firefox 3.6 to 15 */
+  background: linear-gradient(to right, red 0, blue 100%); /* Standard syntax */
+}
+```
 #### Radial Gradients
 语法:
 ```
