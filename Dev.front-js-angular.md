@@ -50,26 +50,25 @@ IndexAction() {
 ```
 //Route
 .when('/index', {
-      templateUrl: tpl('index-index'),
-      controller: 'privacyCtrl',
-      resolve: {
-        data: ['$q', '$rootScope', 'server',
-          function($q, $rootScope, server) {
-            var deferred = $q.defer();
-            //Loading
-            $rootScope.alert = 2;
-            //Ajax request data
-            server.getData().success(function(data) {
-              //Assign responsive data to controller
-              deferred.resolve(data);
-              //Clear loading message
-              $rootScope.alert = '';
-            });
-            return deferred.promise;
-          }
-        ]
-      }
-    })
+  templateUrl: tpl('index-index'),
+  controller: 'privacyCtrl',
+  resolve: {
+    data: ['$q', '$rootScope', 'server',
+      function($q, $rootScope, server) {
+        var deferred = $q.defer();
+        //Loading
+        $rootScope.alert = 2;
+        //Ajax request data
+        server.getData().success(function(data) {
+          //Assign responsive data to controller
+          deferred.resolve(data);
+          //Clear loading message
+          $rootScope.alert = '';
+         });
+         return deferred.promise;
+      }]
+   }
+ })
 .factory('name', ['$http',
   function($http) {
     // The public API of the service
