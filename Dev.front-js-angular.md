@@ -78,7 +78,7 @@ IndexAction() {
 ]);
 ```
 ```
-//{{module}}/public/ng-template/admin/{{controller-action.html}}
+//{{module}}/asset/ng-template/admin/{{controller-action.html}}
 <tr ng-repeat="item in list">
  <td>{{item.title}}
  <td>{{item.description}}
