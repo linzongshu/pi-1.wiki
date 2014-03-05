@@ -70,6 +70,23 @@ IndexAction() {
         ]
       }
     })
+.factory('name', ['$http',
+  function($http) {
+    // The public API of the service
+    var service = {
+      update: function() {
+      },
+      disable: function() {
+      },
+      remove: function() {
+      },
+      new: function() {
+      }
+    }
+    
+    return service;
+  }
+])
 //Controller
 .controller('privacyCtrl', ['$scope', 'server', 'data',
   function($scope, server, data) {
