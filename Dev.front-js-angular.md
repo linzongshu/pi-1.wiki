@@ -18,7 +18,7 @@ angular
 ```
 //{{module}}/asset/admin/{{controller}}.js
 angular.module('{{module}}')
-.controller('privacyCtrl', ['$scope', 'config',
+.controller('PrivacyCtrl', ['$scope', 'config',
    angular.extend($scope, config.data);
 ]);
 ```
@@ -51,7 +51,7 @@ IndexAction() {
 //Route
 .when('/index', {
   templateUrl: tpl('index-index'),
-  controller: 'privacyCtrl',
+  controller: 'PrivacyCtrl',
   resolve: {
     data: ['$q', '$rootScope', 'server',
       function($q, $rootScope, server) {
@@ -87,7 +87,7 @@ IndexAction() {
   }
 ])
 //Controller
-.controller('privacyCtrl', ['$scope', 'server', 'data',
+.controller('PrivacyCtrl', ['$scope', 'server', 'data',
   function($scope, server, data) {
     angular.extend($scope, data);
   }
