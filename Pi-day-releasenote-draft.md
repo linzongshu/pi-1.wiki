@@ -1,9 +1,9 @@
 Pi Engine 2.4.0 Release
 =======================
 
-The Pi Team is pleased to present the Pi Engine Summer Day Release (Pi 2.4.0), an application development engine focusing on user oriented architecture, feature and API building. Meanwhile Pi powered applications are launched by a variety of teams.
+The Pi Team is pleased to present the Pi Engine **Pi Day** Release (Pi 2.4.0), an application development engine focusing on user oriented architecture, feature and API building. Meanwhile Pi powered applications are launched by a variety of teams.
 
-Get the [Pi Summer Day Release](https://github.com/pi-engine/pi/archive/release-2.4.0-rc.zip) and report issues and requests to [Pi Issue Tracker](https://github.com/pi-engine/pi/issues).
+Get the [Pi Day Release](https://github.com/pi-engine/pi/archive/release-2.4.0-rc.zip) and report issues and requests to [Pi Issue Tracker](https://github.com/pi-engine/pi/issues).
 
 What's New
 ==========
@@ -15,6 +15,8 @@ Some of the major changes:
 + New basic modules available: `media`, `search`
 + Refactored API calls to be compatible with registry and model calls: changed `Pi::api(<module>)` and `Pi::api(<module>, <api>)` to `Pi::api(<api>, <module>)`
 + Media service introduced to operate media in local or remote
++ Added security and permission checks
++ Added all modules updating features
 + Added built-in support for module custom with build metadata versioning
 + Added built-in support for module and theme custom asset
 + Added customizable breadcrumbs provides by module itself
@@ -26,6 +28,7 @@ Some of the major changes:
 + Added service of `string` for multi-byte string handling
 + Upgraded Zend Framework to 2.2.6 final
 + Upgraded Bootstrap to 3.0.3
++ Improvements and bugs fixed on core module: `user`, `page`, `article`, `comment`, `message`, `tag`, `search`, `saml` and `uclient`
 + Added config folders/files:
   + var/config/event.listener.php
 + Modified config files:
