@@ -27,7 +27,7 @@ Some of the major changes:
 + Added support for custom bootstrap and online custom bootstrap in themes
 + Added service of `string` for multi-byte string handling
 + Upgraded Zend Framework to 2.2.6 final
-+ Upgraded Bootstrap to 3.0.3
++ Upgraded Bootstrap to 3.1.1
 + Improvements and bugs fixed on core module: `user`, `page`, `article`, `comment`, `message`, `tag`, `search`, `saml` and `uclient`
 + Added config folders/files:
   + var/config/event.listener.php
