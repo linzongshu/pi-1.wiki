@@ -44,6 +44,6 @@ Checkout Pi development manual and tutorials at [Github wiki](https://github.com
 
 
 ---------------------
-[Taiwen Jiang](http://github.com/taiwen), [Marc Desrousseaux](http://github.com/MarcoXoops), [Hossein Azizabadi](http://github.com/voltan), [Zongshu Lin](https://github.com/linzongshu), [Pi Team](http://pi-engine.org)
+[Taiwen Jiang](http://github.com/taiwen), [Marc Desrousseaux](https://github.com/Marc-pi), [Hossein Azizabadi](http://github.com/voltan), [Zongshu Lin](https://github.com/linzongshu), [Pi Team](http://pi-engine.org)
 
 Mar 14th, 2014
