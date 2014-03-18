@@ -19,7 +19,9 @@
 
 ### How to code front-end in Pi
  1. [phtml or html]()
+    * 如果使用angular或者Requirejs这样的前端框架，会自带前端模板,可以考虑使用html模板，但是注意静态模板不要跨域。
  1. [Admin routes or front routes]() 
+    * 建议都使用php路由
 
 ### Dev Tools
  1. [Firebug]()
