@@ -39,6 +39,11 @@ What do these scripts do:
   * SendResponseListener -> Zend\Mvc\SendResponseListener
   * ViewStrategyListener -> Pi\Mvc\View\Http\ViewStrategyListener
 
+### Bootstrap Run
+* onBootstrap
+  * View service -> Zend\View\View
+  * Renderer service -> Zend\View\Renderer\PhpRenderer
+
 ### Attached Events
 * EVENT_BOOTSTRAP
   * Pi\Mvc\View\Http\ViewStrategyListener::prepareRequestType() 99999
@@ -74,3 +79,13 @@ What do these scripts do:
 ### Services Created During Execution
 * Application -> Pi\Mvc\Service\ApplicationFactory -> Pi\Mvc\Application
 * Router -> Zend\Mvc\Router\Http\TreeRouteStack
+* EventManager -> Zend\Mvc\Service\EventManagerFactory -> Zend\EventManager\EventManager
+* Config -> Pi\Mvc\Service\Config
+* RouteNotFoundStrategy -> Zend\Mvc\View\Http\RouteNotFoundStrategy
+* ExceptionStrategy -> Zend\Mvc\View\Http\ExceptionStrategy
+* DefaultRenderingStrategy -> Zend\Mvc\View\Http\DefaultRenderingStrategy
+* View -> Zend\View\View
+* ViewPhpRendererStrategy -> Zend\View\Strategy\PhpRendererStrategy
+* ViewRenderer-> Zend\View\Renderer\PhpRenderer
+* ViewHelperManager -> Pi\Mvc\Service\ViewHelperManager
+* ViewResolver -> Zend\Mvc\Service\ViewResolverFactory -> Zend\View\Resolver\AggregateResolver
