@@ -56,6 +56,7 @@ What do these scripts do:
 * EVENT_DISPATCH
   * Zend\Mvc\DispatchListener::onDispatch()
   * Pi\Mvc\View\Http\ViewStrategyListener::canonizeActionResult() -70
+  * Pi\Mvc\View\Http\ErrorStrategy::prepareErrorViewModel() -85
   * Pi\Mvc\View\Http\ViewStrategyListener::injectTemplate() -89
   * Zend\Mvc\View\Http\RouteNotFoundStrategy::prepareNotFoundViewModel -90
 * EVENT_DISPATCH_ERROR
@@ -67,6 +68,7 @@ What do these scripts do:
   * Pi\Mvc\View\Http\ViewStrategyListener::renderThemeAssemble() 10000
   * Pi\Mvc\View\Http\ViewStrategyListener::canonizeErrorResult() 10
   * Pi\Mvc\View\Http\ViewStrategyListener::canonizeThemeLayout() 5
+  * Pi\Mvc\View\Http\ErrorStrategy::prepareErrorViewModel() 100
   * Zend\Mvc\View\Http\DefaultRenderingStrategy::render() -10000
 * EVENT_RENDER_ERROR
   * Pi\Mvc\View\Http\ViewStrategyListener::renderThemeAssemble() 10000
@@ -89,3 +91,10 @@ What do these scripts do:
 * ViewRenderer-> Zend\View\Renderer\PhpRenderer
 * ViewHelperManager -> Pi\Mvc\Service\ViewHelperManager
 * ViewResolver -> Zend\Mvc\Service\ViewResolverFactory -> Zend\View\Resolver\AggregateResolver
+
+### Additional Notes
+* Where to initialize header and footer
+  * EVENT_ROUTE -> initThemeAssemble() -> Pi\View\Helper\ThemeAssemble::initStrategy()
+    * Append head meta from config
+    * Append footscript from config
+    * Set global variables from config
