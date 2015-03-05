@@ -29,9 +29,47 @@ What do these scripts do:
     * Request
     * Response
   * Application boot (Zend\Mvc\Application)
-    * Attach listeners @see Attach Listenser
+    * Attach listeners @see Attach Events
     * MvcEvent
     * Trigger EVENT_BOOTSTRAP
+* Listeners
+  * RouteListener -> Zend\Mvc\RouteListener
+  * DispatchListener -> Zend\Mvc\DispatchListener
+  * ViewManager -> Zend\Mvc\View\Http\ViewManager
+  * SendResponseListener -> Zend\Mvc\SendResponseListener
+  * ViewStrategyListener -> Pi\Mvc\View\Http\ViewStrategyListener
+
+### Attached Events
+* EVENT_BOOTSTRAP
+  * Pi\Mvc\View\Http\ViewStrategyListener::prepareRequestType() 99999
+  * Pi\Mvc\View\Http\ViewStrategyListener::prepareRootModel() 20000
+  * Zend\Mvc\View\Http\ViewManager::onBootstrap() 10000
+* EVENT_ROUTE
+  * Pi\Mvc\View\Http\ViewStrategyListener::initThemeAssemble() 10000
+  * Zend\Mvc\RouteListener::onRoute()
+  * Pi\Mvc\View\Http\ViewStrategyListener::prepareActionResult() -99999
+* EVENT_DISPATCH
+  * Zend\Mvc\DispatchListener::onDispatch()
+  * Pi\Mvc\View\Http\ViewStrategyListener::canonizeActionResult() -70
+  * Pi\Mvc\View\Http\ViewStrategyListener::injectTemplate() -89
+  * Zend\Mvc\View\Http\RouteNotFoundStrategy::prepareNotFoundViewModel -90
+* EVENT_DISPATCH_ERROR
+  * Zend\Mvc\View\Http\RouteNotFoundStrategy::detectNotFoundError()
+  * Zend\Mvc\View\Http\RouteNotFoundStrategy::prepareNotFoundViewModel()
+  * Zend\Mvc\View\Http\ExceptionStrategy::prepareExceptionViewModel()
+  * Zend\Mvc\View\Http\InjectViewModelListener::injectViewModel() -100
+* EVENT_RENDER
+  * Pi\Mvc\View\Http\ViewStrategyListener::renderThemeAssemble() 10000
+  * Pi\Mvc\View\Http\ViewStrategyListener::canonizeErrorResult() 10
+  * Pi\Mvc\View\Http\ViewStrategyListener::canonizeThemeLayout() 5
+  * Zend\Mvc\View\Http\DefaultRenderingStrategy::render() -10000
+* EVENT_RENDER_ERROR
+  * Pi\Mvc\View\Http\ViewStrategyListener::renderThemeAssemble() 10000
+  * Zend\Mvc\View\Http\ExceptionStrategy::prepareExceptionViewModel()
+  * Zend\Mvc\View\Http\InjectViewModelListener::injectViewModel() -100
+  * Zend\Mvc\View\Http\DefaultRenderingStrategy::render() -10000
+* EVENT_FINISH
+  * Pi\Mvc\View\Http\ViewStrategyListener::completeThemeAssemble() 10000
 
 ### Services Created During Execution
 * Application -> Pi\Mvc\Service\ApplicationFactory -> Pi\Mvc\Application
