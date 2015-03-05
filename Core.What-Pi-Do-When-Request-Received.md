@@ -43,6 +43,15 @@ What do these scripts do:
 * onBootstrap
   * View service -> Zend\View\View
   * Renderer service -> Zend\View\Renderer\PhpRenderer
+* onRoute
+* onDispatch
+  * Set controller instance, set controller EventManager
+  * Set controller MvcEvent
+  * Controller dispatch
+    * Trigger MVC Dispatch
+      * Call action method
+  * Trigger EVENT_DISPATCH_ERROR if error
+
 
 ### Attached Events
 * EVENT_BOOTSTRAP
