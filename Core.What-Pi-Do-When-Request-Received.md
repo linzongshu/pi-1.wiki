@@ -64,6 +64,7 @@ What do these scripts do:
   * Pi\Mvc\View\Http\ViewStrategyListener::prepareActionResult() -99999
 * EVENT_DISPATCH
   * Zend\Mvc\DispatchListener::onDispatch()
+* MVC EVENT_DISPATCH
   * Pi\Mvc\View\Http\ViewStrategyListener::canonizeActionResult() -70
   * Pi\Mvc\View\Http\ErrorStrategy::prepareErrorViewModel() -85
   * Pi\Mvc\View\Http\ViewStrategyListener::injectTemplate() -89
