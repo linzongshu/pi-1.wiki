@@ -91,17 +91,17 @@ What do these scripts do:
   * Pi\Mvc\View\Http\ViewStrategyListener::canonizeErrorResult() 10
   * Pi\Mvc\View\Http\ViewStrategyListener::canonizeThemeLayout() 5
   * Zend\Mvc\View\Http\DefaultRenderingStrategy::render() -10000
-* EVENT_RENDER_ERROR
-  * Pi\Mvc\View\Http\ViewStrategyListener::renderThemeAssemble() 10000
-  * Zend\Mvc\View\Http\ExceptionStrategy::prepareExceptionViewModel()
-  * Zend\Mvc\View\Http\InjectViewModelListener::injectViewModel() -100
-  * Zend\Mvc\View\Http\DefaultRenderingStrategy::render() -10000
   * **RENDER VIEW EVENT: EVENT_RENDERER** (trigger in `Zend\View\View::render()`)
     * Zend\View\Strategy\JsonStrategy::selectRenderer()
     * Zend\View\Strategy\PhpRendererStrategy::selectRenderer()
   * **RENDER VIEW EVENT: EVENT_RESPONSE**
     * Zend\View\Strategy\JsonStrategy::injectResponse()
     * Zend\View\Strategy\PhpRendererStrategy::injectResponse()
+* EVENT_RENDER_ERROR
+  * Pi\Mvc\View\Http\ViewStrategyListener::renderThemeAssemble() 10000
+  * Zend\Mvc\View\Http\ExceptionStrategy::prepareExceptionViewModel()
+  * Zend\Mvc\View\Http\InjectViewModelListener::injectViewModel() -100
+  * Zend\Mvc\View\Http\DefaultRenderingStrategy::render() -10000
 * EVENT_FINISH
   * Pi\Mvc\View\Http\ViewStrategyListener::completeThemeAssemble() 10000
   * Pi\Application\Bootstrap\Resource\RenderCache::savePage() -9000
