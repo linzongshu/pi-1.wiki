@@ -63,12 +63,23 @@ What do these scripts do:
   * Zend\Mvc\RouteListener::onRoute()
   * Pi\Mvc\View\Http\ViewStrategyListener::prepareActionResult() -99999
 * EVENT_DISPATCH
+  * Pi\Application\Bootstrap\Resource\RenderCache::checkPage() 1000
+  * Pi\Application\Bootstrap\Resource\Module::setup() 999
+  * Pi\Application\Bootstrap\Resource\i18n::loadTranslator()
   * Zend\Mvc\DispatchListener::onDispatch()
-* MVC EVENT_DISPATCH
-  * Pi\Mvc\View\Http\ViewStrategyListener::canonizeActionResult() -70
-  * Pi\Mvc\View\Http\ErrorStrategy::prepareErrorViewModel() -85
-  * Pi\Mvc\View\Http\ViewStrategyListener::injectTemplate() -89
-  * Zend\Mvc\View\Http\RouteNotFoundStrategy::prepareNotFoundViewModel -90
+  * **MVC EVENT_DISPATCH** (trigger in `onDispatch()`)
+    * Pi\Application\Bootstrap\Resource\Permission::checkAction() 99999
+    * Pi\Application\Bootstrap\Resource\RenderCache::checkAction() 999
+    * Pi\Mvc\Controller\ActionController::onDispatch()
+    * Pi\Mvc\View\Http\ViewStrategyListener::canonizeActionResult() -70
+    * Zend\Mvc\View\Http\CreateViewModelListener::createViewModelFromArray() -80
+    * Zend\Mvc\View\Http\CreateViewModelListener::createViewModelFromNull() -80
+    * Pi\Mvc\View\Http\ErrorStrategy::prepareErrorViewModel() -85
+    * Pi\Mvc\View\Http\ViewStrategyListener::injectTemplate() -89
+    * Zend\Mvc\View\Http\RouteNotFoundStrategy::prepareNotFoundViewModel -90
+    * Zend\Mvc\View\Http\InjectTemplateListener::injectTemplate() -90
+    * Pi\Application\Bootstrap\Resource\RenderCache::saveAction() -91
+    * Zend\Mvc\View\Http\InjectViewModelListener::injectViewModel() -100
 * EVENT_DISPATCH_ERROR
   * Zend\Mvc\View\Http\RouteNotFoundStrategy::detectNotFoundError()
   * Zend\Mvc\View\Http\RouteNotFoundStrategy::prepareNotFoundViewModel()
@@ -76,17 +87,24 @@ What do these scripts do:
   * Zend\Mvc\View\Http\InjectViewModelListener::injectViewModel() -100
 * EVENT_RENDER
   * Pi\Mvc\View\Http\ViewStrategyListener::renderThemeAssemble() 10000
+  * Pi\Mvc\View\Http\ErrorStrategy::prepareErrorViewModel() 100
   * Pi\Mvc\View\Http\ViewStrategyListener::canonizeErrorResult() 10
   * Pi\Mvc\View\Http\ViewStrategyListener::canonizeThemeLayout() 5
-  * Pi\Mvc\View\Http\ErrorStrategy::prepareErrorViewModel() 100
   * Zend\Mvc\View\Http\DefaultRenderingStrategy::render() -10000
 * EVENT_RENDER_ERROR
   * Pi\Mvc\View\Http\ViewStrategyListener::renderThemeAssemble() 10000
   * Zend\Mvc\View\Http\ExceptionStrategy::prepareExceptionViewModel()
   * Zend\Mvc\View\Http\InjectViewModelListener::injectViewModel() -100
   * Zend\Mvc\View\Http\DefaultRenderingStrategy::render() -10000
+  * **RENDER VIEW EVENT: EVENT_RENDERER** (trigger in `Zend\View\View::render()`)
+    * Zend\View\Strategy\JsonStrategy::selectRenderer()
+    * Zend\View\Strategy\PhpRendererStrategy::selectRenderer()
+  * **RENDER VIEW EVENT: EVENT_RESPONSE**
+    * Zend\View\Strategy\JsonStrategy::injectResponse()
+    * Zend\View\Strategy\PhpRendererStrategy::injectResponse()
 * EVENT_FINISH
   * Pi\Mvc\View\Http\ViewStrategyListener::completeThemeAssemble() 10000
+  * Pi\Application\Bootstrap\Resource\RenderCache::savePage() -9000
 
 ### Services Created During Execution
 * Application -> Pi\Mvc\Service\ApplicationFactory -> Pi\Mvc\Application
