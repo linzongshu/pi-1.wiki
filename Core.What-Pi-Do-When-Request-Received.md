@@ -106,6 +106,33 @@ What do these scripts do:
   * Pi\Mvc\View\Http\ViewStrategyListener::completeThemeAssemble() 10000
   * Pi\Application\Bootstrap\Resource\RenderCache::savePage() -9000
 
+### Variables Hierarchy
+* Pi
+  * $engine -> Pi\Application\Engine\Standard (Pi.php)
+    * $application -> Pi\Mvc\Application (Pi\Mvc\Application::load())
+      * $engine
+      * $section (string)
+      * $serviceManager -> Zend\ServiceManager\ServiceManager (Zend\Mvc\Application::__construct())
+      * $events -> Zend\EventManager\EventManager (Zend\Mvc\Application::__construct())
+        * $sharedManager -> Zend\EventManager\SharedEventManager (Zend\Mvc\Service\EventManagerFactory::createService())
+      * $request -> Zend\Http\PhpEnvironment\Request
+        * $envParams -> $_ENV (__construct())
+        * $queryParams -> $_GET
+        * $postParams -> $_POST
+        * $fileParams -> $_FILE
+        * $serverParams -> $_SERVER
+        * $headers -> Zend\Http\Headers
+      * $response -> Zend\Http\PhpEnvironment\Response
+      * $event -> Zend\Mvc\MvcEvent (Zend\Mvc\Application::bootstrap())
+        * $target -> Standard::$application
+        * $application -> Standard::$application
+        * $request -> Application::$request
+        * $response -> Application::$response
+        * $router -> Zend\Mvc\Router\Http\TreeRouteStack (Assign in bootstrap(), created in Resource\Router::boot())
+          * $routes -> route data from db
+
+
+
 ### Services Created During Execution
 * Application -> Pi\Mvc\Service\ApplicationFactory -> Pi\Mvc\Application
 * Router -> Zend\Mvc\Router\Http\TreeRouteStack
