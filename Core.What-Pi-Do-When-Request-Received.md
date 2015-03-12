@@ -68,18 +68,20 @@ What do these scripts do:
   * Pi\Application\Bootstrap\Resource\i18n::loadTranslator()
   * Zend\Mvc\DispatchListener::onDispatch()
   * **MVC EVENT_DISPATCH** (trigger in `onDispatch()`)
-    * Pi\Application\Bootstrap\Resource\Permission::checkAction() 99999
-    * Pi\Application\Bootstrap\Resource\RenderCache::checkAction() 999
+    * **PI_CONTROLLER:** Pi\Application\Bootstrap\Resource\Permission::checkAction() 99999
+    * **PI_CONTROLLER:** Pi\Application\Bootstrap\Resource\RenderCache::checkAction() 999
     * Pi\Mvc\Controller\ActionController::onDispatch()
-    * Pi\Mvc\View\Http\ViewStrategyListener::canonizeActionResult() -70
-    * Zend\Mvc\View\Http\CreateViewModelListener::createViewModelFromArray() -80
-    * Zend\Mvc\View\Http\CreateViewModelListener::createViewModelFromNull() -80
-    * Pi\Mvc\View\Http\ErrorStrategy::prepareErrorViewModel() -85
-    * Pi\Mvc\View\Http\ViewStrategyListener::injectTemplate() -89
-    * Zend\Mvc\View\Http\RouteNotFoundStrategy::prepareNotFoundViewModel -90
-    * Zend\Mvc\View\Http\InjectTemplateListener::injectTemplate() -90
-    * Pi\Application\Bootstrap\Resource\RenderCache::saveAction() -91
-    * Zend\Mvc\View\Http\InjectViewModelListener::injectViewModel() -100
+    * **PI_CONTROLLER:** Pi\Mvc\View\Http\ViewStrategyListener::canonizeActionResult() -70
+    * **Shared:** Zend\Mvc\View\Http\CreateViewModelListener::createViewModelFromArray() -80
+    * **Shared:** Zend\Mvc\View\Http\CreateViewModelListener::createViewModelFromNull() -80
+    * **PI_CONTROLLER:** Pi\Mvc\View\Http\ErrorStrategy::prepareErrorViewModel() -85
+    * **PI_CONTROLLER:** Pi\Mvc\View\Http\ViewStrategyListener::injectTemplate() -89
+    * **Shared:** Zend\Mvc\View\Http\RouteNotFoundStrategy::prepareNotFoundViewModel -90
+    * **Shared:** Zend\Mvc\View\Http\InjectTemplateListener::injectTemplate() -90
+    * **PI_CONTROLLER:** Pi\Application\Bootstrap\Resource\RenderCache::saveAction() -91
+    * **Shared:** Zend\Mvc\View\Http\InjectViewModelListener::injectViewModel() -100
+  * Pi\Mvc\View\Http\ErrorStrategy::prepareErrorViewModel() -85
+  * Zend\Mvc\View\Http\RouteNotFoundStrategy::prepareNotFoundViewModel -90
 * EVENT_DISPATCH_ERROR
   * Zend\Mvc\View\Http\RouteNotFoundStrategy::detectNotFoundError()
   * Zend\Mvc\View\Http\RouteNotFoundStrategy::prepareNotFoundViewModel()
@@ -131,8 +133,37 @@ What do these scripts do:
         * `$response` -> Application::$response
         * `$router` -> Zend\Mvc\Router\Http\TreeRouteStack (Assign in bootstrap(), created in Resource\Router::boot())
           * `$routes` -> route data from db
+        * `$viewModel` -> Zend\View\Model\ViewModel (Pi\Mvc\View\Http\ViewStrategyListener::prepareRootModel())
+        * `$routeMatch` -> Matched route class (Zend\Mvc\RouteListener::onRoute())
 
 
+### Listener class variables hierarchy
+* Pi\Mvc\View\Http\ViewStrategyListener
+  * `$type` -> json/feed/ajax/flash/none
+* Zend\Mvc\View\Http\ViewManager
+  * `$services` -> Application::$serviceManager
+  * `$event` -> Application::$event
+  * `$routeNotFoundStrategy` -> Zend\Mvc\View\Http\RouteNotFoundStrategy
+    * `$notFoundTemplate`
+  * `$exceptionStrategy` -> Zend\Mvc\View\Http\ExceptionStrategy
+    * `$exceptionTemplate`
+  * `$mvcRenderingStrategy` -> Zend\Mvc\View\Http\DefaultRenderingStrategy
+    * `$layoutTemplate`
+    * `$view` -> Zend\View\View
+      * `$events` -> Application::$events
+      * `$request` 
+      * `$response`
+  * `$rendererStrategy` -> Zend\View\Strategy\PhpRendererStrategy
+    * `$renderer` -> Zend\Mvc\View\Http\ViewManager::$renderer
+  * `$helperManager` -> Pi\Mvc\Service\ViewHelperManager
+  * `$resolver` -> Zend\View\Resolver\AggregateResolver
+  * `$viewModel` -> Application::$event::$viewModel
+  * `$renderer` -> Zend\View\Renderer\PhpRenderer
+    * `$__hepler` -> Zend\Mvc\View\Http\ViewManager::$helperManager
+    * `$__templateResolver` -> Zend\Mvc\View\Http\ViewManager::$resolver
+    * plugin('view_model') -> Zend\View\Helper\ViewModel
+      * `$root` -> Application::$event::$viewModel
+    
 
 ### Services Created During Execution
 * Application -> Pi\Mvc\Service\ApplicationFactory -> Pi\Mvc\Application
