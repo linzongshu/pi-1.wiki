@@ -151,8 +151,8 @@ What do these scripts do:
     * `$layoutTemplate`
     * `$view` -> Zend\View\View
       * `$events` -> Application::$events
-      * `$request` 
-      * `$response`
+      * `$request` -> Application::$request ($this->render())
+      * `$response` -> Application::$response ($this->render())
   * `$rendererStrategy` -> Zend\View\Strategy\PhpRendererStrategy
     * `$renderer` -> Zend\Mvc\View\Http\ViewManager::$renderer
   * `$helperManager` -> Pi\Mvc\Service\ViewHelperManager
